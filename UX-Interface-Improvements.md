@@ -2,7 +2,11 @@ The site hierarchy and taxonomy could benefit by restructuring.
 
 Some navigation improvements:
 
-Sidebar should contain all widgets relevant for the area in which they pertain. e.g.. In the albums section of the site, all pages should contain the albums widget. Items within the main section of the page that are useful to all pages within the relevant area of the site should be moved to the sidebar. e.g.. The upload photos link should be moved to the sidebar and be made available on every page in the albums section. Currently, several clicks are needed to go from editing a current photo and uploading a new one. This could be minimized to a single click.
+Sidebar should contain all widgets relevant for the area in which they pertain. e.g.. In the albums section of the site, all pages should contain the albums widget. Album widget should have a "Create New" link to add Albums on the fly and not only when Uploading/editing a photo.
+
+Items within the main section of the page that are useful to all pages within the relevant area of the site should be moved to the sidebar. e.g.. The upload photos link should be moved to the sidebar and be made available on every page in the albums section. Currently, several clicks are needed to go from editing a current photo and uploading a new one. This could be minimized to a single click.
+
+![mockup for albums sidebar](http://friendika.testbubble.com/photo/496ebec361edd82d1507b91686003451-0.jpg)
 
 Edit buttons should be made available on every page that is editable. e.g.. An edit button on the profile page for quick revisions after viewing own profile.
 
