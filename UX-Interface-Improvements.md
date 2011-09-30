@@ -6,7 +6,7 @@ Sidebar should contain all widgets relevant for the area in which they pertain. 
 
 Items within the main section of the page that are useful to all pages within the relevant area of the site should be moved to the sidebar. e.g.. The upload photos link should be moved to the sidebar and be made available on every page in the albums section. Currently, several clicks are needed to go from editing a current photo and uploading a new one. This could be minimized to a single click.
 
-![mockup for albums sidebar](http://friendika.testbubble.com/photo/496ebec361edd82d1507b91686003451-0.jpg)
+![mockup for albums sidebar](http://testbubble.com/images/albums.png)
 
 Edit buttons should be made available on every page that is editable. e.g.. An edit button on the profile page for quick revisions after viewing own profile.
 
