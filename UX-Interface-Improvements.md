@@ -8,6 +8,8 @@ Edit buttons should be made available on every page that is editable. e.g.. An e
 
 The sidebar can be used to condense areas of the site which have multiple pages with minimal content on them. e.g.. The Events section could contain the form for adding a new event in the sidebar of the main page. The calendar can be moved to the top of the sidebar and the form made available beneath, either open or collapsed and opened via the Add New Event link.
 
+
+
 Tabs (buttons on TestBubble) should be available throughout the relevant areas of the site for easy navigation. This includes secondary pages. e.g.. Clicking on Send Message takes you to the message creation form. The tabs for inbox, outbox and Create New Message are missing.
 
 Autocomplete text fields rather than select lists would be easier to use in selecting recipients. This is particularly important for users with hundreds or even thousands of friends. Another option for spaces such the as Create New Message form could be an address book type of interface in the sidebar which is currently empty.
