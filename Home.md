@@ -4,3 +4,4 @@
 * [Addons](https://github.com/friendica/friendica-addons) extend your base installation
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
 * [Bug Tracker](http://bugs.friendica.com/)
+* [Translation Teams](https://www.transifex.net/projects/p/friendica/)
