@@ -7,4 +7,21 @@
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
 
 ## External Resources
+* [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
 * [Friendica resources](http://blog.farrent.de/?page_id=186) by Martin Farrent
+* [MathJax Addon for Friendika](http://diekershoff.homeunix.net/redmine/wiki/friendikaplugin/MathJax_Plugin) by Tobias Diekershoff
+* [Fren.Tcl and Frendi.Sh](http://baldwinsoftware.com/blog/2011/09/14/fren-tcl-and-frendi-sh/) by Tony Baldwin
+* [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
+* [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
+
+## From the Blogs (sorted by date)
+### 2012
+* [Finding People on Friendica](http://diekershoff.homeunix.net/tobias/2012-01-29/finding-people-on-friendica) by Tobias Diekershoff
+* [Friendica brings forums back](http://blog.farrent.de/?p=174) by Martin Farrent
+
+### 2011
+* [The Free Web](https://tonybaldwin.wordpress.com/2011/10/05/the-free-web/) by Tony Baldwin
+* [Friendika – an Alternative to Diaspora?](http://annewalk.me/2011/09/friendika-an-alternative-to-diaspora/) by Anne Walk
+* [Why Friendika](http://ubuntuwicohan.blogspot.com/2011/07/why-friendika.html) by David Sugar
+* [MathJax Addon for Friendika](http://diekershoff.homeunix.net/tobias/2011-05-23/mathjax-addon-for-friendika) by Tobias Diekershoff
+* [Friendika - The Network as of Today](http://diekershoff.homeunix.net/tobias/2011-01-23/friendika-the-network-as-of-today) by Tobias Diekershoff
