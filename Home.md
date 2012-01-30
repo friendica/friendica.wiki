@@ -13,6 +13,7 @@
 * [Fren.Tcl and Frendi.Sh](http://baldwinsoftware.com/blog/2011/09/14/fren-tcl-and-frendi-sh/) by Tony Baldwin
 * [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
 * [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
+* [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 
 ## From the Blogs (sorted by date)
 ### 2012
