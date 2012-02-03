@@ -5,6 +5,7 @@
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
 * [Bug Tracker](http://bugs.friendica.com/)
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
+* IRC channel #friendika at irc.freenode.net
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
