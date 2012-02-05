@@ -28,6 +28,7 @@
 * [The Free Web](https://tonybaldwin.wordpress.com/2011/10/05/the-free-web/) by Tony Baldwin
 * [Friendika – an Alternative to Diaspora?](http://annewalk.me/2011/09/friendika-an-alternative-to-diaspora/) by Anne Walk
 * [Instalando Friendica... ¿Qué es friendica?](http://archuser.blogspot.com/2011/12/friendica-nuestra-red-social-es.html) by Miguel Aguilar
+* [Friendika: liberdade e privacidade levadas à sério](http://teia.bio.br/node/4697) by Frederico G. Guimarães
 * [Why Friendika](http://ubuntuwicohan.blogspot.com/2011/07/why-friendika.html) by David Sugar
 * [MathJax Addon for Friendika](http://diekershoff.homeunix.net/tobias/2011-05-23/mathjax-addon-for-friendika) by Tobias Diekershoff
 * [Friendika - The Network as of Today](http://diekershoff.homeunix.net/tobias/2011-01-23/friendika-the-network-as-of-today) by Tobias Diekershoff
