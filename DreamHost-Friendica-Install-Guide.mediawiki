@@ -1,0 +1,11 @@
+= DreamHost Friendica Install Guide =
+'''Comprehensive Step by Step''' ''(and... with bonus "screenshots"!!!)''
+
+== Introduction ==
+This guide is base on the official Friendica [[INSTALL.txt|https://github.com/friendica/friendica/blob/master/INSTALL.txt]] specially commented for an easy install on [[DreamHost|http://dreamhost.com/]].
+
+== Creating the domain ==
+On the sidebar, click on "Manage Domains".
+
+http://amigos.tl1n.com/photo/7aa43d5d5ca14b1620f2ca98d0f8ed28-0.jpg
+
