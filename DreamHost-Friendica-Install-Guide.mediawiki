@@ -63,7 +63,7 @@ If you feel comfortable with this, just pick ''mysql'' as the name to be pre-pen
 
 [[images/dhguide/012 - MySQl - Hostname.png|frame]]
 
-Now that you know where your MySQL installation is, you should create a database that will hold all the Friendica tables. It's good practice to pick a database name easy to remember too. Something like your domain name in snake case will do it fine, like '''your_domain_com''' (no dots in it). At ''Use Hostname:'' select your ''MySQL Hostname'' that you've just created. ''First User:''? Right, that user you have created at the begining.
+Now that you know where your MySQL installation is, you should create a database that will hold all the Friendica tables. It's good practice to pick a database name easy to remember too. Something like your domain name in snake case will do it fine, like '''your_domain_com''' (no dots in it). At ''"Use Hostname:"'' select your ''"MySQL Hostname"'' that you've just created. ''"First User:"''? Right, that's the user you have created at the begining.
 
 [[images/dhguide/013 - Create MySQL Database.png|frame]]
 
