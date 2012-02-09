@@ -71,4 +71,8 @@ If everything is ok the DreamHost guys will congratulate you once more. Look at 
 
 [[images/dhguide/014 - MySQL Success.png|frame]]
 
-
+== Friendica Installation ==
+[[images/dhguide/015 - Friendica Setup.png|frame]]
+[[images/dhguide/016 - Database connection.png|frame]]
+[[images/dhguide/017 - MySQL ok.png|frame]]
+[[images/dhguide/018 - Cron Jobs.png|frame]]
