@@ -7,5 +7,26 @@ This guide is base on the official Friendica [[INSTALL.txt|https://github.com/fr
 == Creating the domain ==
 On the sidebar, click on "Manage Domains".
 
-http://amigos.tl1n.com/photo/7aa43d5d5ca14b1620f2ca98d0f8ed28-0.jpg
+[[images/dhguide/001 - Manage Domains.png|frame]]
 
+Now you should choose your domain (or sub-domain). 
+It has to be a previous registered one (or a sub-domain of it) or a new one. 
+Note that, for new domains DreamHost fees may apply.
+And, as always, new domains take a day or two to propagate through the internet.
+And please, follow the INSTALL.txt advice:
+
+''"Put some thought into this - because changing it (the domain name) is currently not-supported."''
+
+[[images/dhguide/002 - Domain to host.png|frame]]
+
+You should choose PHP 5.3 as it's required to federate with diaspora pods.
+
+[[images/dhguide/003 - Selecting PhP 5.3.png|frame]]
+
+Just go on! Choose "The Blue Button"!
+
+[[images/dhguide/004 - Confirm fully host.png]]
+
+If everything went well you're gonna receive this greeting from DreamHost guys! (cheers)
+
+[[images/dhguide/005 - Success report.png]]
