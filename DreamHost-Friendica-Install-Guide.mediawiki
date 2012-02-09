@@ -51,3 +51,24 @@ Pay attention to the ''Your Web Server'' entry. Take note of your '''webserver''
 
 == Setting up MySQL database ==
 
+Friendica uses MySQL as its backend database. So you will need to have a database set and with the appropriate permissions. At the ''Goodies'' menu, click on ''MySQL Databases''.
+
+[[images/dhguide/010 - MySQL.png|frame]]
+
+Now we will add a MySQL Hostname.
+
+[[images/dhguide/011 - Add MySQL Hostname.png|frame]]
+
+If you feel comfortable with this, just pick ''mysql'' as the name to be pre-pended to your domain name. It's ''easier'' to remember later a name like '''mysql.yourdomain.com'''. Yes, of course you should take note of the '''MySQL hostname''' you are creating now because you will need it later.
+
+[[images/dhguide/012 - MySQl - Hostname.png|frame]]
+
+Now that you know where your MySQL installation is, you should create a database that will hold all the Friendica tables. It's good practice to pick a database name easy to remember too. Something like your domain name in snake case will do it fine, like '''your_domain_com''' (no dots in it). At ''Use Hostname:'' select your ''MySQL Hostname'' that you've just created. ''First User:''? Right, that user you have created at the begining.
+
+[[images/dhguide/013 - Create MySQL Database.png|frame]]
+
+If everything is ok the DreamHost guys will congratulate you once more. Look at the suggested mysql command line, take note of it if you're not a MySQL superstar.
+
+[[images/dhguide/014 - MySQL Success.png|frame]]
+
+
