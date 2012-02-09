@@ -2,10 +2,10 @@
 '''Comprehensive Step by Step''' ''(and... with bonus "screenshots"!!!)''
 
 == Introduction ==
-This guide is base on the official Friendica [[INSTALL.txt|https://github.com/friendica/friendica/blob/master/INSTALL.txt]] specially commented for an easy install on [[DreamHost|http://dreamhost.com/]].
+This guide is based on the official Friendica [[INSTALL.txt|https://github.com/friendica/friendica/blob/master/INSTALL.txt]] specially commented for an easy install on [[DreamHost|http://dreamhost.com/]].
 
 == Creating the domain ==
-On the sidebar, click on "Manage Domains".
+On the webpanel sidebar, click on "Manage Domains".
 
 [[images/dhguide/001 - Manage Domains.png|frame]]
 
@@ -25,8 +25,29 @@ You should choose PHP 5.3 as it's required to federate with diaspora pods.
 
 Just go on! Choose "The Blue Button"!
 
-[[images/dhguide/004 - Confirm fully host.png]]
+[[images/dhguide/004 - Confirm fully host.png|frame]]
 
 If everything went well you're gonna receive this greeting from DreamHost guys! (cheers)
 
-[[images/dhguide/005 - Success report.png]]
+[[images/dhguide/005 - Success report.png|frame]]
+
+== Setting up a shell user ==
+
+You will need a user with shell permissions to make the things better. Just click on "Manage Users".
+
+[[images/dhguide/008 - Manage Users.png|frame]]
+
+Add a new user. And don't forget your '''username''' and '''password''' because you're gonna need it later.
+
+[[images/dhguide/009 - Add a new user.png|frame]]
+
+''For whom to call?'' - You'll need to know in what DreamHost server your Friendica installation will be hosted so that you can ssh into it. To discover it you should click no the top right ''Account Status'' drop-down menu.
+
+[[images/dhguide/006 - Account Status.png|frame]]
+
+Pay attention to the ''Your Web Server'' entry. Take note of your '''webserver''' address. Remember, the full url will be yourmachine.dreamhost.com (changing 'yourmachine' for whatever it is on your setup).
+
+[[images/dhguide/007 - Your Web Server.png|frame]]
+
+== Setting up MySQL database ==
+
