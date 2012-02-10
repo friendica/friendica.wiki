@@ -99,6 +99,12 @@ Congratulations! It's ready. Only a little cron job detail explained bellow.
 
 [[images/dhguide/017 - MySQL ok.png|frame]]
 
+After all you should make sure the $a->config['php_path'] is set correctly on your .htconfig.php file. Open .htconfig.php on your favorite editor and check if this line is like bellow:
+
+  // Location of PHP command line processor
+  
+  $a->config['php_path'] = '/usr/local/php53/bin/php';
+
 == Setting up Cron Job ==
 Friendica needs to periodically reach your friends' server to get "''the news''". This work is done by the ''include/poller.php'' script. For your system to know that it has to run poller from time to time you have to set a '''cron job'''. There's a (sugar) interface to this at DreamHost Goodies. You just have to fill in a form. The command to run follows this format: ''cd your_domain_directory; php_absolute_path poller_relative_path'' - this can be something like:
   cd /home/john/johnfriendica.com; /usr/local/php53/bin/php include/poller.php
