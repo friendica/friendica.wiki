@@ -5,6 +5,7 @@
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
 * [Bug Tracker](http://bugs.friendica.com/)
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
+* [DreamHost-Friendica-Install-Guide](DreamHost-Friendica-Install-Guide)
 * IRC channel #friendika at irc.freenode.net
 
 ## External Resources
