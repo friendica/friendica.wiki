@@ -103,6 +103,7 @@ Congratulations! It's ready. Only a little cron job detail explained bellow.
 Friendica needs to periodically reach your friends' server to get "''the news''". This work is done by the ''include/poller.php'' script. For your system to know that it has to run poller from time to time you have to set a '''cron job'''. There's a (sugar) interface to this at DreamHost Goodies. You just have to fill in a form. The command to run follows this format: ''cd your_domain_directory; php_absolute_path poller_relative_path'' - this can be something like:
   cd /home/john/johnfriendica.com; /usr/local/php53/bin/php include/poller.php
 Note that, at DreamHost (currently), the PHP 5.3 path is /usr/local/php53/bin/php.
+Set your e-mail correctly and you will receive an e-mail if something goes wrong when ''polling''.
 
 [[images/dhguide/018 - Cron Jobs.png|frame]]
 
