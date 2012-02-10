@@ -72,7 +72,37 @@ If everything is ok the DreamHost guys will congratulate you once more. Look at 
 [[images/dhguide/014 - MySQL Success.png|frame]]
 
 == Friendica Installation ==
+
+Now you will have to ssh into the machine where your domain is hosted.
+
+  $ ssh yourdomain -l username
+
+You should cd into the directory where your files will live in. At DreamHost, this directory usually has the same name as the domain. Something like '''/home/yourusername/yourdomain.com''', so:
+
+  $ cd yourdomain
+
+Now you have to ''git clone'' the Friendica repository inside it. This can be accomplished with:
+
+  $ git clone git://github.com/friendica/friendica.git .
+
+(Don't forget the dot at the end of the command line)
+
+Now you are almost there. Just visit your website and follow the instructions. At first, Friendica will make some self tests and give you a report. All the ''lights'' should be green!
+
 [[images/dhguide/015 - Friendica Setup.png|frame]]
+
+Now Friendica needs to know your database access information. MySQL hostname, username, password and database name.
+
 [[images/dhguide/016 - Database connection.png|frame]]
+
+Congratulations! It's ready. Only a little cron job detail explained bellow.
+
 [[images/dhguide/017 - MySQL ok.png|frame]]
+
+== Setting up Cron Job ==
+Friendica needs to periodically reach your friends' server to get "''the news''". This work is done by the ''include/poller.php'' script. For your system to know that it has to run poller from time to time you have to set a '''cron job'''. There's a (sugar) interface to this at DreamHost Goodies. You just have to fill in a form. The command to run follows this format: ''cd your_domain_directory; php_absolute_path poller_relative_path'' - this can be something like:
+  cd /home/john/johnfriendica.com; /usr/local/php53/bin/php include/poller.php
+Note that, at DreamHost (currently), the PHP 5.3 path is /usr/local/php53/bin/php.
+
 [[images/dhguide/018 - Cron Jobs.png|frame]]
+
