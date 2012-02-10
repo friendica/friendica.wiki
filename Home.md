@@ -17,6 +17,7 @@
 * [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 * [Friendica Desktop Notification](http://diekershoff.homeunix.net/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
+* [Theme Gallery](http://frndk.de/gallery/)
 
 ## From the Blogs (sorted by date)
 ### 2012
