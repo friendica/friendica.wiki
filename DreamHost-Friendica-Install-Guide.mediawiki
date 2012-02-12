@@ -104,13 +104,10 @@ It will probably point to '''/usr/local/bin/php'''
 At Dreamhost (today: Feb, 11, 2012) this points to PHP '''5.2.17''' (cli) (built: Jun 28 2011 17:39:50).
 
 But... we want php 5.3, remember?
-
+https://github.com/friendica/friendica/wiki/DreamHost-Friendica-Install-Guide
 And today php 5.3 is at '''/usr/local/php53/bin/php''', so...
 
 Open .htconfig.php on your favorite editor and check if this line is like bellow:
-
-  // Location of PHP command line processor
-  
   $a->config['php_path'] = '/usr/local/php53/bin/php';
 
 == Setting up Cron Job ==
