@@ -100,11 +100,12 @@ Congratulations! It's ready. Only a little cron job detail explained bellow.
 [[images/dhguide/017 - MySQL ok.png|frame]]
 
 After all you should make sure the $a->config['php_path'] is set correctly on your .htconfig.php file. 
-It will probably point to '/usr/local/bin/php'
+It will probably point to '''/usr/local/bin/php'''
 At Dreamhost (today: Feb, 11, 2012) this points to PHP '''5.2.17''' (cli) (built: Jun 28 2011 17:39:50).
+
 But... we want php 5.3, remember?
 
-And today php 5.3 is at /usr/local/php53/bin/php, so...
+And today php 5.3 is at '''/usr/local/php53/bin/php''', so...
 
 Open .htconfig.php on your favorite editor and check if this line is like bellow:
 
