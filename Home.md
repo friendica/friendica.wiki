@@ -19,6 +19,7 @@
 * [Friendica Desktop Notification](http://diekershoff.homeunix.net/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
 * [Theme Gallery](http://frndk.de/gallery/)
 * [Template Guide](http://kirgroup.com/display/fabrixxm/31087) by [Fabio Comuni](http://kirgroup.com/profile/fabrixxm)
+* [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 
 ## From the Blogs (sorted by date)
 ### 2012
