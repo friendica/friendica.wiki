@@ -18,6 +18,7 @@
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 * [Friendica Desktop Notification](http://diekershoff.homeunix.net/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
 * [Theme Gallery](http://frndk.de/gallery/)
+* [Template Guide](http://kirgroup.com/display/fabrixxm/31087) by [Fabio Comuni](http://kirgroup.com/profile/fabrixxm)
 
 ## From the Blogs (sorted by date)
 ### 2012
