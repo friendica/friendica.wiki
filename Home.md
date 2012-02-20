@@ -5,8 +5,9 @@
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
 * [Bug Tracker](http://bugs.friendica.com/)
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
-* [DreamHost-Friendica-Install-Guide](http://github.com/friendica/friendica/wiki/DreamHost-Friendica-Install-Guide)
+* [[DreamHost-Friendica-Install-Guide]]
 * IRC channel #friendika at irc.freenode.net
+* [[Quick-Template-Guide]] for addons developers
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
@@ -18,7 +19,6 @@
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 * [Friendica Desktop Notification](http://diekershoff.homeunix.net/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
 * [Theme Gallery](http://frndk.de/gallery/)
-* [Template Guide](http://kirgroup.com/display/fabrixxm/31087) by [Fabio Comuni](http://kirgroup.com/profile/fabrixxm)
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 
 ## From the Blogs (sorted by date)
