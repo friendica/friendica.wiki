@@ -8,6 +8,7 @@
 * [[DreamHost-Friendica-Install-Guide]]
 * IRC channel #friendika at irc.freenode.net
 * [[Quick-Template-Guide]] for addons developers
+* [[Nginx Install Guide]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
