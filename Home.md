@@ -7,7 +7,7 @@
 * [Bug Tracker](http://bugs.friendica.com/)
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
 * [[DreamHost-Friendica-Install-Guide]]
-* IRC channel #friendika at irc.freenode.net
+* IRC channel #friendica at irc.freenode.net
 * [[Quick-Template-Guide]] for addons developers
 * [[Nginx Install Guide]]
 
