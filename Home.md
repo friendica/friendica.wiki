@@ -10,6 +10,7 @@
 * IRC channel #friendica at irc.freenode.net
 * [[Quick-Template-Guide]] for addons developers
 * [[Nginx Install Guide]]
+* [[Theme Screenshots]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
