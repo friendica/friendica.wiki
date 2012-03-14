@@ -11,7 +11,7 @@
 * [[Quick-Template-Guide]] for addons developers
 * [[Nginx Install Guide]]
 * [[Theme Screenshots]]
-* [[Friendica and StartSSL]]
+* [[Running Friendica with SSL]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
