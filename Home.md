@@ -27,7 +27,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
-* [How to get started with Friendica in 7 small, easy steps](http://randalmatheny.com/2012/03/14/how-to-get-started-with-friendica-in-7-small-easy-steps/) by J. Randal
+* [How to get started with Friendica in 7 small, easy steps](http://randalmatheny.com/2012/03/14/how-to-get-started-with-friendica-in-7-small-easy-steps/) by Randal Matheny 
 * [Friendica – ein OpenSource-Facebook?](http://erloest.wordpress.com/2012/02/05/friendica-ein-opensource-facebook/) by Wolfgang L.
 * [Soziale Netzwerke - offene und geschlossene](http://piratica.eu/display/heluecht/8169) by Michael Vogel
 * [Finding People on Friendica](http://diekershoff.homeunix.net/tobias/2012-01-29/finding-people-on-friendica) by Tobias Diekershoff
