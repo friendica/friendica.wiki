@@ -1,5 +1,5 @@
-# Friendica
 # Statement of Site Administrator Privacy Expectation
+# Friendica
 
 This is a draft of a voluntary statement which we expect site administrators to share publicly, and in the near future we will provide a field on the list of available public Friendica sites that the administrator has agreed (or not) with this policy and potentially offer a link to an alternative policy if the answer is no.
 
