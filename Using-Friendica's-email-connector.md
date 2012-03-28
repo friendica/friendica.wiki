@@ -5,11 +5,11 @@ That means that you can send a status update out to friends or relatives who don
 
 **Activating the connector**
 
-This functionality is easily set up in Friendica. You will find it under _Settings -> Connector Settings_. Scroll down to __Email/Mailbox Setup__. Now enter your email account details as if you were configuring a desktop mail client. Find your ISP’s support info on this topic if you lack any account details.
+This functionality is easily set up in Friendica. You will find it under _Settings -> Connector Settings_. Scroll down to _Email/Mailbox Setup_. Now enter your email account details as if you were configuring a desktop mail client. Find your ISP’s support info on this topic if you lack any account details.
 
 What happens next has stumped a few people in the past, so we’ll spell it out here: 
 
-NOTHING AT ALL!!!
+_NOTHING AT ALL!!!_
 
 Since you haven’t got any email contacts configured within Friendica yet, you can’t see any. Friendica doesn’t scan your address book or check out who you know. You will have to tell the system about it.
 
