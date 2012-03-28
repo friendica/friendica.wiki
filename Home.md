@@ -12,6 +12,7 @@
 * [[Nginx Install Guide]]
 * [[Theme Screenshots]]
 * [[Running Friendica with SSL]]
+* [[Using Friendica's email-connector]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
