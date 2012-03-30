@@ -13,6 +13,7 @@
 * [[Theme Screenshots]]
 * [[Running Friendica with SSL]]
 * [[Using Friendica's email-connector]]
+* [[Friendica-forums-and-community-pages]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
