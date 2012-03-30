@@ -61,8 +61,6 @@ Go to your personal identity and accept the contact request. Log off yet again �
 
 Sounds complicated – but it’s really quite straightforward, and there’s a significant advantage to the approach: In future, you will only have to log on with the forum identity to change settings. You can perform all moderation tasks from your personal account (where you will discover a new _Manage_ tab for the purpose).
 
-The above is unnecessary if you set the password for the group/community page to the same as your own. Once this is done, you immediately have access to _Manage_, where you can switch identities within one login/session.
-
 Of course, from now on you must use nicknames rather than your email address to log on to your accounts – either the forum nick or your personal nick, depending on ‘who’ you need to be. If you try to log on using your email address, the system can’t know which account you want to use. 
 
 
