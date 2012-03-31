@@ -16,7 +16,7 @@ Enter your Facebook user name and password and let the application (the connecto
 
 While on the Facebook side of things, also figure out who should be able to see posts from Friendica to Facebook – a fairly sound suggestion would be your Facebook friends. This setting only takes effect when your Friendica post is public – not when you post to a private group you have defined in Friendica.
 
-So assuming you accept the above suggestion, a public post would now also go to all your friends on Facebook.
+So assuming you accept the above suggestion, a public Friendica post would now also go to all your friends on Facebook (but needn't, if you don't want it to - more on that later).
 
 But a Friendica post to a group that includes just two Facebook friends would only be visible to those two friends on Facebook (and anyone else in the group on other networks).
 
