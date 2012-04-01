@@ -1,6 +1,6 @@
-### Configuring the Facebook connector as a user
+### 1) Configuring the Facebook connector as a user
 
-_Note: Special admin instructions are at the end of this document. The first sections are for all users._
+_Note: Special admin instructions are in the second part this document. The first section is for all users._
 
 The Facebook connector is an addon which allows you to interact with friends on Facebook from within Friendica. It is a very powerful feature – because it works in both directions. You can post to Facebook and see the comments your Facebook friends make, and you can see your Facebook friends’ own threads and comments from Friendica, too. 
 
@@ -63,7 +63,7 @@ If the site admin has activated the real-time option for the Facebook connector,
 The Facebook connector polls Facebook once a day to discover whether you have any new friends there – or have lost any.
 
 
-## Installing the Facebook connector on your own site (for admins only)
+## 2) Installing the Facebook connector on your own site (for admins only)
 
 If you run your own Friendica site, you will have to work a little harder to establish Facebook connectivity. But the steps are actually very simple.
 
