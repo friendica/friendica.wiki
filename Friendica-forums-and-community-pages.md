@@ -9,6 +9,8 @@ Newcomers to Friendica often find forums particularly attractive as places to fi
 
 There are currently two main places to find forums. One is the Friendica Global Directory which has a special page for forums and community pages here: http://dir.friendika.com/directory/forum . The other is a forum itself, a special one called _Let’s Talk_. You can find it here: http://letstalk.pyxis.uberspace.de/profile/letstalk
 
+![](images/facebook/fb02.png)
+
 
 **Joining forums**
 
