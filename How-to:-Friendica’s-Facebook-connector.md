@@ -35,7 +35,7 @@ _Link all your Facebook friends and conversations on this website_ – You will 
 
 The next two options concern your own Facebook wall.
 
-_Check On this website your Facebook profile wall conversations will only be visible to you_, if you want to see your own posts (ones you publish on Facebook itself or send there via another connector) in your Friendica stream, along with comments from your Facebook friends. You will then see that content personally, but others on Friendica won’t be able to. They will only see the posts you issue from Friendica itself. For most people, this is a sensible option to check (more about that in a moment).
+Check _On this website your Facebook profile wall conversations will only be visible to you_, if you want to see your own posts (ones you publish on Facebook itself or send there via another connector) in your Friendica stream, along with comments from your Facebook friends. You will then see that content personally, but others on Friendica won’t be able to. They will only see the posts you issue from Friendica itself. For most people, this is a sensible option to check (more about that in a moment).
 
 _Do not import your Facebook profile wall conversations_ – Activating this option means that no one – not even you – will see the conversations you initiate on Facebook itself in their Friendica browsers. Most people will probably want to leave this option unchecked.
 
