@@ -51,11 +51,9 @@ To remove the Facebook connector, click the appropriate link on its settings pag
 
 **Status updates**
 
-Status updates from your Facebook friends will generally arrive once an hour – but you can choose a more (or less) frequent setting on a per contact basis by editing the settings for that person. 
+Status updates from your Facebook friends will arrive once an hour. Comments you make to Facebook or posts you send there usually appear there within one or two minutes. 
 
-Comments you make to Facebook or posts you send there usually appear there within one or two minutes. 
-
-If the site admin has activated the real-time option for the Facebook connector, some things may work even faster. Specifically, anything that is visible on your own Facebook wall becomes almost instantly visible on Friendica, too: threads you start over there, comments you make, mentions/tags etc.
+If the site admin has activated the real-time option for the Facebook connector, many things will work much faster. Specifically, anything that is visible on your own Facebook wall becomes almost instantly visible on Friendica, too: threads you start over there, comments you make, mentions/tags etc.
 
 
 **Contact updates**
