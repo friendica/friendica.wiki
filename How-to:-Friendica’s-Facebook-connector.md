@@ -107,3 +107,5 @@ Now, all members of your site can use the Facebook connector as described in the
 
 _This applies to you, too! While you have now activated the plugin for your site, you haven’t yet activated it for yourself as a user. Follow the steps at the beginning of this document to do that._
 
+![This is the optional alt Text for the image](images/facebook/fb01.png "This is a Optional Title")
+![](images/facebook/fb02.png)
