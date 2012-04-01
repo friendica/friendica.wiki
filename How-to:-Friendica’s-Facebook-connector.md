@@ -29,7 +29,7 @@ Once you have clicked okay on Facebook, you will be returned to the Friendica co
 
 There are four options here:
 
-1) _Post to Facebook by default_ – If you select this, all your public posts will also go to Facebook – unless you choose otherwise on a per-post basis. If you don’t select it, your public posts will only go to Facebook if you tick the appropriate box in the post editor’s privacy settings on a post-by-post basis. Posts to private groups that you have defined and which include Facebook contacts will _always_ go to those contacts, regardless of what you select here.
+1) _Post to Facebook by default_ – If you select this, all your public posts from Friendica will also go to Facebook. If you don’t select it, your public posts will ignore your Facebook contacts. But whichever default behaviour you opt for can be changed on a per post basis by toggling the privacy settings in Friendica's post editor. NOTE: Posts to private groups that you have defined and which include Facebook contacts will _always_ go to those contacts, regardless of what you select here.
 
 2) _Link all your Facebook friends and conversations on this website_ – You will most probably want to tick this one in order to see what your Facebook friends are doing from within Friendica (the connector usually doesn’t make much sense without it).
 
