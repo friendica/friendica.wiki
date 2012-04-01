@@ -14,6 +14,7 @@
 * [[Running Friendica with SSL]]
 * [[Using Friendica's email-connector]]
 * [[Friendica-forums-and-community-pages]]
+* [[How-to:-Friendica’s-Facebook-connector]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
