@@ -75,7 +75,7 @@ Here’s where to go to become a Facebook developer: http://developers.facebook.
 
 In the course of this process, you will be able to use your standard Facebook identity (name and password), but will be asked to provide additional verification by giving Facebook a credit card or mobile phone number. 
 
-_This doesn’t mean that Facebook is going to charge you any money. _
+_This doesn’t mean that Facebook is going to charge you any money._
 
 It _does_ mean that Facebook now knows one more thing about you. Many Friendica admins consider their mobile phone numbers less secret and sensitive than their credit card numbers.
 
