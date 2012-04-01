@@ -1,6 +1,5 @@
 
-
-## Configuring the Facebook connector as a user
+### Configuring the Facebook connector as a user
 
 _Note: Special admin instructions are at the end of this document. The first sections are for all users._
 
