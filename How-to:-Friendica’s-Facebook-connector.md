@@ -27,6 +27,8 @@ But a Friendica post to a group that includes just two Facebook friends would on
 
 Once you have clicked okay on Facebook, you will be returned to the Friendica configuration panel for the connector.
 
+![Facebook config panel](images/facebook/fb01.png "The configuration panel for the connector")
+
 There are four options here. The first two concern integration of your Facebook friends:
 
 1) _Post to Facebook by default_ – If you select this, all your public posts from Friendica will also go to Facebook. If you don’t select it, your public posts will ignore your Facebook contacts. But whichever default behaviour you opt for can be changed on a per post basis by toggling the privacy settings in Friendica's post editor. NOTE: Posts to private groups that you have defined and which include Facebook contacts will _always_ go to those contacts, regardless of what you select here.
