@@ -1,3 +1,5 @@
+## Configuring the Facebook connector as a user
+
 _Note: Special admin instructions are at the end of this document. The first sections are for all users._
 
 The Facebook connector is an addon which allows you to interact with friends on Facebook from within Friendica. It is a very powerful feature – because it works in both directions. You can post to Facebook and see the comments your Facebook friends make, and you can see your Facebook friends’ own threads and comments from Friendica, too. 
