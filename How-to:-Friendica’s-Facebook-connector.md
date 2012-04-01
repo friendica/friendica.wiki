@@ -20,7 +20,7 @@ While on the Facebook side of things, also figure out who should be able to see 
 
 So assuming you accept the above suggestion, a public Friendica post would now also go to all your friends on Facebook (but needn't, if you don't want it to - more on that later).
 
-But a Friendica post to a group that includes just two Facebook friends would only be visible to those two friends on Facebook (and anyone else in the group on other networks).
+But a Friendica post to a group that includes just two Facebook friends would only be visible to those two friends on Facebook (and anyone else who is in the group, Friendica or Diaspora users etc.).
 
 
 **Configuring the Facebook connector (Friendica side)**
