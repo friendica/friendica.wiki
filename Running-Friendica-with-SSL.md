@@ -8,7 +8,7 @@ If that isn't your idea of doing things, read on...
  
 ## Shared hosts ##
  
-If you are using a shared host, your provider may well obtain and install the certificate for you. You will then only need to apply and pay for it – and everything will be set up. If that is the case for you, the rest of this document need not concern you at all. Just make sure the certificate is for the address that Friendica uses: e.g. myownfriendica.com or friendica.myserver.com.
+If you are using a shared host on a domain of your own, your provider may well offer to obtain and install the certificate for you. You will then only need to apply and pay for it – and everything will be set up. If that is the case for you, the rest of this document need not concern you at all. Just make sure the certificate is for the address that Friendica uses: e.g. myownfriendica.com or friendica.myserver.com.
  
 The above ought to be the most common scenario for Friendica sites, making the rest of this article superfluous for most people.
  
