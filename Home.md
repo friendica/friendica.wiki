@@ -15,6 +15,7 @@
 * [[Using Friendica's email-connector]]
 * [[Friendica-forums-and-community-pages]]
 * [[How-to:-Friendica’s-Facebook-connector]]
+* [Quick installation guide for beginners] (http://friendica.com/node/27)
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
