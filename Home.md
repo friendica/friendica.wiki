@@ -16,6 +16,7 @@
 * [[Friendica-forums-and-community-pages]]
 * [[How-to:-Friendica’s-Facebook-connector]]
 * [Quick installation guide for beginners] (http://friendica.com/node/27)
+* [[How-to:-Hosting-a-Friendica-site-at-home]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
