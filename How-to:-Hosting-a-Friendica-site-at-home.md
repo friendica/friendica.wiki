@@ -1,6 +1,6 @@
 You can host a fully federated Friendica site at home using Dyndns or a similar dynamic DNS service service - either on a physical computer of its own or in a Virtual Box. 
 
-We are hoping to provide a ready-made and very easily configured Virtual Box image for this purpose shortly. This will make 'home Friendica' a viable option for a great many people - not just 'geeks'.
+We will be providing a ready-made and very easily configured Virtual Box image for this purpose shortly - we just need to run a few more tests. This will make 'home Friendica' a viable option for a great many people - not just 'geeks'.
 
 In the meantime, the steps are as follows:
 
