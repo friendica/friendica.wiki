@@ -118,6 +118,6 @@ If you are running a public server with many users, you should consider using th
 
 _$a->config['system']['lockpath'] = "/path/to/lockfile";_
 
-So, if you use /var/www, it would be:
+So, if you use /var/www/friendica, it would be:
 
-_($a->config['system']['lockpath'] = "/var/www";_
+_($a->config['system']['lockpath'] = "/var/www/friendica";_
