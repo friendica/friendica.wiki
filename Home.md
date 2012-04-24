@@ -33,6 +33,7 @@
 ## From the Blogs (sorted by date)
 ### 2012
 * [friendica: Ein verteiltes soziales Netzwerk](https://nablux.net/tgp/weblog/2012/04/21/friendica-ein-verteiltes-soziales-netzwerk/) by Tobias Pfeiffer
+* [Friendica: Guía del usuario en español.](http://gnuinefreedom.wordpress.com/2012/01/01/friendica-guia-del-usuario-en-espanol/) by blackhalo
 * [Friendica – Redes Sociais Livres](http://www.garotascpbr.com.br/2012/04/21/friendica-redes-sociais-livres/?utm_source=twitterfeed&utm_medium=twitter) by Salete Farias 
 * [How to get started with Friendica in 7 small, easy steps](http://randalmatheny.com/2012/03/14/how-to-get-started-with-friendica-in-7-small-easy-steps/) by Randal Matheny 
 * [Friendica – ein OpenSource-Facebook?](http://erloest.wordpress.com/2012/02/05/friendica-ein-opensource-facebook/) by Wolfgang L.
