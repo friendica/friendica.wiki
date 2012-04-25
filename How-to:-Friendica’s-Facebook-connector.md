@@ -64,7 +64,7 @@ If the site admin has activated the real-time option for the Facebook connector,
 
 The Facebook connector polls Facebook once a day to discover whether you have any new friends there – or have lost any.
 
-_Note: Some of the public servers have been forced to switch advanced Facebook connection options off, because they are too resource-intensive on sites with many users. This means that you will often get **even better and faster** Facebook connectivity by hosting your own Friendica site - as the resource problems do not occur on small, private servers. Additionally, you might enjoy the fun of creating your own icon for your Friendica bridge._
+_Note: Some of the public servers have been forced to switch advanced Facebook connection options off, because they are too resource-intensive on sites with many users. This means that you will often get **even better and faster** Facebook connectivity by hosting your own Friendica site - as the resource problems do not occur on small, private servers. Additionally, you might enjoy the fun of creating your own icon for your Friendica bridge, if you are so inclined._
 
 
 ## 2) Installing the Facebook connector on your own site (for admins only)
