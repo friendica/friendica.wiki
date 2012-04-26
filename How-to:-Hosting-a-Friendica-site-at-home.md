@@ -4,7 +4,7 @@ We have a ready-made and very easily configured Virtual Box image for this purpo
 
 The basic steps are as follows (we will be providing a more detailed guide very shortly):
 
-1) Get yourself a DynDns or similar account and install the respective IP updater on your machine (that is the host computer). This ensures that other sites can find your server, even though it is probably running on a dynamic IP. You will get a subdomain from the dynamic DNS service you choose: e.g. ``yourname.dyndns.org``
+1) Register a DynDns or similar account and install the respective/provided IP updater on your machine (that is the host computer). This ensures that other sites can find your server, even though it is probably running on a dynamic IP. You will get a subdomain from the dynamic DNS service you choose: e.g. ``yourname.dyndns.org``
 
 2) Install Virtual Box on your machine: [[https://www.virtualbox.org/]]
 
