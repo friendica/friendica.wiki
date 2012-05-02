@@ -33,6 +33,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Journal : J'aimerais tant aimer les réseaux sociaux décentralisés](http://linuxfr.org/users/ploum/journaux/j-aimerais-tant-aimer-les-reseaux-sociaux-decentralises) by ploum
 * [Friendica – und es geht weiter](http://erloest.wordpress.com/2012/05/01/friendica-und-es-geht-weiter/) by Wolfgang L.
 * [friendica: Ein verteiltes soziales Netzwerk](https://nablux.net/tgp/weblog/2012/04/21/friendica-ein-verteiltes-soziales-netzwerk/) by Tobias Pfeiffer
 * [Friendica: Guía del usuario en español.](http://gnuinefreedom.wordpress.com/2012/01/01/friendica-guia-del-usuario-en-espanol/) by Manuel Pérez 
