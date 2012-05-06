@@ -116,7 +116,7 @@ _This applies to you, too! While you have now activated the plugin for your site
 
 A plugin called Facebook Restrict can drastically help save resources on public and community sites with modest server specs. From the moment it is installed, new users will be able to use the Facebook connector to _post_ to Facebook - but will be unable to integrate their Facebook contacts in their Friendica stream. Members already enjoying full Facebook integration are not affected by this.
 
-There's an easy workaround if you wish to give a new user Facebook full connection privileges at a later date: Arrange to meet via chat (or on the phone) and disable Facebook Restrict for a moment while the user gets his or her connector re-configured. Then reactivate the plugin.
+There's an easy workaround if you wish to give a new user full Facebook connection privileges at a later date: Arrange to meet via chat (or on the phone) and disable Facebook Restrict for a moment while the user gets his or her connector re-configured. Then reactivate the plugin.
 
 ---------------------------
 **For public/community servers only**
