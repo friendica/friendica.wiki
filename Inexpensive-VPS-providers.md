@@ -8,7 +8,7 @@ Here are links to some VPS providers that users have reported as reasonably pric
 * http://www.b2vps.com/ - $9.95/month 
 * http://strato.de - €7.90 (~$10.40)/month
 * http://hosteurope.de - €12.99 (~$17.10)/month
-* http://www.greatnet.de – € 9.99 (~$13/month
+* http://www.greatnet.de – € 9.99 (~$13)/month
 
 And this site specializes in finding and listing cheap offers:
 
