@@ -1,3 +1,5 @@
+This guide was translated to [Japanese](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html) you can find it on the site of [oss.infoscience.co.jp](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html).
+
 You can host a fully federated Friendica site at home using DynDns or a similar dynamic DNS service service - either on a physical computer of its own or in a Virtual Box. We have a ready-made and very easily configured Virtual Box image for this purpose. It makes 'home Friendica' a viable option for a great many people - not just 'geeks'.
 
 **A couple of explanations**
