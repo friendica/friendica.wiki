@@ -1,0 +1,3 @@
+Running Friendica on a Virtual Private Server (VPS) may initially require more work and expertise than installing on a shared host. The plus side is that compatibility issues almost never occur if your server OS is Linux - and you have considerably more control over the environment, too. For instance, that makes it much easier to use the server for other applications and projects alongside Friendica.
+
+That said, it's worth repeating: If you have never worked with Linux before and Friendica is the first thing you have ever installed on a server, you are probably best advised to use a shared host or the Virtual Box image (see here: http://friendica.com/download ).
