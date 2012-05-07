@@ -2,10 +2,10 @@ Running Friendica on a Virtual Private Server (VPS) may initially require more w
 
 That said, it's worth repeating: If you have never worked with Linux before and Friendica is the first thing you have ever installed on a server, you are probably best advised to use a shared host or the Virtual Box image (see here: http://friendica.com/download ).
 
-Here are links to some VPS providers that users have reported as reasonably priced and reliable.
+Here are links to some VPS providers that users have reported as reasonably priced and reliable (prices and exchange rates cited for May 2012):
 
-* https://www.fitvps.com/ - /month (inc. VAT)
-* http://www.b2vps.com/ - .95/month
+* https://www.fitvps.com/ - $6/month (inc. VAT)
+* http://www.b2vps.com/ - $9.95/month 
 * http://strato.de - €7.90 (~0.40)/month
 * http://hosteurope.de - €12.99 (~7.10)/month
 * http://www.greatnet.de – € 9.99 (~3/month
