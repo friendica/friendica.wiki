@@ -34,6 +34,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Friendica - Das wirklich freie, offene und dezentrale soziale Netzwerk](http://sasiflo.de/page/friendica-das-wirklich-freie-offene-und-dezentrale-soziale-netzwerk) by sasiflo
 * [Wie Friendica und Diaspora funktionieren](http://faldrian.tumblr.com/post/22608049015/wie-friendica-und-diaspora-funktionieren) by Faldrian
 * [Decentralized Social Networks Do Exist](http://techditz.russwurm.org/blogs/2012/05/04/decentralized-social-networks-do-exist/) by Laurel Russwurm
 * [Journal : J'aimerais tant aimer les réseaux sociaux décentralisés](http://linuxfr.org/users/ploum/journaux/j-aimerais-tant-aimer-les-reseaux-sociaux-decentralises) by ploum
