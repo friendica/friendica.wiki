@@ -1,0 +1,8 @@
+The updated posterous requires the user to enter and store their api_token and site_id, in addition to usename (which is the e-mail address associated with your posterous acct) and password in their settings->connector settings->posterous.
+
+To find your api_token, go to http://posterous.com/api and in the top of the page, under "Working with Users" / "Retrieve the current user's information", click "view token".  A pop-up will show you your api_token.
+
+I'll be back shortly and tell you how to find your site_id, as soon as I recall how I found mine.
+
+[https://free-haven.org/u/tony tony@free-haven.org]
+
