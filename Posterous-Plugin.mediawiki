@@ -6,7 +6,9 @@ If you do not know your site_id, you can get it wit this page: [[http://tonybald
 
 Be aware, however, this will return only 1 site_id, so if you have more than one posterous site, this is not going to be helpful.  For those with only a single, personal posterous, this works.
 
-See [[http://posterous.com/api]] for instructions to retreive a list of sites and their relevant data (including site_id).
+See [[http://posterous.com/api]] for instructions to retreive a list of sites and their relevant data (including site_id), or, if you use gnu/linux or any other system with bash, use the script at the bottom of [http://tonybaldwin.me/hax/doku.php?id=misc:findpostid this page].
 
 [https://free-haven.org/u/tony tony@free-haven.org]
+
+
 
