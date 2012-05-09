@@ -2,7 +2,7 @@ The updated posterous requires the user to enter and store their api_token and s
 
 To find your api_token, go to http://posterous.com/api and in the top of the page, under "Working with Users" / "Retrieve the current user's information", click "view token".  A pop-up will show you your api_token.
 
-If you do not know your site_id, you can get it with this page: [[http://tonybaldwin.me/mine/findpostid.php]], or use the bash script at the bottom of [http://tonybaldwin.me/hax/doku.php?id=misc:findpostid this page].
+If you do not know your site_id, you can get it with [http://tonybaldwin.me/mine/findpostid.php this page], or use the bash script at the bottom of [http://tonybaldwin.me/hax/doku.php?id=misc:findpostid this page].
 
 Be aware, however, this will return only 1 site_id, so if you have more than one posterous site, this is not going to be helpful.  For those with only a single, personal posterous, this works.
 
