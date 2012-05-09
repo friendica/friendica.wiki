@@ -18,6 +18,7 @@
 * [[How-to:-Friendica’s-Facebook-connector]]
 * [Quick installation guide for beginners] (http://friendica.com/node/27)
 * [[How-to:-Hosting-a-Friendica-site-at-home]]
+* [[Posterous-Plugin]] - user's how to configure posterous plugin
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
@@ -51,7 +52,7 @@
 * [Friendica brings forums back](http://blog.farrent.de/?p=174) by Martin Farrent
 
 ### 2011
-* [The Free Web](https://tonybaldwin.wordpress.com/2011/10/05/the-free-web/) by Tony Baldwin
+* [Farcebork: The Free Web](http://www.farcebork.com) by Tony Baldwin
 * [Friendika – an Alternative to Diaspora?](http://annewalk.me/2011/09/friendika-an-alternative-to-diaspora/) by Anne Walk
 * [Instalando Friendica... ¿Qué es friendica?](http://archuser.blogspot.com/2011/12/friendica-nuestra-red-social-es.html) by Miguel Aguilar
 * [Friendika: liberdade e privacidade levadas à sério](http://teia.bio.br/node/4697) by Frederico G. Guimarães
