@@ -193,6 +193,12 @@ On the other hand, if you're a community server, you can probably manage a few t
 Server impact - rather high for a private server, damn high indeed for a community server, debilitating for a public server. 
 Impact to support requests - high. The connector isn't 100% perfect (mostly, because the API isn't terribly good), but damn, will you know about it. You'll be asked to fix things that are often hard to fix, but normally impossible.
 
+*Facebook Restrict*
+Install this addon and Facebook users will not be able to link friends. Existing users that are linking friends will not be affected.  They'll still be able to "throw things over the wall", and get coments on their post, their friends just won't be integrated with their Friendica contacts as indistinguishable from free web users.
+
+Server impact - beneficial.  This plugin exists solely to release server load.  An essential plugin for all websites using Facebook - at least initially while you judge it's resource demands.
+Impact to support requests - high, if you do it after the fact.  Probably low if you do it from the offset.
+
 *Geonames*
 Use Geonames service to resolve nearest populated location for given latitude, longitude. Geonames takes latitude and longitude of where you're at (if you turn on "use browser location" in your settings) and tries to find the nearest population center.
 
