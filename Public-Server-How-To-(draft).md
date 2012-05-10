@@ -1,0 +1,426 @@
+***So, You want to run a community server... (Part One - Getting Started)***
+
+Running a public or community Friendica server requires special consideration of every step. The effects of every step you take are multiplied by the number of members you have, meaning even minor considerations for personal servers become big deals for public servers. 
+
+The first thing you need to decide is whether you are going to run a _community_ server or a _public_ server.  A community server caters for a specific group of people - your community centre, or church, perhaps - whereas a public server caters for the public at large.
+
+The distinction is important.  On the one hand, if you are a public server and choose to accept or deny registrations arbitrarily you make the whole project look bad and everyone will think you're smelly and ugly.  On the other hand, if you're a community server that tried to allow arbitrary people to sign up, you'd quickly run out of resources.  Everybody would think you smell nice, and are pretty, but your site would be rubbish.
+
+Both types of site have lots in common, but there are some important differences too.  A community server knows how many users it will have and purchase resources accordingly.  A public server will either have to upgrade frequently, or keep an eye on it's resources carefully to know when to stop accepting sign ups.
+
+Once you've decided which type of site you want, it's time to set up and install your server.
+
+Choosing the right initial environment is a fundamental part of managing a public or community server.
+
+1. If at all possible, use Debian. In addition to the many other benefits of choosing Debian as your server OS, the fact is everybody else (or at least, those most active in offering help in the public groups of Friendica) does. When you have problems later - and even the most experienced among us do from time to time - you'll find it much harder to get support and spend more time on search engines if you're using a different distro. This isn't (just) evangelism, we've already had users on CentOS and Fedora who had to wait _hours_ to find support because nobody else is familiar with the particular quirks of their systems. If you really know your way around, and you know where all your configuration and log files are without help, feel free to use something else, but unless you're intimate with your OS of choice, stick with Debian.
+
+Ubuntu isn't Debian.
+
+2. Use Nginx. Nginx is so massively superior to Apache you can handle literally an order of magnitude more Friendica users on an nginx server than an Apache server in some circumstances.  We have real life examples of existing public servers with the same resources where the nginx servers have ten times the number of members the Apache servers can handle. For bonus points, using Debian and Nginx lets you use the Debian install script to setup your server automagically in ten minutes flat.
+
+3. Drop the WWW. Some people still go to the effort of inserting www into web addresses, for some reason. This breaks things. Use an nginx rule to redirect http://ww.domain.com traffic to plain old http://domain.com
+
+4. Decide whether or not you're going to use SSL now. If you are, you need to mandate it. You can't have a site that allows http and https for one reason - Internet Explorer. Despite being arguably the worst piece of software ever created, it's still used by one in three people who will be presented with mixed content warnings on every page if there is a single non-SSL element on an SSL page, or vice-versa. It can also break OpenID logins with some (mostly self-hosted) providers.
+
+Don't use a self-signed certificate. They're very, very annoying for technical users, and a deal breaker for normals. Get a free certificate from StartSSL instead.
+
+5. If you need a graphical control panel, use Webmin. Your webserver is going to crash, or start spewing out 504s at some point, and it's times like this that you really need to see what's going on. If you need a web based interface for this, you're screwed if you use something that relies on your webserver, but webmin runs on it's own separate (and resource minimal) webserver, so you can access it even if your site is down.
+
+6. Don't stick random crap on your server.  Your public/community site should share a server with a mail server (ideally - for the reasons in point 1 - Postfix) and not much else.  You might, in some cases, like a jabber server too, but don't push it.  Installing wikis, blogs, and other sites willy-nilly is just asking for trouble.
+
+7. Don't use command line tools.  Yes, they're quicker, yes, they're often easier.  But it's also much easier to typo, or use a wrong command.  Even if (often precisely because!) you're copy-pasting from somebody else.  You're not just messing about with your own site - many other users are depending on you too.
+
+8. Don't use unorthodox solutions.  If you read a how-to on the official wiki and it says "Click the button that says..." and somebody on the forum gives you some SQL to execute, and nginx rule, and tells you to install a proxy, then maybe, just maybe, whoever wrote the how-to is the person you should listen to.
+
+
+***Configuration***
+
+Now you've chosen the right environment and got Friendica installed, you need to do some configuration. You need to put more effort into this than somebody on a private server for the simple reason, other people are using your site.
+
+1. Site Name. In most instances, you can call your site Colin if you like, and it won't make a bit of difference. There are two places it is important though - your front page will, by default, pronounce "Welcome To $SiteName" where $SiteName is the value you put in this field.  If you are a public server, this will also be your site name as listed in the public server directory. If you change the front page, and choose not to be listed as a public server, go ahead and call it Colin, but if you don't change your front page, or do get listed as a public server, put something suitable here.
+
+2. Banner/Logo. This is actually a HTML box where you can put anything at all. You would normally want a logo and your site name in this box, but you can include any arbitrary HTML you want. Bear in mind that each theme will apply it's own style sheet to this entry and it can appear very different in each. The Dispy themes have very large, left aligned text here, for example, and Diabook very small centre aligned text. Make sure your logo links to your home address. If you allow both SSL and non-SSL traffic (which you shouldn't), use <a href="/"> for the home link to avoid switching scheme.
+
+3. System Language. On a public server, the system language should normally be set to English, even if you're not English. Friendica will attempt to autodetect the language specified by your visitors browsers. If you have a translation installed for that language, the site will select the correct one automatically. Only if this fails, will the language fall back to the default specified here. English is the de-facto language of the internet and the usual choice here.  If you are targeting people from a particular country, go ahead and set their language as the default.  If you're a community server, you should set this to the language your particular community speaks.
+
+4. System Theme. This specifies the default theme for vistors to the website, and members who are not logged in (note you must first activate themes from the "theme" menu). Diabook is the most "newbie friendly" theme, but it has a draw back - it doesn't yet work in internet explorer. The Duepunto themes are the most basic, and should work in most browsers, but they're also the least "shiney". The Comix font is missing from some systems, though the theme still looks nice without it.  Other than these considerations, your system theme is a matter of taste.  Remember, for some reason, users never seem to find the theme options.  You should use the theme you think most people will find easiest to use, not necessarily the one you personally use.  For example, I personally use dispy-dark, but I find my users need less help if my system theme is Diabook.
+
+5. SSL policy. If you allow SSL and Non-SSL connections, which you shouldn't for the reasons explained in the earlier section, you should set this to no SSL policy. If you do this, you need to provide a way for users to switch between the two. I use two small padlock icons - one open, one closed - in the Banner/Logo area to achieve this. If you don't have SSL at all, you should also use this option. If you mandate SSL, select the Force all links to use SSL option.
+
+If you use a self-signed SSL certificate, don't run a public or community server.
+
+6. Register text. This is a plain text field that will be place prominently on the register page. If your site requires approval, you might like to point it out here. Likewise, if you have forbidden email domains or problems with a particular email supplier receiving your emails, you could add that here. If you are a community server, you should use this field to remind people which community you accept members from.
+
+I use the following text in this field: "Before you sign up, remember the best way to protect your data is to host your own. Hosting your own Friendica account is both easy and rewarding. For more information, visit: http://friendica.com/download".  Let's not forget, Friendica is _supposed_ to be decentralised, and public servers are supposed to be a last resort.  Of course, community sites should not include this text.
+
+7. Register policy. This is self-explanatory. Open means people can register, and sign up. Requires Approval means members can sign up, but their account will remain pending until you review and accept their registration (this is the option community servers should choose). Closed means you do not accept sign ups at all. Note there is the possibility of a further option here - the back end code allows for an invitation only system. This has not been implemented yet, but if you have a resident geek, it would be very easy to create a plugin or module to bring this about.
+
+It is very poor form to be listed on the public server list with a "requires approval" setup if you reject members arbitrarily.  This option is to help you deal with bot sign ups and spam, not to cherry pick users.  If you want to cherry pick users, you should not ask to be listed as a **public** server.  Yes, I've got people I really don't want on my server too - but that's the price you pay for serving the **public**.
+
+8. Block multiple registrations. This stops users creating a second account with the same email address to be used as a community forum/page, or a second personal account.  If you're trying to maximise resources, limit your users to one account each, and disallow the creation of pages.  Pages are lower in resources than user accounts by a long way, but they soon add up if you've got a lot of them.
+
+9. OpenID support. If this option is turned on, users will be able to create an account and log in using their OpenID. Warning: with mixed SSL policies, you shouldn't allow OpenID as it causes some providers to fart.
+
+10. Full Name Check. This will ensure users enter what looks like a full name - any two words "look" like a new name. What this is really for is stopping bots creating spam accounts. Leave it turned off unless you have a problem with bots.
+
+11. Maximum Image Filesize. This is, as the name suggest, the maximum image size in bytes. The default size offers a good compromise between image quality and resource demands. If you've got a lot of disk space, you might like to turn it up, but remember, images can very quickly use lots of space. You (might, I don't actually know, since mine is quite large anyway - somebody else verify this in the edit) have to adjust the maximum filesize in php.ini too.
+
+12. Allowed Friend Domains. Leaving this field empty will allow your sever to connect with any other sites. If you want your members to only connect to people on the same site fill in your own domain name.
+
+Sites entered into this box are whitelisted, enabling people on your site to connect to other people on your site, and on sites listed here, but nobody else. Use a comma to separate white listed domains. Eg
+
+example.com,example1.com,example2.com
+
+13. Allowed email domains. Similar to Allowed Friend Domains, this whitelist allows you to accept only email addresses for signups from certain providers. Leaving this field blank allows registration from all email domains. Adding an email domain to this list allows only the whitelisted domains. To include more than one domain, provide a comma separated list, as above, eg:
+
+hotmail.com,gmail.com,mail.ru,bol.bg
+
+If you're running a community server rather than a public server, or if you're a teacher, you can use this to restrict registration to people who have email addresses with your organisation.
+
+14. Block Public. This will block public access to your directory and member profiles, and make sure only your front page will be indexed by search engines. This is probably bad for public servers.  Community servers - especially those whose users are minors - may find this a useful option.
+
+15. Force Publish. This forces all members to be listed in the sites local directory. This will probably be viewed negatively if used on a public server. However, on a community server it allows everybody to know who else is a member, and therefore, who can potentially see their posts.
+
+16. Show Community Page. This will create a new tab that displays recent public posts by members of your websites, and comments to public posts on your website from remote users. This is good for giving new members instantly accessible content (though they won't be able to comment on anything until adding the posters as a contact), but it costs in bandwidth and CPU as the page gets indexed by search engines.
+
+17. Enable ostatus support. This allows your members to connect to ostatus members (statusnet, identi.ca, etc). All ostatus posts are public, and so can be a privacy hazard. If you have a public server, you probably need to leave this on - we tend to get a lot of ostatus users.  If you're a community server, or are particularly privacy conscious, you may wish to turn it off.
+
+18. Enable Diaspora support. This allows your users to connect to Diaspora members. This comes with privacy concerns - posts do not get deleted or edited on the Diaspora network. It also proves a nightmare with support requests. Users often cannot connect to the larger Diaspora pods due to problems on Diaspora's end, then blame you. However, a lot of new Friendica users come from the Diaspora network and want a way to keep in touch with their Diaspora contacts. Think carefully and weigh up the pro's and con's for yourself. Allow only Friendica contacts will override this setting.
+
+19. Only allow Friendica contacts. Exactly what it says on the tin - users can only add other Friendica contacts. No Diaspora, ostatus, RSS, or email. Just Friendica.  This is wonderful for resources, you'll save a lot.  Community servers should really consider this option.  There is no lying - public servers would benefit from this too, but if you're hosting a public server, the chances are you doing so to help the project, and sadly, your members will still want their Diaspora and Facebook contacts.  It's a sacrifice, but probably one worth paying in the long term.
+
+20. Global Directory Update URL. This is the URL of the global directory you would like members of your site who opt in to be listed in the global directory to use. There is only one global directory at the moment. Either leave the field as it is, or leave it blank to disable profiles being submitted to the local directory.
+
+21. UTF-8 Regular Expressions. UTF-8 is fantastic. Regexs are awesome. I have this switched on, but I haven't actually got a clue what it does.  Somebody else will have to fill this in in the edit.
+
+22. Verify SSL. This turns on strict SSL checking, which will make your site check it's communicating with sites using certificate authority SSL certificates. This means sites using self-signed SSL certificates will not be able to connect to your site.  This might arguably be a good thing.  Self-signed SSL certificates will generate warnings that users just don't understand and in many cases, make them leave immediately.  On the other hand, you'll miss out on some perfectly good contacts who refuse to bow to the SSL cartel, even with a free certificate from StartSSL.  If I had to make the call?  Unless you really know what you're doing, or you have particular security concerns, leave this unselected.
+
+23. Proxy URL
+
+24. Proxy User
+
+I don't know what either of those do either. I mean, it's obvious, but I don't know the specifics. I'm guessing this is for people hosting at home?
+
+25. Network Timeout. This is the number of seconds before your server gives up trying to talk to a remote server. Initially, you should leave this value at the default. However, as you get bigger and things get slower, increasing this can reduce timeout errors. Increase it slowly, until people stop complaining of errors, and start complaining of things "taking ages" instead.
+
+26. Delivery interval. This reduces system load by using a delay between background delivery processes. The recommend values as displayed should be used, however, increasing this number slightly can help if you start having problems.  Increase in intervals of one second at a time until things come back under control.
+
+27. Accounts abandoned after x days. This is the most overlooked and most useful weapon in tackling server load.  If you are a public server, most of your users will sign up, enable Facebook, then never return again. After x days, we'll stop polling their Facebook contacts (and other external resources) to save system resources. In many cases, after x days, it's like they never joined. As soon as they next log in, things will start working normally again. The smaller this number, the quicker you free up resources, but the more you annoy people who were just away for a few days. Finding the balance between too soon and too late is left will vary between the users of your particular server.
+
+
+
+***Plugins***
+
+
+*Blackout*
+This plugin blacks out your friendica node during a given period. This was created as part of the SOPA protests and while it may seem generally pointless, it isn't. If you are a school or a youth group, you can use it to turn your wesbite off after school, or at a certain time on a night. It will continue to work normally under the hood, so any content from external sites will still be delivered, ready and waiting for your members to read when the lights come back on.
+
+Server impact - none. 
+Impact to support requests - potentially high.
+
+*Blockem*
+
+This allows you to collapse the posts of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software.
+
+Server impact - negligible/none. 
+Impact to support requests - low.
+
+*Blogger Post Connector*
+
+This allows you to cross post to blogger based blogging services.  (Apparently doesn't work properly?  If it doesn't, fix this to say so in the edit.)
+
+Server impact - low. Potentially high if you get a lot of users posting to blogger with lots of posts, but this rarely happens. 
+Impact to support requests - low.
+
+*Bug Link*
+This displays a ladybird in the bottom left hand corner of every page linking to the Friendica bug tracker so your members can report bugs. You may be better posting to Friendica Support and letting somebody else report bugs for you if you have a lot of non-technical users.
+
+Server impact - negligible/none. 
+Impact to support requests - low, but likely to send support requests to developers instead of Friendica Support where they should be.
+
+*Calculator*
+This, well, adds a calculator to your apps menu.
+
+Server impact - negligible. 
+Impact to support requests - nil.
+
+*Community Home*
+
+This replaces your home page with the community tab of your Friendica server, showing recent posts, recent likes, recent images, and recent members. While it's fine in most cases, this is known not to work on certain configurations.  While communityhome respects all privacy settings, there are possibly privacy implications to this.  Some people may not expect their public posts to be, well, public.
+
+Server impact - low (?). 
+Impact to support requests - minor. Some themes have issues with community home, and that may give you some bug reports.
+
+*Converter*
+
+This adds a unit convertor app to your apps menus, allowing users to change units from one form to another. This is surprisingly useful in an international site where people use weird measurements like metres and kilogrammes.  Seriously, who thought the metric system was a good idea?
+
+Server impact - negligible. 
+Impact to support requests - nil.
+
+*Convert paths*
+This converts all links in your Friendica instance to the current http/https scheme. This is essential if you allow both http and https traffic, and have users who insist on using Internet Explorer.
+
+Server impact - low. 
+Impact to support requests - beneficial. IE users will no longer get mixed content warnings.
+
+*Dreamwidth Post Connector*
+This allows your users to cross post to dreamwidth blogs.
+
+Server impact - low. Potentially high if you get a lot of users posting to dreamwidth with lots of posts, but this rarely happens. 
+Impact to support requests - low.
+
+*Editplain*
+
+Allows your users to use a plain text editor instead of the TinyMCE rich text editor. This is an essential plugin. Not only does TinyMCE break some things (code, iframe and embed tags) from time to time, but it's also annoying for experienced users. Everytime somebody turns it off, you also save system resources.
+
+Server impact - negligible to negligibly beneficial, depending on it's popularity. 
+Impact to support requests - low...though somebody will turn it on and get confused at some point.
+
+*External cron*
+
+This uses an external service to trigger a cronjob. A form of "poor man's cron". This is an inefficient alternative to a true cron. If you need an external cron, you shouldn't run a community site for more than half a dozen members.
+
+Server impact - site killer. 
+Impact to support requests - low.
+
+*Facebook connector*
+
+This allows near seamless integration of Friendica with your Facebook account. Cross post to Facebook, and receive posts and comments from friends and pages in real time. If you are a community server, you should think twice about allowing Facebook due to high resource use. You definitely shouldn't use synchronise comments, but you should use real time updates.  You should definitely use Facebook restrict to block the linking of Facebook friends.  If you do not restrict Facebook use, your site will die eventually.  Even if you think you're fine, you're probably not - the rapidly expanding item table will also hurt like hell.
+
+On the other hand, if you're a community server, you can probably manage a few thousand Facebook contacts between your members.  If you have a small number of users - or lots of spare resources - you may be able to allow full Facebook.
+
+Server impact - rather high for a private server, damn high indeed for a community server, debilitating for a public server. 
+Impact to support requests - high. The connector isn't 100% perfect (mostly, because the API isn't terribly good), but damn, will you know about it. You'll be asked to fix things that are often hard to fix, but normally impossible.
+
+*Geonames*
+Use Geonames service to resolve nearest populated location for given latitude, longitude. Geonames takes latitude and longitude of where you're at (if you turn on "use browser location" in your settings) and tries to find the nearest population center.
+
+Server impact - low. 
+Impact to support - nil?  Potentially higher when you start getting people clicking the use browser location box.
+
+*Gnot*
+This pluin allows notification emails from Friendica to be properly threaded for Gmail users. On the surface, it sounds harmless, but it screws up threading for other mail clients. If you enable this plugin, half your life will be spent telling people to turn it off after they activated it for no reason.
+
+Server impact - negligible. 
+Impact to support requests - surprisingly high. (Note, maybe we should put it in big letters that this is for GMAIL only, not all mail).
+
+*Gravatar support*
+If there is no avatar image for a new user or contact this plugin will look for one at Gravatar.
+
+Server impact - low. 
+Impact to support requests - moderate. Lots of people get very angry when they discover WordPress gave them a gravatar without telling them. They blame you for it, and it takes some time to make them calm down, and understand whose fault it really is.
+
+*Insane Journal connector*
+Cross post to insane journal.
+
+Server impact - low. Potentially high if you get a lot of users posting to insane journal with lots of posts, but this rarely happens. 
+Impact to support requests - low.
+
+*Impressum*
+
+Adds an impressum/info page. This is required by law for German admins, but also useful for most people to have an about page anyway.
+
+Server impact - negligible. 
+Impact to support requests - potentially high, as it means users know who their admin is, but if you don't make it easy for them to find that out anyway, you've got no business running a community server.
+
+*IRC chat room*
+Adds an IRC chatroom to your apps menu.
+
+Server impact - negligible. 
+Impact to support requests - low, though you get a few people confused when they can't log in with jappix.
+
+*JappixMini*
+Add Facebook-like chat to your Friendica install, with the ability to automatically add your Friendica contacts, or connect to arbitrary jabber servers, including Facebook.
+
+Server impact - low/medium. Attaches to cronhooks when poller.php runs to grab the addresses of Friendica contacts. This has a low but noticable effect. But if you're already pushing things a bit, this could be a killer. 
+Impact on support requests - low/high depending on your users. Mostly, it just works, but it's a new plugin and still has a few bugs. On the other hand, most issues are caused by people running proxies, or using jappix and another client at the same time. Or geeks, in other words, who both deliver good bug reports, and understand that you can't fix everything, and are more forgiving if you can't help.
+
+*JS Uploader*
+This replaces the existing uploader with a javascript one. Don't use it, it breaks in many browsers.
+
+Server impact - negligible. 
+Impact to support requests - very high.
+
+*LDAP Authenticate*
+Authenticates a user against an LDAP directory.
+
+Server impact - dunno. 
+Impact to support requests - dunno.
+
+*Live Journal connector*
+Allows cross posting to Live Journal.
+
+Server impact - low. Potentially high if you get a lot of users posting to LiveJournal with lots of posts, but this rarely happens. 
+Impact to support requests - low.
+
+*MathJax*
+This allows users to include mathjax in posts.
+
+Server impact - negligible/high. The impact on your server is next to nothing, however, it connects to an external service to provide the service, and this can impact network performance negatively. 
+Impact on support requests - low. Anyone playing with it is intelligent enough to fix things themselves (unless you screwed up the install).
+
+*Membersince*
+Displays the date joined in profile pages.  There is potentially a privacy issue with this.  Some people might not want other people to know what date they joined on.
+
+Server impact - negligible. 
+Impact to support requests - negligible.
+
+*NameThing*
+Adds a random name generator to your apps menu.
+
+Server impact - negligible. 
+Impact to support requests - nil. 
+
+*NSFW*
+This adds a general purpose content filter, which collapses posts containing key words/phrases set by the user, rather like the ignore function on most forum software, but by scanning the content of posts, instead of by looking for usernames.
+
+Server impact - negligible. 
+Impact to support requests - low, but the regex doesn't always work for more complex terms, so it causes a few.
+
+*NumFriends*
+This allow users to set the number of friends shown in their profile side bar. With an increasing number of themes, this is essential, as it will be fugly in some themes with the default values.
+
+Server impact - negligible. 
+Impact to support requests - no effect, but makes dealing with "my contacts list is fugly" easier.
+
+*OpenStreetMap*
+This links the post location used for a particular map to an external OpenStreetMap site, which attempts to display it on a map.  An essential plugin.  Without this, post locations will redirect to google maps.  We really shouldn't be sending any traffic to Google.
+
+Server impact - negligible. 
+Impact to support requests - low, though you'll get some people who don't understand why non-locations set by some users don't link to a place (eg, my location is $BB5A, and lots of people just don't get the joke).
+
+*Page*
+This links all pages/groups/forums a user is a member of in their profile sidebar.
+
+Server impact - low. 
+Impact to support requests - negligible, directly.  It does make your pages more popular though, so if you've got a lot of them, you might feel this a tad.
+
+*Page Header*
+This allows you to set some text in the page header for important site announcements.
+
+Server impact - low. 
+Impact to support requests - beneficial; allows you to answer them pre-emptively.
+
+*Piwik Analytics*
+Allows you to use Piwiki across Friendica. Either install this on day one, or don't install it at all. People don't take kindly to having any kind of analytics added after they're started using a service.
+
+Server impact - dunno. 
+Impact to support requests - dunno.
+
+*Random Planet Imperial Edition*
+This is the same as random location, but using planets from StarWars or StarTrek, one of the two.
+
+Server impact - negligible. 
+Impact to support requests - low, but see OpenStreetMap.
+
+*Poor Man Cron*
+An alternative poor man's cron. Only use this if you don't have a choice. It is an inferior alternative to a true cron.  Don't run a community/public server if you need this.
+
+Server impact - site killer. 
+Impact to support requests - beneficial; you can't afford to have users if you need this.  No users means no support requests.
+
+*Posterus connector*
+Allows cross posting to Posterous.
+
+Server impact - it's unstable at the moment, don't allow it.
+Impact to support requests - high, wait until it's fixed properly.
+
+*Privacy image cache*
+Version 0.1 is buggy, so I don't use it, so I'm not certain.
+
+Server impact - could go either way. 
+Impact to support requests - ridiculously high when images on SSL were replaced to links with images instead.
+
+*Quick Comments*
+Allows two click comments.
+
+Server impact - negligible. 
+Impact to support requests - negligible.
+
+*Random place*
+Set a random location for each of your posts.
+
+Server impact - low. 
+Impact to support requests - negligible, but see OpenStreetMap.
+
+*Show more*
+Collapses long posts, and offers a "show more" option.
+
+Server impact - negligible. 
+Impact to support requests - high. If you can believe it, people have edited themes instead of just turning this off! They'd likely do the same the other way around as well though.
+
+*Smiley pack*
+A bunch of smileys to promote the spread of brain cancer.
+
+Server impact - low. 
+Impact to support requests - low, but you'll hate yourself for enabling it, and you'll have to spend some time telling sane people how to turn smileys off.
+
+*Adult smilies*
+A handful of adult smilies. Don't turn this on if you've got kids or self-righteous users.
+
+Server impact - negligible. 
+Impact to support requests - negligible.
+
+*Sniper*
+Inserts the Hot Shot Snipers game into your apps menu.
+
+Server impact - low. 
+Impact to support requests - negligible.
+
+*StatusNet Connector*
+This allows users to "remote control" an existing StatusNet account, rather than use the built in StatusNet support which would behave like a new account.
+
+Server impact - unsure, AFAIK only one person ever used it here. 
+Impact to support requests - setup the app for them, and low, leave them to do it themselves, then high.
+
+*TestDrive*
+Expires accounts after n days. Don't use this on a community server.
+
+*TicTacToe*
+Adds 3D Noughts and Crosses to your apps menu.
+
+Server impact - negligible. 
+Impact to support requests - negligible.
+
+*Tumblr connector*
+Allows users to cross post to Tumblr.
+
+Server impact - low. Potentially high if you get a lot of users posting to Tumblr with lots of posts, but this rarely happens. 
+Impact to support requests - low.
+
+*Twitter connector*
+Allows users to post to Twitter.
+
+Server impact - moderate; lots of people use it far too much. 
+Impact to support requests - low.
+
+*unhosted remote storage*
+Allows users to connect to unhosted remote storage.
+
+Server impact - dunno. 
+Impact to support requests - nobody uses it yet, but when they do, this is likely to be high.
+
+*Viewsrc*
+Adds a "view source" link to public posts. This is so essential, it should really be in core. You can't live without this addon.
+
+Server impact - negligible. 
+Impact to support requests - nil.
+
+*Widgets*
+Add friend/like widgets to other sites.
+
+Server impact - depends how much they're used. 
+Impact to support requests - low.
+
+*WordPress connector*
+Allow cross posting to WordPress.
+
+Server impact - low.  Potentially high if you get a lot of users posting to WordPress with lots of posts, but this rarely happens. 
+Impact to support requests - low to moderate. It seems to fart quite a lot on some self-hosted WordPress installs for unknown reasons.
+
+*Yourls*
+Specify a yourls shortener for use with StatusNet and Twitter, which work fine without one, so I don't know what this is for, really.
+
+Server impact - dunno. Impact to support requests - dunno.
+
