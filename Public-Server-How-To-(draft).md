@@ -475,7 +475,7 @@ The only other important setting is for your maximum daily registrations.  You c
 
 > $a->config['system']['max_daily_registrations'] = 123;
 
-where 123 is the number of users you'll allow per day.  This probably doesn't matter for community servers, or servers that require approval, but it's essential for public servers.  I had one user sign up, and then invite twenty friends.  They all activated Facebook, and had over 500 friends each.  Result, crippled server for everyone else.  Had max_daily_registrations been set to 5 or 10, that would never have happened.  Use this setting or you _will_ be hit like this eventually.
+where 123 is the number of users you'll allow per day.  This probably doesn't matter for community servers, or servers that require approval, but it's essential for public servers.  I had one user sign up, and then invite twenty friends.  They all activated Facebook, and had over 500 friends each.  Result, crippled server for everyone else.  Had `max_daily_registrations' been set to 5 or 10, that would never have happened.  Use this setting or you _will_ be hit like this eventually.
 
 
 If you look through your .htconfig.php file, you'll find another example setting with empty fields:
