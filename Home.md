@@ -35,6 +35,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Und raus bist du doch nicht – dank Friendica](http://theonetde.wordpress.com/2012/05/13/und-raus-bist-du-doch-nicht-dank-friendica/) by Ralpe
 * [Friendica im Test](http://d3j.de/blog/post/friendica-im-test/) by d3j
 * [Friendica - Das wirklich freie, offene und dezentrale soziale Netzwerk](http://sasiflo.de/page/friendica-das-wirklich-freie-offene-und-dezentrale-soziale-netzwerk) by sasiflo
 * [Wie Friendica und Diaspora funktionieren](http://faldrian.tumblr.com/post/22608049015/wie-friendica-und-diaspora-funktionieren) by Faldrian
