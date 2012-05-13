@@ -107,7 +107,7 @@ I don't know what either of those do either. I mean, it's obvious, but I don't k
 
 26. Delivery interval. This reduces system load by using a delay between background delivery processes. The recommend values as displayed should be used, however, increasing this number slightly can help if you start having problems.  Increase in intervals of one second at a time until things come back under control.
 
-27. Accounts abandoned after x days. This is the most overlooked and most useful weapon in tackling server load.  If you are a public server, most of your users will sign up, enable Facebook, then never return again. After x days, we'll stop polling their Facebook contacts (and other external resources) to save system resources. In many cases, after x days, it's like they never joined. As soon as they next log in, things will start working normally again. The smaller this number, the quicker you free up resources, but the more you annoy people who were just away for a few days. Finding the balance between too soon and too late is left will vary between the users of your particular server.
+27. Accounts abandoned after x days. This is the most overlooked and most useful weapon in tackling server load.  If you are a public server, most of your users will sign up, enable Facebook, then never return again. After x days, we'll stop polling their Facebook contacts (and other external resources) to save system resources. In many cases, after x days, it's as if they never joined. But as soon as they next log in, things will start working normally again. The smaller this number, the quicker you free up resources, but the more you annoy people who were just away for a few days. Finding the perfect balance between too soon and too late would be to know the users of your particular server perfectly. Since that is impossible, a rule of thumb might be this: 29 days are four weeks of vacation plus a day to sleep off jet lag. That could be a reasonable setting for a community server. If you're running a public server and experience problems, you may wish to reduce this figure to 14.  
 
 
 
@@ -115,21 +115,21 @@ I don't know what either of those do either. I mean, it's obvious, but I don't k
 
 
 *Blackout*
-This plugin blacks out your friendica node during a given period. This was created as part of the SOPA protests and while it may seem generally pointless, it isn't. If you are a school or a youth group, you can use it to turn your wesbite off after school, or at a certain time on a night. It will continue to work normally under the hood, so any content from external sites will still be delivered, ready and waiting for your members to read when the lights come back on.
+This plugin blacks out your friendica node during a given period. This was created as part of the SOPA protests and while it may seem generally pointless, it isn't. If you are a school or a youth group, you can use it to turn your website off after school, or at a certain time on a night. It will continue to work normally under the hood, so any content from external sites will still be delivered, ready and waiting for your members to read when the lights come back on.
 
 Server impact - none. 
 Impact to support requests - potentially high.
 
 *Blockem*
 
-This allows you to collapse the posts of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software.
+This allows you to collapse the posts and comments of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software - except that their contributions don't disappear entirely (you can click to un-obscure them).
 
 Server impact - negligible/none. 
 Impact to support requests - low.
 
 *Blogger Post Connector*
 
-This allows you to cross post to blogger based blogging services.  (Apparently doesn't work properly?  If it doesn't, fix this to say so in the edit.)
+This allows you to cross post to blogger-based blogging services. It's currently a generic plugin that needs to be amended for the specific service you wish to reach (copy, rename, adapt the code). So you will generally want to leave this one deactivated unless you are a developer with a use for it.
 
 Server impact - low. Potentially high if you get a lot of users posting to blogger with lots of posts, but this rarely happens. 
 Impact to support requests - low.
@@ -192,14 +192,14 @@ This allows near seamless integration of Friendica with your Facebook account. C
 
 On the other hand, if you're a community server, you can probably manage a few thousand Facebook contacts between your members.  If you have a small number of users - or lots of spare resources - you may be able to allow full Facebook.  A community server may find itself in a considerably better position than public servers when it comes to Facebook.  You are likely to be backed by your organisation, whereas most public servers are paid for by individuals.  This means you might be able to handle a more fully featured Facebook connector.  The safest bet is to restrict Facebook initially, and allow each of it's options one at a time, watching the resource demands closely until you find a level of integration you can sustain.
 
-Server impact - rather high for a private server, damn high indeed for a community server, debilitating for a public server. 
-Impact to support requests - high. The connector isn't 100% perfect (mostly, because the API isn't terribly good), but damn, will you know about it. You'll be asked to fix things that are often hard to fix, but normally impossible.
+Server impact - rather high for a private server, very high indeed for a community server, debilitating for a public server. 
+Impact to support requests - high. The connector isn't 100% perfect (mostly, because Facebook's API isn't terribly good), but damn, will you know about it. You'll be asked to fix things that are often hard to fix, but normally impossible.
 
 *Facebook Restrict*
-Install this addon and Facebook users will not be able to link friends. Existing users that are linking friends will not be affected.  They'll still be able to "throw things over the wall", and get coments on their post, their friends just won't be integrated with their Friendica contacts as indistinguishable from free web users.
+Install this addon and new users will not be able to link friends with the Facebook connector. Existing users that are linking friends will not be affected.  New users will still be able to "throw things over the wall" (post to Facebook), and get comments on their posts. But they won't see posts/threads initiated by their Facebook contacts.
 
-Server impact - beneficial.  This plugin exists solely to release server load.  An essential plugin for all websites using Facebook - at least initially while you judge it's resource demands.
-Impact to support requests - high, if you do it after the fact.  Probably low if you do it from the offset.
+Server impact - beneficial.  This plugin exists solely to release server load.  An essential plugin for all public/community websites using Facebook - at least initially while you judge it's resource demands.
+Impact to support requests - high, if you do it after the fact.  Probably low if you do it from the outset.
 
 *Geonames*
 Use Geonames service to resolve nearest populated location for given latitude, longitude. Geonames takes latitude and longitude of where you're at (if you turn on "use browser location" in your settings) and tries to find the nearest population center.
@@ -208,7 +208,7 @@ Server impact - low.
 Impact to support - nil?  Potentially higher when you start getting people clicking the use browser location box.
 
 *Gnot*
-This pluin allows notification emails from Friendica to be properly threaded for Gmail users. On the surface, it sounds harmless, but it screws up threading for other mail clients. If you enable this plugin, half your life will be spent telling people to turn it off after they activated it for no reason.
+This plugin allows notification emails from Friendica to be properly threaded for Gmail users. On the surface, it sounds harmless, but it screws up threading for other mail clients. If you enable this plugin, half your life will be spent telling people to turn it off after they activated it for no reason.
 
 Server impact - negligible. 
 Impact to support requests - surprisingly high. (Note, maybe we should put it in big letters that this is for GMAIL only, not all mail).
