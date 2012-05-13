@@ -1,12 +1,14 @@
-***So, You want to run a community server... (Part One - Getting Started)***
+***So, you want to run a community or public server... (Part One - Getting Started)***
 
-Running a public or community Friendica server requires special consideration of every step. The effects of every step you take are multiplied by the number of members you have, meaning even minor considerations for personal servers become big deals for public servers. 
+This document is about running Friendica servers for relatively large numbers of people, not about private servers for yourself and five to ten friends. If you are only thinking of setting up a server for yourself and your family or friends, you may find some interesting information in this how-to - but you can largely disregard warnings on issues like system overload. In essence, you will understand Friendica better after reading this document - but it's only a must-read for people intending to set up much larger sites.
+
+That's because running a public or community Friendica server requires special consideration of every step. The effects of every step you take are multiplied by the number of members you have, meaning that even minor issues for personal servers become big deals for public servers. 
 
 The first thing you need to decide is whether you are going to run a _community_ server or a _public_ server.  A community server caters for a specific group of people - your community centre, or church, perhaps - whereas a public server caters for the public at large.
 
-The distinction is important.  On the one hand, if you are a public server and choose to accept or deny registrations arbitrarily you make the whole project look bad and everyone will think you're smelly and ugly.  On the other hand, if you're a community server that tried to allow arbitrary people to sign up, you'd quickly run out of resources.  Everybody would think you smell nice, and are pretty, but your site would be rubbish.
+The distinction is important.  On the one hand, if you are a public server and choose to accept or deny registrations arbitrarily you make the whole project look bad and everyone will think you're smelly and ugly.  On the other hand, if you're a community server that tried to allow arbitrary people to sign up, you'd quickly run out of resources.  Everybody would think you smell nice, and are pretty, but your site would eventually grind to a halt.
 
-Both types of site have lots in common, but there are some important differences too.  A community server knows how many users it will have and purchase resources accordingly.  A public server will either have to upgrade frequently, or keep an eye on it's resources carefully to know when to stop accepting sign ups.
+Both types of site have lots in common, but there are some important differences too.  A community server knows how many users it will have and can purchase resources accordingly.  A public server will either have to upgrade frequently, or keep an eye on it's resources carefully to know when to stop accepting sign ups.
 
 Once you've decided which type of site you want, it's time to set up and install your server.
 
