@@ -430,3 +430,56 @@ Specify a yourls shortener for use with StatusNet and Twitter, which work fine w
 
 Server impact - dunno. Impact to support requests - dunno.
 
+
+***Advanced Options***
+
+There are a few options which do not yet have a section in the admin panel.  Unfortunately, they're also some of the more useful ones.
+
+*Managing Poller*
+
+Every time you see a spike in your RAM and CPU use, poller is running.  The really big spikes are when the poller is polling Facebook.
+
+If you followed the install instructions in install.txt, your cronjob will look like this:
+
+> */10 * * * *	cd /var/www/mywebsite; /usr/bin/php include/poller.php
+
+This makes poller.php run every ten minutes.  This is about right for a small community site of 5-10 members, but once you get up to the 100's of members, you can only dream of polling so quickly.  Decreasing the regularity of your poller has obvious negative consequences - content that has to be polled (RSS feeds, Facebook, Email) arrives less often, but running it less often means you're not using all your RAM all the time.
+
+Exactly what number you should set this to varies by your users.  In my personal experience, you should up it to 15 minutes by the time you have about 20 users, and once an hour by the time you have a hundred users.
+
+To change the interval, simply change the value 10.  For example, to make the poller run every half hour:
+
+> */30 * * * *	cd /var/www/mywebsite; /usr/bin/php include/poller.php
+
+or every hour:
+
+> */60 * * * *	cd /var/www/mywebsite; /usr/bin/php include/poller.php
+
+A feature related to this is the poller lockfile.  It used to be that poller could take half an hour or even more to run on a large public server.  This lead to the possibility that you could have two instances running at the same time...which made it take even longer, so a third started running, then a fourth, and you could quickly run out of RAM.   This has been mitigated very well recently, and doesn't happen like it used to, nevertheless, it's still a good idea to have a lockfile in place to stop multiple instances of poller running.
+
+To use a lockfile, add a line like this to your .htconfig.php file
+
+> $a->config['system']['lockpath'] = "/path/to/lockfile";
+
+This is a directory, not a file, and must be writeable by the webserver.  If you need a clearer example, I create a directory called "lockfile" in my Friendica root directory, and then use:
+
+> $a->config['system']['lockpath'] = "/var/www/mydomain/lockfile";
+
+**Other .htconfig.php settings**
+
+Most of these settings are self-explanatory, and have equivalents in the admin panel.  It is very important that you don't change settings here _and_ in the admin panel, as this can have unpredictable results.  For each setting, use one or the other.
+
+The only other important setting is for your maximum daily registrations.  You can add a line that looks like this to restrict the number of users who can join in one day:
+
+> $a->config['system']['max_daily_registrations'] = 123;
+
+where 123 is the number of users you'll allow per day.  This probably doesn't matter for community servers, or servers that require approval, but it's essential for public servers.  I had one user sign up, and then invite twenty friends.  They all activated Facebook, and had over 500 friends each.  Result, crippled server for everyone else.  Had max_daily_registrations been set to 5 or 10, that would never have happened.  Use this setting or you _will_ be hit like this eventually.
+
+
+If you look through your .htconfig.php file, you'll find another example setting with empty fields:
+
+>// If enabled, all items are cached in the given directory
+>$a->config['stem']['itemyscache'] = "";
+
+Do not be tempted to use this setting.  It does the job intended by the author, but is, as yet, untested by any public server.
+
