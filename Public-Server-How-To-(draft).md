@@ -18,13 +18,13 @@ Choosing the right initial environment is a fundamental part of managing a publi
 
 Ubuntu isn't Debian.
 
-2. Use Nginx. Nginx is so massively superior to Apache you can handle literally an order of magnitude more Friendica users on an nginx server than an Apache server in some circumstances.  We have real life examples of existing public servers with the same resources where the nginx servers have ten times the number of members the Apache servers can handle. For bonus points, using Debian and Nginx lets you use the Debian install script to setup your server automagically in ten minutes flat.
+2. Use Nginx. Nginx is so massively superior to Apache you can handle literally an order of magnitude more Friendica users on an nginx server than an Apache server in some circumstances.  We have real life examples of existing public servers with the same resources where the nginx servers have ten times the number of members the Apache servers can handle. For bonus points, using Debian and Nginx lets you use the [Debian install script](https://github.com/Keith2/lowendscript-ng) to setup your server almost automagically in ten minutes flat.  Literally.  
 
 3. Drop the WWW. Some people still go to the effort of inserting www into web addresses, for some reason. This breaks things. Use an nginx rule to redirect http://ww.domain.com traffic to plain old http://domain.com
 
 4. Decide whether or not you're going to use SSL now. If you are, you need to mandate it. You can't have a site that allows http and https for one reason - Internet Explorer. Despite being arguably the worst piece of software ever created, it's still used by one in three people who will be presented with mixed content warnings on every page if there is a single non-SSL element on an SSL page, or vice-versa. It can also break OpenID logins with some (mostly self-hosted) providers.
 
-Don't use a self-signed certificate. They're very, very annoying for technical users, and a deal breaker for normals. Get a free certificate from StartSSL instead.
+Don't use a self-signed certificate. They're very, very annoying for technical users, and a deal breaker for normals. Get a free certificate from StartSSL instead.  For more, see the [SSL How-To](https://github.com/friendica/friendica/wiki/Running-Friendica-with-SSL)
 
 5. If you need a graphical control panel, use Webmin. Your webserver is going to crash, or start spewing out 504s at some point, and it's times like this that you really need to see what's going on. If you need a web based interface for this, you're screwed if you use something that relies on your webserver, but webmin runs on it's own separate (and resource minimal) webserver, so you can access it even if your site is down.
 
