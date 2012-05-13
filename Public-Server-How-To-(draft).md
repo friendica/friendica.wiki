@@ -28,11 +28,11 @@ Don't use a self-signed certificate. They're very, very annoying for technical u
 
 5. If you need a graphical control panel, use Webmin. Your webserver is going to crash, or start spewing out 504s at some point, and it's times like this that you really need to see what's going on. If you need a web based interface for this, you're screwed if you use something that relies on your webserver, but webmin runs on it's own separate (and resource minimal) webserver, so you can access it even if your site is down.
 
-6. Don't stick random crap on your server.  Your public/community site should share a server with a mail server (ideally - for the reasons in point 1 - Postfix) and not much else.  You might, in some cases, like a jabber server too, but don't push it.  Installing wikis, blogs, and other sites willy-nilly is just asking for trouble.
+6. Don't stick random additional software on your server.  Your public/community site should share a server with a mail server (ideally - for the reasons in point 1 - Postfix) and not much else.  You might, in some cases, like a jabber server too, but don't push it.  Installing wikis, blogs, and other sites willy-nilly is just asking for trouble.
 
 7. Don't use command line tools.  Yes, they're quicker, yes, they're often easier.  But it's also much easier to typo, or use a wrong command.  Even if (often precisely because!) you're copy-pasting from somebody else.  You're not just messing about with your own site - many other users are depending on you too.
 
-8. Don't use unorthodox solutions.  If you read a how-to on the official wiki and it says "Click the button that says..." and somebody on the forum gives you some SQL to execute, and nginx rule, and tells you to install a proxy, then maybe, just maybe, whoever wrote the how-to is the person you should listen to.
+8. Don't use unorthodox solutions suggested by random geeks.  If you read a how-to on the official wiki and it says "Click the button that says..." and somebody on the forum gives you some SQL to execute, an nginx rule, and tells you to install a proxy... then maybe, just maybe, whoever wrote the how-to is the person you should listen to.
 
 
 ***Configuration***
@@ -122,7 +122,7 @@ Impact to support requests - potentially high.
 
 *Blockem*
 
-This allows you to collapse the posts and comments of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software - except that their contributions don't disappear entirely (you can click to un-obscure them).
+This allows you to collapse the posts and comments of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software - except that their contributions don't disappear entirely (you can click to un-obscure them). Note that your users can also ignore, block or delete contacts in their contacts settings. But Blockem has the additional advantage of obscuring comments by people you would rather not read in your friends threads. That means you can use it on people that aren't among your own contacts, but who annoy you in a forum or when they comment on your friends' contributions.
 
 Server impact - negligible/none. 
 Impact to support requests - low.
