@@ -449,9 +449,9 @@ If you followed the install instructions in install.txt, your cronjob will look 
 
 > */10 * * * *	cd /var/www/mywebsite; /usr/bin/php include/poller.php
 
-This makes poller.php run every ten minutes.  This is about right for a small community site of 5-10 members, but once you get up to the 100's of members, you can only dream of polling so quickly.  Decreasing the regularity of your poller has obvious negative consequences - content that has to be polled (RSS feeds, Facebook, Email) arrives less often, but running it less often means you're not using all your RAM all the time.
+This makes poller.php run every ten minutes.  This is about right for a private site but a community server can only dream of polling so quickly.  Decreasing the regularity of your poller has obvious negative consequences - content that has to be polled (RSS feeds, Facebook, Email) arrives less often, but running it less often means you're not using all your RAM all the time.
 
-Exactly what number you should set this to varies by your users.  In my personal experience, you should up it to 15 minutes by the time you have about 20 users, and once an hour by the time you have a hundred users.
+Exactly what number you should set this to varies by your users.  In my personal experience, you should initially set it up it to run ever 15 minutes initially.   By the time you have about 50 users, you should be polling around once every thirty minutes, and once an hour by the time you have a hundred users.
 
 To change the interval, simply change the value 10.  For example, to make the poller run every half hour:
 
