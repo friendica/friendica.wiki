@@ -6,7 +6,7 @@ That's because running a public or community Friendica server requires special c
 
 The first thing you need to decide is whether you are going to run a _community_ server or a _public_ server.  A community server caters for a specific group of people - your community centre, or church, perhaps - whereas a public server caters for the public at large.
 
-The distinction is important.  On the one hand, if you are a public server and choose to accept or deny registrations arbitrarily you make the whole project look bad and everyone will think you're smelly and ugly.  On the other hand, if you're a community server that tried to allow arbitrary people to sign up, you'd quickly run out of resources.  Everybody would think you smell nice, and are pretty, but your site would eventually grind to a halt.
+The distinction is important.  On the one hand, if you are a public server and choose to accept or deny registrations arbitrarily you make the whole project look bad.  On the other hand, if you're a community server that tried to allow arbitrary people to sign up, you'd quickly run out of resources and your site would eventually grind to a halt.
 
 Both types of site have lots in common, but there are some important differences too.  A community server knows how many users it will have and can purchase resources accordingly.  A public server will either have to upgrade frequently, or keep an eye on it's resources carefully to know when to stop accepting sign ups.
 
@@ -18,19 +18,19 @@ Choosing the right initial environment is a fundamental part of managing a publi
 
 Ubuntu isn't Debian.
 
-2. Use Nginx. Nginx is so massively superior to Apache you can handle literally an order of magnitude more Friendica users on an nginx server than an Apache server in some circumstances.  We have real life examples of existing public servers with the same resources where the nginx servers have ten times the number of members the Apache servers can handle. For bonus points, using Debian and Nginx lets you use the [Debian install script](https://github.com/Keith2/lowendscript-ng) to setup your server almost automagically in ten minutes flat.  Literally.  
+2. Use Nginx. Nginx offers superior performance to Apache and can handle around twice as many users on average - sometimes more.  For bonus points, using Debian and Nginx lets you use the [Debian install script](https://github.com/Keith2/lowendscript-ng) to setup your server almost automagically in ten minutes flat.  Literally.  You can, of course, use Apache without any problems if your server is already set up and installed, you just won't be able to host as many people on your site as an Nginx server.
 
-3. Drop the WWW. Some people still go to the effort of inserting www into web addresses, for some reason. This breaks things. Use an nginx rule to redirect http://ww.domain.com traffic to plain old http://domain.com
+3. Drop the WWW. Some people still go to the effort of inserting www into web addresses, for some reason. This breaks things. Use an nginx rule or Apache redirect to send http://www.domain.com traffic to plain old http://domain.com
 
 4. Decide whether or not you're going to use SSL now. If you are, you need to mandate it. You can't have a site that allows http and https for one reason - Internet Explorer. Despite being arguably the worst piece of software ever created, it's still used by one in three people who will be presented with mixed content warnings on every page if there is a single non-SSL element on an SSL page, or vice-versa. It can also break OpenID logins with some (mostly self-hosted) providers.
 
-Don't use a self-signed certificate. They're very, very annoying for technical users, and a deal breaker for normals. Get a free certificate from StartSSL instead.  For more, see the [SSL How-To](https://github.com/friendica/friendica/wiki/Running-Friendica-with-SSL)
+Don't use a self-signed certificate. They're very, very annoying for technical users, and a deal breaker for ordinary users. Get a free certificate from StartSSL instead.  For more, see the [SSL How-To](https://github.com/friendica/friendica/wiki/Running-Friendica-with-SSL)
 
 5. If you need a graphical control panel, use Webmin. Your webserver is going to crash, or start spewing out 504s at some point, and it's times like this that you really need to see what's going on. If you need a web based interface for this, you're screwed if you use something that relies on your webserver, but webmin runs on it's own separate (and resource minimal) webserver, so you can access it even if your site is down.
 
 6. Don't stick random additional software on your server.  Your public/community site should share a server with a mail server (ideally - for the reasons in point 1 - Postfix) and not much else.  You might, in some cases, like a jabber server too, but don't push it.  Installing wikis, blogs, and other sites willy-nilly is just asking for trouble.
 
-7. Don't use command line tools.  Yes, they're quicker, yes, they're often easier.  But it's also much easier to typo, or use a wrong command.  Even if (often precisely because!) you're copy-pasting from somebody else.  You're not just messing about with your own site - many other users are depending on you too.
+7. Don't use command line tools where they can be avoided.  Yes, they're quicker, yes, they're often easier.  But it's also much easier to typo, or use a wrong command.  Even if (often precisely because!) you're copy-pasting from somebody else.  You're not just messing about with your own site - many other users are depending on you too.
 
 8. Don't use unorthodox solutions suggested by random geeks.  If you read a how-to on the official wiki and it says "Click the button that says..." and somebody on the forum gives you some SQL to execute, an nginx rule, and tells you to install a proxy... then maybe, just maybe, whoever wrote the how-to is the person you should listen to.
 
@@ -55,9 +55,9 @@ If you use a self-signed SSL certificate, don't run a public or community server
 
 I use the following text in this field: "Before you sign up, remember the best way to protect your data is to host your own. Hosting your own Friendica account is both easy and rewarding. For more information, visit: http://friendica.com/download".  Let's not forget, Friendica is _supposed_ to be decentralised, and public servers are supposed to be a last resort.  Of course, community sites should not include this text.
 
-7. Register policy. This is self-explanatory. Open means people can register, and sign up. Requires Approval means members can sign up, but their account will remain pending until you review and accept their registration (this is the option community servers should choose). Closed means you do not accept sign ups at all. Note there is the possibility of a further option here - the back end code allows for an invitation only system. This has not been implemented yet, but if you have a resident geek, it would be very easy to create a plugin or module to bring this about.
+7. Register policy. This is self-explanatory. Open means people can register, and sign up. Requires Approval means members can sign up, but their account will remain pending until you review and accept their registration (this is the option community servers should choose). Closed means you do not accept sign ups at all. Note there is the possibility of a further option here - the back end code allows for an invitation only system. This has not been implemented yet, but if you have a resident geek, it would be fairly easy to create a plugin or module to bring this about.
 
-It is very poor form to be listed on the public server list with a "requires approval" setup if you reject members arbitrarily.  This option is to help you deal with bot sign ups and spam, not to cherry pick users.  If you want to cherry pick users, you should not ask to be listed as a **public** server.  Yes, I've got people I really don't want on my server too - but that's the price you pay for serving the **public**.
+It is very poor form to be listed on the public server list with a "requires approval" setup if you reject members arbitrarily.  This option is to help you deal with bot sign ups and spam, not to cherry pick users.  If you want to cherry pick users, you should not ask to be listed as a **public** server.  Yes, I've got people I really don't want on my server too - but that's the price you pay for serving the **public**.  If you have criteria for accepting or rejecting users, make your requirements clear on your website, and when you refuse an applicant make sure they know why, and they get a link to find other public servers - no email is ever sent to a rejected member unless you do so manually.
 
 8. Block multiple registrations. This stops users creating a second account with the same email address to be used as a community forum/page, or a second personal account.  If you're trying to maximise resources, limit your users to one account each, and disallow the creation of pages.  Pages are lower in resources than user accounts by a long way, but they soon add up if you've got a lot of them.
 
@@ -81,7 +81,7 @@ If you're running a community server rather than a public server, or if you're a
 
 14. Block Public. This will block public access to your directory and member profiles, and make sure only your front page will be indexed by search engines. This is probably bad for public servers.  Community servers - especially those whose users are minors - may find this a useful option.
 
-15. Force Publish. This forces all members to be listed in the sites local directory. This will probably be viewed negatively if used on a public server. However, on a community server it allows everybody to know who else is a member, and therefore, who can potentially see their posts.
+15. Force Publish. This forces all members to be listed in the sites local directory. This will probably be viewed negatively if used on a public server. However, on a community server it allows everybody to know who else is a member, and therefore, who can potentially see their posts.  Force Publish also _disables_ submissions to the global directory by default.
 
 16. Show Community Page. This will create a new tab that displays recent public posts by members of your websites, and comments to public posts on your website from remote users. This is good for giving new members instantly accessible content (though they won't be able to comment on anything until adding the posters as a contact), but it costs in bandwidth and CPU as the page gets indexed by search engines.
 
@@ -93,25 +93,17 @@ If you're running a community server rather than a public server, or if you're a
 
 20. Global Directory Update URL. This is the URL of the global directory you would like members of your site who opt in to be listed in the global directory to use. There is only one global directory at the moment. Either leave the field as it is, or leave it blank to disable profiles being submitted to the local directory.
 
-21. UTF-8 Regular Expressions. UTF-8 is fantastic. Regexs are awesome. I have this switched on, but I haven't actually got a clue what it does.  Somebody else will have to fill this in in the edit.
+21. Verify SSL. This turns on strict SSL checking, which will make your site check it's communicating with sites using certificate authority SSL certificates. This means sites using self-signed SSL certificates will not be able to connect to your site.  This might arguably be a good thing.  Self-signed SSL certificates will generate warnings that users just don't understand and in many cases, make them leave immediately.  On the other hand, you'll miss out on some perfectly good contacts who refuse to bow to the SSL cartel, even with a free certificate from StartSSL.  If I had to make the call?  Unless you really know what you're doing, or you have particular security concerns, leave this unselected.
 
-22. Verify SSL. This turns on strict SSL checking, which will make your site check it's communicating with sites using certificate authority SSL certificates. This means sites using self-signed SSL certificates will not be able to connect to your site.  This might arguably be a good thing.  Self-signed SSL certificates will generate warnings that users just don't understand and in many cases, make them leave immediately.  On the other hand, you'll miss out on some perfectly good contacts who refuse to bow to the SSL cartel, even with a free certificate from StartSSL.  If I had to make the call?  Unless you really know what you're doing, or you have particular security concerns, leave this unselected.
+22. Network Timeout. This is the number of seconds before your server gives up trying to talk to a remote server. Initially, you should leave this value at the default. However, as you get bigger and things get slower, increasing this can reduce timeout errors. Increase it slowly, until people stop complaining of errors, and start complaining of things "taking ages" instead.
 
-23. Proxy URL
+23. Delivery interval. This reduces system load by using a delay between background delivery processes. The recommend values as displayed should be used, however, increasing this number slightly can help if you start having problems.  Increase in intervals of one second at a time until things come back under control.
 
-24. Proxy User
+24. Poll interval.  As delivery interval, except the delay is applied to background polling processes.  Enter 0 to use the same interval as the delivery processes, as was the case before this option was introduced.
 
-I don't know what either of those do either. I mean, it's obvious, but I don't know the specifics. I'm guessing this is for people hosting at home?
+25. Maximum Load Average.  This sets the maximum load average before delivery and poll processes are deferred.  If you set this value too low, posts will back up and never be delivered or polled.  Too high and it doesn't offer any relief for your server.  This is a new feature, and has only really been tested by two public servers.  Don't play with it unless you really understand what you're doing or feel you are in a position to be able to experiment.
 
-25. Network Timeout. This is the number of seconds before your server gives up trying to talk to a remote server. Initially, you should leave this value at the default. However, as you get bigger and things get slower, increasing this can reduce timeout errors. Increase it slowly, until people stop complaining of errors, and start complaining of things "taking ages" instead.
-
-26. Delivery interval. This reduces system load by using a delay between background delivery processes. The recommend values as displayed should be used, however, increasing this number slightly can help if you start having problems.  Increase in intervals of one second at a time until things come back under control.
-
-27. Poll interval.  As delivery interval, except the delay is applied to background polling processes.  Enter 0 to use the same interval as the delivery processes, as was the case before this option was introduced.
-
-28. Maximum Load Average.  This sets the maximum load average before delivery and poll processes are deferred.  If you set this value too low, posts will back up and never be delivered or polled.  Too high and it doesn't offer any relief for your server.  This is a new feature, and has only really been tested by two public servers.  Don't play with it unless you really understand what you're doing or feel you are in a position to be able to experiment.
-
-29. Accounts abandoned after x days. This is the most overlooked and most useful weapon in tackling server load.  If you are a public server, most of your users will sign up, enable Facebook, then never return again. After x days, we'll stop polling their Facebook contacts (and other external resources) to save system resources. In many cases, after x days, it's as if they never joined. But as soon as they next log in, things will start working normally again. The smaller this number, the quicker you free up resources, but the more you annoy people who were just away for a few days. Finding the perfect balance between too soon and too late would be to know the users of your particular server perfectly. Since that is impossible, a rule of thumb might be this: 29 days are four weeks of vacation plus a day to sleep off jet lag. That could be a reasonable setting for a community server. If you're running a public server and experience problems, you may wish to reduce this figure to 14.  
+26. Accounts abandoned after x days. This is the most overlooked and most useful weapon in tackling server load.  If you are a public server, most of your users will sign up, enable Facebook, then never return again. After x days, we'll stop polling their Facebook contacts (and other external resources) to save system resources. In many cases, after x days, it's as if they never joined. But as soon as they next log in, things will start working normally again. The smaller this number, the quicker you free up resources, but the more you annoy people who were just away for a few days. Finding the perfect balance between too soon and too late would be to know the users of your particular server perfectly. Since that is impossible, a rule of thumb might be this: 29 days are four weeks of vacation plus a day to sleep off jet lag. That could be a reasonable setting for a community server. If you're running a public server and experience problems, you may wish to reduce this figure to 14.  
 
 
 
@@ -320,6 +312,36 @@ Allows you to use Piwiki across Friendica. Either install this on day one, or do
 Server impact - dunno. 
 Impact to support requests - dunno.
 
+*Public Server*
+As the name suggests, this is a plugin for public servers, and it's a vital one.  There is no admin interface for this plugin.  To use it, add any or all of these lines to your .htconfig.php file:
+
+When an account is created on the site, it is given a hard expiration date of 
+`$a->config['public_server']['expiredays'] = 30;`
+
+To set the default number of days for post expiry use:
+`$a->config['public_server']['expireposts'] = 30;`
+
+This is essential.  Once your item table gets up to half a million entries, even the best sites grind to a halt.  Hardly any users expire their posts, despite both the massive privacy and performance this offers.  Set a standard expiration time, or you'll regret it.
+
+Remove users who have never logged in after nologin days:
+`$a->config['public_server']['nologin'] = 30;`
+
+Before using this remember what happened when you joined Facebook.  You signed up to look at a photograph, then never looked at your account again for years...until suddenly all your friends turned up, and you got a million friend requests in one day.  It might be best to let old accounts live, if you can afford the space.
+
+Remove users who last logged in over flagusers days ago 
+`$a->config['public_server']['flagusers'] = 146;`
+
+If you use this, make sure you give it a large value.  If somebody goes on holiday to find their account is gone when they come back, they'll be very cross indeed.
+
+For users who last logged in over flagposts days ago set post expiry days to flagpostsexpire `$a->config['public_server']['flagposts'] = 90;`
+
+This expires posts of people who haven't logged in for this number of days when their posts are
+`$a->config['public_server']['flagpostsexpire'] = 146;`
+days old.
+
+Server impact: beneficial
+Impact to support requests: Low, if you take the above points into consideration.
+
 *Random Planet Imperial Edition*
 This is the same as random location, but using planets from StarWars or StarTrek, one of the two.
 
@@ -487,5 +509,4 @@ If you look through your .htconfig.php file, you'll find another example setting
 >// If enabled, all items are cached in the given directory
 >$a->config['stem']['itemyscache'] = "";
 
-Do not be tempted to use this setting.  It does the job intended by the author, but is, as yet, untested by any public server.
-
+Do not be tempted to use this setting.  It does the job intended by the author, but is still relatively untested by public servers, as yet, largely untested by public servers.
