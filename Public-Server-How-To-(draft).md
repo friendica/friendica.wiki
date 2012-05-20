@@ -318,26 +318,29 @@ As the name suggests, this is a plugin for public servers, and it's a vital one.
 When an account is created on the site, it is given a hard expiration date of 
 `$a->config['public_server']['expiredays'] = 30;`
 
+meaning accounts are deleted after this many days.  Do not use this for a public/community server.
+
 To set the default number of days for post expiry use:
 `$a->config['public_server']['expireposts'] = 30;`
 
-This is essential.  Once your item table gets up to half a million entries, even the best sites grind to a halt.  Hardly any users expire their posts, despite both the massive privacy and performance this offers.  Set a standard expiration time, or you'll regret it.
+This is essential.  Once your item table gets up to half a million entries, even the best sites grind to a halt.  Hardly any users expire their posts, despite both the massive privacy and performance this offers.  Set a standard expiration time, or you'll regret it.  Users can override this value.
 
 Remove users who have never logged in after nologin days:
 `$a->config['public_server']['nologin'] = 30;`
 
-Before using this remember what happened when you joined Facebook.  You signed up to look at a photograph, then never looked at your account again for years...until suddenly all your friends turned up, and you got a million friend requests in one day.  It might be best to let old accounts live, if you can afford the space.
+Before using this remember what happened when you joined Facebook.  You signed up to look at a photograph, then never looked at your account again for years...until suddenly all your friends turned up, and you got a million friend requests in one day.  It might be best to let old accounts live, if you can afford the space...but this option removes users who have not logged in for the number of days specified here.
 
-Remove users who last logged in over flagusers days ago 
+Remove users who last logged in over flagusers days ago.  
 `$a->config['public_server']['flagusers'] = 146;`
+
+This is not useful for new public/community servers, rather it is intended for sites created _before_ the public server plugin was enabled.  It will flag users for deletion when they haven't logged in for the number of days specified here:
 
 If you use this, make sure you give it a large value.  If somebody goes on holiday to find their account is gone when they come back, they'll be very cross indeed.
 
 For users who last logged in over flagposts days ago set post expiry days to flagpostsexpire `$a->config['public_server']['flagposts'] = 90;`
-
-This expires posts of people who haven't logged in for this number of days when their posts are
 `$a->config['public_server']['flagpostsexpire'] = 146;`
-days old.
+
+Use the first option to mark an account as inactive if a user hasn't logged in for that many days.  In the example, an account will be marked inactive if the user hasn't been logged in for 90 days.  Once a user has been marked inactive, we will expire their posts after the number of days specified in flagpostsexpire.  In the example, if an account is inactive, the posts belonging to that account will be deleted after 146 days.
 
 Server impact: beneficial
 Impact to support requests: Low, if you take the above points into consideration.
@@ -510,3 +513,7 @@ If you look through your .htconfig.php file, you'll find another example setting
 >$a->config['stem']['itemyscache'] = "";
 
 Do not be tempted to use this setting.  It does the job intended by the author, but is still relatively untested by public servers, as yet, largely untested by public servers.
+
+>$a->config['info'] = "foo";
+
+Replace "foo" with the text of your choice.  This will appear as the "additional info" text in the list of public servers.  This is the only place anybody will ever see your info text, and it is not required.  If you do fill it in, keep the text short - it shouldn't extend the depth of the box on the directory page.
