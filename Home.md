@@ -35,7 +35,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
-* [Friendica – One Stream for Everything](https://bruland.aquarius.uberspace.de/wordpress/?p=42) ([deutsche Fassung](https://bruland.aquarius.uberspace.de/wordpress/?p=44)) by Axel
+* [Friendica – One Stream for Everything](https://bruland.aquarius.uberspace.de/wordpress/?p=42) ([deutsche Fassung](https://bruland.aquarius.uberspace.de/wordpress/?p=44)) by Axel Bruland 
 * [Und raus bist du doch nicht – dank Friendica](http://theonetde.wordpress.com/2012/05/13/und-raus-bist-du-doch-nicht-dank-friendica/) by Ralpe
 * [Friendica im Test](http://d3j.de/blog/post/friendica-im-test/) by d3j
 * [Friendica - Das wirklich freie, offene und dezentrale soziale Netzwerk](http://sasiflo.de/page/friendica-das-wirklich-freie-offene-und-dezentrale-soziale-netzwerk) by sasiflo
