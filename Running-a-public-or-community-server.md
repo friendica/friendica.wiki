@@ -1,4 +1,4 @@
-***So, you want to run a community or public server... (Part One - Getting Started)***
+***Who is this document for?***
 
 This document is about running Friendica servers for relatively large numbers of people, not about private servers for yourself and five to ten friends. If you are only thinking of setting up a server for yourself and your family or friends, you may find some interesting information in this how-to - but you can largely disregard warnings on issues like system overload. In essence, you will understand Friendica better after reading this document - but it's only a must-read for people intending to set up much larger sites.
 
