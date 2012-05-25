@@ -100,12 +100,17 @@ After choosing the right environment and installing Friendica, you need to do so
 
 ***Plugins***
 
+Which plugins you enable depends on the functionality you wish to provide. The following list describes them from an administration point of view.
+
 
 *Blackout*
-This plugin blacks out your friendica node during a given period. This was created as part of the SOPA protests and while it may seem generally pointless, it isn't. If you are a school or a youth group, you can use it to turn your website off after school, or at a certain time on a night. It will continue to work normally under the hood, so any content from external sites will still be delivered, ready and waiting for your members to read when the lights come back on.
+This plugin blacks out your friendica node during a given period. This was created as part of the SOPA protests and while it may seem generally pointless now, it isn't. If you are a school or a youth group, you can use it to turn your website off after school, or at a certain time on a night. The system will continue to work normally under the hood, so any content from external sites will still be delivered, ready and waiting for your members to read when the lights come back on.
 
 Server impact - none. 
+
 Impact to support requests - potentially high.
+
+-----
 
 *Blockem*
 
