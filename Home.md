@@ -18,6 +18,7 @@
 * [[How-to:-Friendica’s-Facebook-connector]]
 * [Quick installation guide for beginners] (http://friendica.com/node/27)
 * [[How-to:-Hosting-a-Friendica-site-at-home]]
+* [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 
 ## External Resources
