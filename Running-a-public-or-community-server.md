@@ -118,7 +118,7 @@ Impact to support requests - potentially high.
 
 *Blockem*
 
-This allows you to collapse the posts and comments of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software - except that their contributions don't disappear entirely (you can click to un-obscure them). Note that your users can also ignore, block or delete contacts in their contacts settings. But Blockem has the additional advantage of obscuring comments by people you would rather not read in your friends threads. That means you can use it on people that aren't among your own contacts, but who annoy you in a forum or when they comment on your friends' contributions.
+This allows you to collapse the posts and comments of specific members so you don't have to read them. This is very similar to the "ignore" feature on most forum software - except that their contributions don't disappear entirely (you can click to un-obscure them). Note that your users can also ignore, block or delete contacts in their contacts settings. But Blockem has the additional advantage of obscuring comments by people you would rather not read in your _friends'_ threads. That means you can use it on people that aren't among your own contacts, but who annoy you in a forum or when they comment on your friends' contributions.
 
 Server impact - negligible/none. 
 
