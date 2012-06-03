@@ -68,7 +68,7 @@ Of course, from now on you must use nicknames rather than your email address to 
 
 **Settings**
 
-In the settings for the forum account, choose _Community/Celebrity Account_ under _Advanced Page Settings_. This will automatically approve all connection/friend requests as read-write contacts. But you can still block or delete contacts that violate your forum’s spirit or conditions of use.
+In the settings for the forum account, choose _Community/Celebrity Account_ under _Advanced Page Settings_. This will automatically approve all connection/friend requests as read-write contacts. But you can still block or delete contacts that violate your forum’s spirit or conditions of use. (To create a more closed and confidential forum, select _Private Forum_ as the account type and _Friends_ as the default group for new contacts. You will then have to approve members.)
 
 Also review the security and privacy settings. It’s usually advisable for a forum to publish its profile in the global directory and to display its profile to the public.
 
