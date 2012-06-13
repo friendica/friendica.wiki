@@ -200,7 +200,7 @@ Impact to support requests - low.
 
 Allows your users to use a plain text editor instead of the TinyMCE rich text editor. This is an essential plugin. Not only does TinyMCE break some things (code, iframe and embed tags) from time to time, but it's also annoying for experienced users. Every time somebody turns it off, you also save system resources.
 
-Server impact - negligible to negligibly beneficial, depending on it's popularity among your users. 
+Server impact - negligible to negligibly beneficial, depending on its popularity among your users. 
 
 Impact to support requests - usually low... though somebody will turn it on without understanding it and get confused at some point.
 
