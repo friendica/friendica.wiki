@@ -24,7 +24,6 @@
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
 * [Friendica resources](http://blog.farrent.de/?page_id=186) by Martin Farrent
-* [MathJax Addon for Friendika](http://diekershoff.homeunix.net/redmine/wiki/friendikaplugin/MathJax_Plugin) by Tobias Diekershoff
 * [Fren.Tcl and Friendi.Sh](https://github.com/tonybaldwin/Fren.Tcl) by Tony Baldwin
 * [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
 * [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
@@ -36,6 +35,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Developing for a Post-Facebook World; Friendica](http://www.linux-magazine.com/Online/Features/Friendica) by Bruce Byfield (LinuxMagazine Online)
 * [Friendica – One Stream for Everything](https://bruland.aquarius.uberspace.de/wordpress/?p=42) ([deutsche Fassung](https://bruland.aquarius.uberspace.de/wordpress/?p=44)) by Axel Bruland 
 * [Und raus bist du doch nicht – dank Friendica](http://theonetde.wordpress.com/2012/05/13/und-raus-bist-du-doch-nicht-dank-friendica/) by Ralpe
 * [Friendica im Test](http://d3j.de/blog/post/friendica-im-test/) by d3j
