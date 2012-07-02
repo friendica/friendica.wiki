@@ -35,6 +35,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Rethinking the social network: 3 open-source alternatives to Facebook](http://www.forbes.com/sites/wenjiazhao/2012/06/25/3-open-source-alternatives-to-facebook/) by Wenjia Zhao (forbes.com)
 * [Developing for a Post-Facebook World; Friendica](http://www.linux-magazine.com/Online/Features/Friendica) by Bruce Byfield (LinuxMagazine Online)
 * [Friendica – One Stream for Everything](https://bruland.aquarius.uberspace.de/wordpress/?p=42) ([deutsche Fassung](https://bruland.aquarius.uberspace.de/wordpress/?p=44)) by Axel Bruland 
 * [Und raus bist du doch nicht – dank Friendica](http://theonetde.wordpress.com/2012/05/13/und-raus-bist-du-doch-nicht-dank-friendica/) by Ralpe
