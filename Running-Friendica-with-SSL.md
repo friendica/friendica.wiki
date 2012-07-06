@@ -120,7 +120,7 @@ Now you need to merge the files:
 
 ``cat ssl.crt sub.class1.server.ca.pem > ssl.crt``
 
-There is a bug/feature, and this doesn't quite work properly. You now need to edit ssl.crt, so:
+In some configurations there is a bug, and this doesn't quite work properly. You may now need to edit ssl.crt, so:
 
 ``nano /foo/bar/ssl.crt``
 
