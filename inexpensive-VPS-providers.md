@@ -4,7 +4,7 @@ That said, it's worth repeating: If you have never worked with Linux before and 
 
 Here are links to some VPS providers that users have reported as reasonably priced and reliable (prices and exchange rates cited for May 2012):
 
-* https://www.fitvps.com/ - $6/month (inc. VAT)
+* https://www.fitvps.com/ - $5/month (inc. VAT)
 * http://www.b2vps.com/ - $9.95/month 
 * http://strato.de - €7.90 (~$10.40)/month
 * http://greenqloud.com - $11/month
@@ -13,6 +13,5 @@ Here are links to some VPS providers that users have reported as reasonably pric
 
 
 And this site specializes in finding and listing cheap offers:
-
 
 http://www.lowendbox.com/
