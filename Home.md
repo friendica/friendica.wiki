@@ -1,5 +1,5 @@
 ## Help
-* [Friendica Documentation and Resources](https://github.com/friendica/friendica/blob/master/doc/Home.md) from source tree, you can find these documents in your installation under "Help"
+* [Friendica Documentation and Resources](https://github.com/friendica/friendica/blob/master/doc/) from source tree, you can find these documents in your installation under "Help"
 
 
 ## Resources
