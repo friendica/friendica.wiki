@@ -39,6 +39,8 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Cyberunions Podcast Episode 57](http://cyberunions.org/cyberunions-podcast-episode-57-olympic-romney-shambles-he-wins-gold/#/vanilla/discussion/embed/?vanilla_discussion_id=0) (in the Tech block from 8:50)
+* [Friendica, das soziale Netzwerk der Zukunft](http://blog.zottel.net/2012/08/friendica-das-soziale-netzwerk-der.html) by Zottel
 * [Rethinking the social network: 3 open-source alternatives to Facebook](http://www.forbes.com/sites/wenjiazhao/2012/06/25/3-open-source-alternatives-to-facebook/) by Wenjia Zhao (forbes.com)
 * [Developing for a Post-Facebook World; Friendica](http://www.linux-magazine.com/Online/Features/Friendica) by Bruce Byfield (LinuxMagazine Online)
 * [Friendica – One Stream for Everything](https://bruland.aquarius.uberspace.de/wordpress/?p=42) ([deutsche Fassung](https://bruland.aquarius.uberspace.de/wordpress/?p=44)) by Axel Bruland 
