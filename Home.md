@@ -36,7 +36,7 @@
 * [Theme Gallery](http://frndk.de/gallery/)
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (early in development please contribute with reports to the author)‏
-* [T-Shirts and other stuff](http://705021.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
+* [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
 
 ## From the Blogs (sorted by date)
 ### 2012
