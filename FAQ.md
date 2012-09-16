@@ -9,7 +9,7 @@ Admins
 
 ## <a id="q1" /> Is it possible to have different avatars per profile?
 
-Yes.  On your Edit/Manage Profiles page, you will find a "change profile photo" link.  Clicking this will take you to a page where you can upload a photograph and select which profile it will be associated with.  To avoid privacy leakage, we only display the photograph associated with your default profile as your avatar in your posts.
+Yes.  On your Edit/Manage Profiles page, you will find a "change profile photo" link.  Clicking this will take you to a page where you can upload a photograph and select which profile it will be associated with.  To avoid privacy leakage, we only display the photograph associated with your default profile as the avatar in your posts.
 
 ## <a id="q2" />Can I configure multiple domains with the same code instance?
 You can do that. What you can't do is point two different domains at the same database.
