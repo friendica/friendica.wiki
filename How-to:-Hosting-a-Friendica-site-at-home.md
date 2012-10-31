@@ -1,3 +1,5 @@
+Currently not working due to crc errors with zip file, new zip file being created.
+
 This guide was translated to [Japanese](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html). You can find it on the site of [oss.infoscience.co.jp](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html).
 
 You can host a fully federated Friendica site at home. We have a ready-made VirtualBox image for this purpose. It makes 'home Friendica' a viable option for more people - not just 'geeks'. Installing the VirtualBox image is still more complicated than your average program, but in many cases it's significantly easier than installing Friendica from scratch.
