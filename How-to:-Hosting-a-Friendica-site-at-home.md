@@ -22,7 +22,7 @@ If you connect to the Internet via a network that uses a router, you should be a
 
 2) Install Virtual Box on your machine: [[https://www.virtualbox.org/]]. It's advisable to familiarize yourself with the program a little by reading the chapter **First steps** in its help pages. At the very least, for now, read sections 1.5 to 1.8. Be sure to read 1.9 later on, because it describes a very easy way to back up your server.
 
-3) Download and unzip this image: [[http://downloads.friendica.eu/Friendica.zip]]. Make a copy of it in case something goes wrong and you want to start over again.
+3) Download and unzip this image: [[http://downloads.friendica.eu/Friendica.zip]]. Make a copy of it in case something goes wrong and you want to start over again. (The zip currently online is defective. A new version will be uploaded)
 
 4) In Virtual Box, set up a new virtual machine for a Linux/Debian system, specifying the downloaded disk as your hard disk. 256 MB of RAM should suffice. The network mode should be set to "Bridged".
 
