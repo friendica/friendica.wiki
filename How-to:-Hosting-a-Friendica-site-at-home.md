@@ -1,4 +1,4 @@
-*Currently not working due to crc errors with zip file, new zip file being created.*
+**Currently not working due to crc errors with zip file, new zip file being created.**
 
 This guide was translated to [Japanese](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html). You can find it on the site of [oss.infoscience.co.jp](http://oss.infoscience.co.jp/friendica/wiki/How-to%253A-Hosting-a-Friendica-site-at-home.html).
 
