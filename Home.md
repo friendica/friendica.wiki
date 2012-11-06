@@ -7,7 +7,8 @@
 ## Resources
 * [User Google Group](https://groups.google.com/group/friendica)
 * [Developer Google Group](https://groups.google.com/group/friendica-dev)
-* [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons)
+* [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons) and even more [unofficial Addons](http://friendica-addons.com)
+* [Friendica Theme Collection](http://friendica-themes.com)
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
 * [Group/Forum Directory](http://dir.friendica.com/directory/forum)
 * [Bug Tracker](http://bugs.friendica.com/)
