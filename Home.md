@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* (L’article de l’invité du jour : connaissez vous Friendica ?)[http://blogs.lexpress.fr/silicon-valley/2012/11/07/larticle-de-linvite-du-jour-connaissez-vous-friendica/] by Joris Toro
 * (What’s the Next Big Social Media Platform?)[http://socialmediatoday.com/drew-hendricks/956216/what-s-next-big-social-media-site] by socialmediatoday
 * [Cyberunions Podcast Episode 57](http://cyberunions.org/cyberunions-podcast-episode-57-olympic-romney-shambles-he-wins-gold/#/vanilla/discussion/embed/?vanilla_discussion_id=0) (in the Tech block from 8:50)
 * [Friendica, das soziale Netzwerk der Zukunft](http://blog.zottel.net/2012/08/friendica-das-soziale-netzwerk-der.html) by Zottel
