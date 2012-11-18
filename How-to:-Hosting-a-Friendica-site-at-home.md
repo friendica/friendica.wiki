@@ -12,6 +12,8 @@ A "dynamic DNS" service is used to solve this problem. By obtaining an address l
 
 If you do decide to use DynDns itself as your dynamic DNS service, you'll find that new accounts are no longer free, as they once were. But you get a 14 day free trial and pay just $20 a year if you decide to keep the service - considerably less than for most shared hosting deals (and with the additional advantage of having your data on your own desk!). Also, you can register up to 30 hostnames in that basic deal - meaning that you can use your home server for other web services beside Friendica. Here's where to look: http://dyn.com/dns/dyndns-pro-free-trial/
 
+Another Dynamic DNS service recommended by Friendica users is available at: http://freedns.afraid.org/
+
 ## How to do it 
 
 **Network with a router**
