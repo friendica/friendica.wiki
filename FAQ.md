@@ -1,6 +1,5 @@
 Users
 * [Is it possible to have different avatars per profile?](#q1)
-* [Can I configure multiple domains with the same code instance?](#q2)
 * [What is the difference between blocked|ignored|archived|hidden contacts?](#q3)
 * [What happens when an account is removed? Is it truly deleted?](#q4)
 * [Can I subscribe to a hashtag?](#q5)
