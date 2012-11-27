@@ -44,7 +44,9 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
-* [Soziale Netzwerke: Diese Facebook-Alternativen sind einen Blick wert](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293.html) von Jo Bager bei spiegel.de ([page 3](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293-3.html) about ~f) 
+* [Friendica - The Network as of Today](http://diekershoff.homeunix.net/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
+* [Soziale Netzwerke - Alternativen zu Facebook](http://www.gulli.com/news/20311-soziale-netzwerke-alternativen-zu-facebook-2012-11-26) by gulli.com
+* [Soziale Netzwerke: Diese Facebook-Alternativen sind einen Blick wert](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293.html) by Jo Bager on spiegel.de ([page 3](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293-3.html) about ~f) 
 * [Tutorial instalando a rede social livre e distribuída Friendica no Debian 7.0 (Wheezy)](https://marcelo.juntadados.org/texts/tutorial-instalando-a-rede-social-livre-e-distribuida-friendica-no-debian-7-0-wheezy) by  Marcelo Soares Souza
 * [L’article de l’invité du jour : connaissez vous Friendica ?](http://blogs.lexpress.fr/silicon-valley/2012/11/07/larticle-de-linvite-du-jour-connaissez-vous-friendica/) by Joris Toro
 * [What’s the Next Big Social Media Platform?](http://socialmediatoday.com/drew-hendricks/956216/what-s-next-big-social-media-site) by socialmediatoday
