@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Using Friendica as a Content Aggregator](http://chriscase.cc/2012/12/using-friendica-as-a-content-aggregator/) by Chris Case
 * [Friendica - The Network as of Today](http://diekershoff.homeunix.net/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
 * [Soziale Netzwerke - Alternativen zu Facebook](http://www.gulli.com/news/20311-soziale-netzwerke-alternativen-zu-facebook-2012-11-26) by gulli.com
 * [Soziale Netzwerke: Diese Facebook-Alternativen sind einen Blick wert](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293.html) by Jo Bager on spiegel.de ([page 3](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293-3.html) about ~f) 
