@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2012
+* [Friendica in der Jugendarbeit?](http://erloest.wordpress.com/2012/12/11/friendica-in-der-jugendarbeit/) by Wolfgang Loest
 * [Using Friendica as a Content Aggregator](http://chriscase.cc/2012/12/using-friendica-as-a-content-aggregator/) by Chris Case
 * [Friendica - The Network as of Today](http://diekershoff.homeunix.net/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
 * [Soziale Netzwerke - Alternativen zu Facebook](http://www.gulli.com/news/20311-soziale-netzwerke-alternativen-zu-facebook-2012-11-26) by gulli.com
