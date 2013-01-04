@@ -6,6 +6,7 @@
 
 ## Resources
 * Mailing list: friendica at librelist dot com
+* IRC channel #friendica at irc.freenode.net
 * [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons) and even more [unofficial Addons](http://friendica-addons.com)
 * [Friendica Theme Collection](http://friendica-themes.com)
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
@@ -14,7 +15,6 @@
 * [Translation Teams](https://www.transifex.net/projects/p/friendica/)
 * [[DreamHost-Friendica-Install-Guide]]
 * [[inexpensive-VPS-providers]]
-* IRC channel #friendica at irc.freenode.net
 * [[Quick-Template-Guide]] for addons developers
 * [[Nginx Install Guide]]
 * [Using MariaDB With Friendica](https://github.com/friendica/friendica/wiki/Using-MariaDB-With-Friendica)
