@@ -5,8 +5,7 @@
 * [[FAQ]] - Frequently asked questions
 
 ## Resources
-* [User Google Group](https://groups.google.com/group/friendica)
-* [Developer Google Group](https://groups.google.com/group/friendica-dev)
+* Mailing list: friendica at librelist dot com
 * [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons) and even more [unofficial Addons](http://friendica-addons.com)
 * [Friendica Theme Collection](http://friendica-themes.com)
 * [Public Site Directory](http://dir.friendica.com/siteinfo)
