@@ -43,6 +43,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [1 Jahr mit Friendica](http://toktan.org/display/oha/235863) von Oliver
 * [29c3 Day 2](http://diekershoff.homeunix.net/tobias/2013-01-01/29c3-day-2) by Tobias Diekershoff and the [slides from the workshop at 29c3](http://diekershoff.net/misc/29c3/29c3-friendica-slides.pdf)
 
 ### 2012
