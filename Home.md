@@ -47,6 +47,8 @@
 * [29c3 Day 2](http://diekershoff.homeunix.net/tobias/2013-01-01/29c3-day-2) by Tobias Diekershoff and the [slides from the workshop at 29c3](http://diekershoff.net/misc/29c3/29c3-friendica-slides.pdf)
 
 ### 2012
+* [“Breaking down the walls”](http://networkcultures.org/wpmu/unlikeus/2012/12/07/breaking-down-the-walls-by-paul-sulzycki-unlike-us-reader/) by Paul Sulzycki
+* [Soziale Netzwerke – Ein Blick über den Tellerrand (Teil 3 Friendica)](http://www.follow-me-blog.de/socialmedia/soziale-netzwerke-friendica/) von Kai-Uwe Gutsch
 * [Friendica in der Jugendarbeit?](http://erloest.wordpress.com/2012/12/11/friendica-in-der-jugendarbeit/) by Wolfgang Loest
 * [Using Friendica as a Content Aggregator](http://chriscase.cc/2012/12/using-friendica-as-a-content-aggregator/) by Chris Case
 * [Friendica - The Network as of Today](http://diekershoff.homeunix.net/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
