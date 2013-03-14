@@ -43,6 +43,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Developing for a Post-Facebook World - Social and Private with Friendica](http://www.linux-magazine.com/Online/Features/Social-and-Private-with-Friendica) [Linux Magazine](http://www.linux-magazine.com/) - By Bruce Byfield
 * [Raus aus Facebook, Google+ & Co.](http://www.dradio.de/dlf/programmtipp/marktplatz/1953428/) Deutschlandfunk Sendung "Marktplatz"
 * [Providing a Friendica node](https://www.dseichter.de/blog/2013/02/07/providing-friendica-node/) by Daniel Seichter
 * [Burzenie murów, czyli jak powinna wyglądać sieć społecznościowa](http://superbelfrzy.wordpress.com/2013/01/23/burzenie-murow-czyli-jak-powinna-wygladac-siec-spolecznosciowa/) polish version of the _Breaking down the walls_ article linked below, translation by Adam Jurkiewicz
