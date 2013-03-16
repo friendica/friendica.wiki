@@ -44,6 +44,7 @@
 ## From the Blogs (sorted by date)
 ### 2013
 * [Friendica on Debian](http://blog.windfluechter.net/content/blog/2013/03/15/1604-friendica-debian) by Ingo Jürgensmann
+* [Eine Alternative zu Facebook: Friendica](http://nerdimpact.de/2013/03/eine-alternative-zu-facebook-friendica-2020/) by Sennewood
 * [Developing for a Post-Facebook World - Social and Private with Friendica](http://www.linux-magazine.com/Online/Features/Social-and-Private-with-Friendica) [Linux Magazine](http://www.linux-magazine.com/) - By Bruce Byfield
 * [Raus aus Facebook, Google+ & Co.](http://www.dradio.de/dlf/programmtipp/marktplatz/1953428/) Deutschlandfunk Sendung "Marktplatz"
 * [Providing a Friendica node](https://www.dseichter.de/blog/2013/02/07/providing-friendica-node/) by Daniel Seichter
