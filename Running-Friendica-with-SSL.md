@@ -106,7 +106,7 @@ Just restart Apache when you're done, whichever way you decide to do it.
 
 First, update to the latest Friendica code. Then follow the above instructions to get your free certificate. But instead of following the Apache installation instructions, do this:
 
-Upload your certificate. It doesn't matter where to, as long as Nginx can find it. Some people use ``/home/randomlettersandnumbers`` to keep it in out of paranoia, but you can put it anywhere, so we'll call it ``/foo/bar``.
+Get your certificated from the StartSSL "Toolbox".  Save it as ssl.cert, and upload it. It doesn't matter where to, as long as Nginx can find it. Some people use ``/home/randomlettersandnumbers`` to keep it in out of paranoia, but you can put it anywhere, so we'll call it ``/foo/bar``.
 
 You can remove the password if you like. This is probably bad practice, but if you don't, you'll have to enter the password every time you restart nginx. To remove it:
 
@@ -118,9 +118,9 @@ Now, grab the helper certificate:
 
 Now you need to merge the files:
 
-``cat ssl.crt sub.class1.server.ca.pem > ssl.crt``
+``cat ssl.cert sub.class1.server.ca.pem > ssl.crt``
 
-In some configurations there is a bug, and this doesn't quite work properly. You may now need to edit ssl.crt, so:
+In some older configurations there was a bug here, and this didn't quite work properly. You *may* now need to edit ssl.crt, so:
 
 ``nano /foo/bar/ssl.crt``
 
@@ -148,6 +148,8 @@ In ``/etc/nginx/sites-available/foo.com.conf`` you need something like:
     listen [::]:80;
 
     listen [::]:443 ipv6only=on ssl;
+
+    server_name example.com;
 
     ssl_certificate /foo/bar/ssl.crt;
 
