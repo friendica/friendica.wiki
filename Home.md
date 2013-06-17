@@ -50,7 +50,7 @@
 * [Providing a Friendica node](https://www.dseichter.de/blog/2013/02/07/providing-friendica-node/) by Daniel Seichter
 * [Burzenie murów, czyli jak powinna wyglądać sieć społecznościowa](http://superbelfrzy.wordpress.com/2013/01/23/burzenie-murow-czyli-jak-powinna-wygladac-siec-spolecznosciowa/) polish version of the _Breaking down the walls_ article linked below, translation by Adam Jurkiewicz
 * [1 Jahr mit Friendica](http://toktan.org/display/oha/235863) von Oliver
-* [29c3 Day 2](http://diekershoff.homeunix.net/tobias/2013-01-01/29c3-day-2) by Tobias Diekershoff and the [slides from the workshop at 29c3](http://diekershoff.net/misc/29c3/29c3-friendica-slides.pdf)
+* [29c3 Day 2](http://diekershoff.de/tobias/2013-01-01/29c3-day-2) by Tobias Diekershoff and the [slides from the workshop at 29c3](http://diekershoff.net/misc/29c3/29c3-friendica-slides.pdf)
 
 ### 2012
 * [“Breaking down the walls”](http://networkcultures.org/wpmu/unlikeus/2012/12/07/breaking-down-the-walls-by-paul-sulzycki-unlike-us-reader/) by Paul Sulzycki
