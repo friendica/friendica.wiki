@@ -35,7 +35,7 @@
 * [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
 * [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
-* [Friendica Desktop Notification](http://diekershoff.homeunix.net/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
+* [Friendica Desktop Notification](http://diekershoff.de/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
 * [Theme Gallery](http://frndk.de/gallery/)
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (in development please contribute with reports to the author) you can also get it from the [f-droid](http://f-droid.org/) repositories‏
@@ -57,7 +57,7 @@
 * [Soziale Netzwerke – Ein Blick über den Tellerrand (Teil 3 Friendica)](http://www.follow-me-blog.de/socialmedia/soziale-netzwerke-friendica/) von Kai-Uwe Gutsch
 * [Friendica in der Jugendarbeit?](http://erloest.wordpress.com/2012/12/11/friendica-in-der-jugendarbeit/) by Wolfgang Loest
 * [Using Friendica as a Content Aggregator](http://chriscase.cc/2012/12/using-friendica-as-a-content-aggregator/) by Chris Case
-* [Friendica - The Network as of Today](http://diekershoff.homeunix.net/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
+* [Friendica - The Network as of Today](http://diekershoff.de/tobias/2012-11-27/friendica-the-network-as-of-today) by Tobias Diekershoff
 * [Soziale Netzwerke - Alternativen zu Facebook](http://www.gulli.com/news/20311-soziale-netzwerke-alternativen-zu-facebook-2012-11-26) by gulli.com
 * [Soziale Netzwerke: Diese Facebook-Alternativen sind einen Blick wert](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293.html) by Jo Bager on spiegel.de ([page 3](http://www.spiegel.de/netzwelt/web/soziale-netzwerke-alternativen-zu-facebook-a-868293-3.html) about ~f) 
 * [Tutorial instalando a rede social livre e distribuída Friendica no Debian 7.0 (Wheezy)](https://marcelo.juntadados.org/texts/tutorial-instalando-a-rede-social-livre-e-distribuida-friendica-no-debian-7-0-wheezy) by  Marcelo Soares Souza
@@ -82,7 +82,7 @@
 * [How to get started with Friendica in 7 small, easy steps](http://randalmatheny.com/2012/03/14/how-to-get-started-with-friendica-in-7-small-easy-steps/) by Randal Matheny 
 * [Friendica – ein OpenSource-Facebook?](http://erloest.wordpress.com/2012/02/05/friendica-ein-opensource-facebook/) by Wolfgang L.
 * [Soziale Netzwerke - offene und geschlossene](http://piratica.eu/display/heluecht/8169) by Michael Vogel
-* [Finding People on Friendica](http://diekershoff.homeunix.net/tobias/2012-01-29/finding-people-on-friendica) by Tobias Diekershoff
+* [Finding People on Friendica](http://diekershoff.de/tobias/2012-01-29/finding-people-on-friendica) by Tobias Diekershoff
 * [Friendica brings forums back](http://blog.farrent.de/?p=174) by Martin Farrent
 
 ### 2011
@@ -91,5 +91,5 @@
 * [Instalando Friendica... ¿Qué es friendica?](http://archuser.blogspot.com/2011/12/friendica-nuestra-red-social-es.html) by Miguel Aguilar
 * [Friendika: liberdade e privacidade levadas à sério](http://teia.bio.br/node/4697) by Frederico G. Guimarães
 * [Why Friendika](http://ubuntuwicohan.blogspot.com/2011/07/why-friendika.html) by David Sugar
-* [MathJax Addon for Friendika](http://diekershoff.homeunix.net/tobias/2011-05-23/mathjax-addon-for-friendika) by Tobias Diekershoff
-* [Friendika - The Network as of Today](http://diekershoff.homeunix.net/tobias/2011-01-23/friendika-the-network-as-of-today) by Tobias Diekershoff
+* [MathJax Addon for Friendika](http://diekershoff.de/tobias/2011-05-23/mathjax-addon-for-friendika) by Tobias Diekershoff
+* [Friendika - The Network as of Today](http://diekershoff.de/tobias/2011-01-23/friendika-the-network-as-of-today) by Tobias Diekershoff
