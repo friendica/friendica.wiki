@@ -43,6 +43,8 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Openshift and  Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
+* [moving with ~friendica](http://diekershoff.de/tobias/2013-06-17/moving-with-friendica) by Tobias Diekershoff
 * [How to Block the NSA From Your Friends List](http://www.slate.com/blogs/future_tense/2013/06/17/identi_ca_diaspora_and_friendica_are_more_secure_alternatives_to_facebook.html) by  April Glaser and Libby Reinish
 * [Friendica on Debian](http://blog.windfluechter.net/content/blog/2013/03/15/1604-friendica-debian) by Ingo Jürgensmann
 * [Eine Alternative zu Facebook: Friendica](http://nerdimpact.de/2013/03/eine-alternative-zu-facebook-friendica-2020/) by Sennewood
