@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Diaspora und Friendica - dezentrale Facebook-Alternativen](http://pagewizz.com/diaspora-und-friendica-dezentrale-facebook-alternativen/) von Donnaya
 * [Openshift and  Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
 * [moving with ~friendica](http://diekershoff.de/tobias/2013-06-17/moving-with-friendica) by Tobias Diekershoff
 * [How to Block the NSA From Your Friends List](http://www.slate.com/blogs/future_tense/2013/06/17/identi_ca_diaspora_and_friendica_are_more_secure_alternatives_to_facebook.html) by  April Glaser and Libby Reinish
