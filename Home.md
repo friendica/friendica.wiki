@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Digitales Leben: Facebook-Flucht - aber wie?](http://www.dw.de/facebook-flucht-aber-wie/a-16962659) von Nika Bertram (Deutsche Welle)
 * [Diaspora und Friendica - dezentrale Facebook-Alternativen](http://pagewizz.com/diaspora-und-friendica-dezentrale-facebook-alternativen/) von Donnaya
 * [Openshift and  Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
 * [moving with ~friendica](http://diekershoff.de/tobias/2013-06-17/moving-with-friendica) by Tobias Diekershoff
