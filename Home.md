@@ -44,6 +44,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Friendica, le meta-réseau social](http://www.nitche.org/blog/2013/05/23/friendica-le-meta-reseau-social/) by nitche
 * [Digitales Leben: Facebook-Flucht - aber wie?](http://www.dw.de/facebook-flucht-aber-wie/a-16962659) von Nika Bertram (Deutsche Welle)
 * [Diaspora und Friendica - dezentrale Facebook-Alternativen](http://pagewizz.com/diaspora-und-friendica-dezentrale-facebook-alternativen/) von Donnaya
 * [Openshift and  Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
