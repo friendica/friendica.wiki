@@ -27,6 +27,7 @@
 * [[How-to:-Hosting-a-Friendica-site-at-home]]
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
+* [[How to improve performance of your friendica installation|How-To:-improve-performance]]
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
