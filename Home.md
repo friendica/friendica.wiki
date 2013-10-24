@@ -45,6 +45,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2013
+* [Alternativen zu Facebook Die Konkurrenz sucht noch Nutzer](http://www.n24.de/n24/Nachrichten/Netzwelt/d/3721330/die-konkurrenz-sucht-noch-nutzer.html) on N24 (German News portal)
 * [Friendica, le meta-réseau social](http://www.nitche.org/blog/2013/05/23/friendica-le-meta-reseau-social/) by nitche
 * [Digitales Leben: Facebook-Flucht - aber wie?](http://www.dw.de/facebook-flucht-aber-wie/a-16962659) von Nika Bertram (Deutsche Welle)
 * [Diaspora und Friendica - dezentrale Facebook-Alternativen](http://pagewizz.com/diaspora-und-friendica-dezentrale-facebook-alternativen/) von Donnaya
