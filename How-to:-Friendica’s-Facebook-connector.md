@@ -1,3 +1,8 @@
+> # Note
+> **Facebook Connector is deprecated. Please use Facebook Post Connector and Facebook Sync plugins**
+
+***
+
 ### 1) Configuring the Facebook connector as a user
 
 _Note: Special admin instructions are in the second part this document. The first section is for all users._
