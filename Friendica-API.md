@@ -257,14 +257,20 @@ Shows all direct messages of a conversation
 * skip_status 
 
 ### oauth/request_token
+#### Parameter
 * oauth_callback 
+
+#### Unsupported parameters
 * x_auth_access_type 
 
 ### oauth/access_token
+#### Parameter
+* oauth_verifier 
+
+#### Unsupported parameters
 * x_auth_password 
 * x_auth_username 
 * x_auth_mode 
-* oauth_verifier 
 
 ## Differences to the StatusNet and Twitter API
 ### General
