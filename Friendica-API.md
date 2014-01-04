@@ -178,16 +178,36 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 ### help/test
 
 ### statuses/friends
+#### Unsupported parameters
+* user_id 
+* screen_name 
+* cursor 
+* include_entities 
 
 ### statuses/followers
+#### Unsupported parameters
+* user_id 
+* screen_name 
+* cursor 
+* include_entities 
 
 ### statusnet/config
 
 ### statusnet/version
 
 ### friends/ids
+#### Unsupported parameters
+* user_id 
+* screen_name 
+* cursor 
+* stringify_ids  
 
 ### followers/ids
+#### Unsupported parameters
+* user_id 
+* screen_name 
+* cursor 
+* stringify_ids  
 
 ### direct_messages/new
 #### Parameter
