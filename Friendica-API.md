@@ -73,6 +73,10 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### statuses/mentions
 #### Parameter
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
 
 ### statuses/replies
 #### Parameter
