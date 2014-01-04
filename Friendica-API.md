@@ -6,33 +6,33 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ## Differences to the StatusNet and Twitter API
 ### General
-#### Paraneter
+#### Parameter
 * include_entities: isn't working by now.
 
 ### statuses/home_timeline
-#### Paraneter
+#### Parameter
 * conversation_id: Shows all statuses of a given conversation.
 
 ### direct_messages
-#### Paraneter
+#### Parameter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/all
-#### Paraneter
+#### Parameter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/sent
-#### Paraneter
+#### Parameter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/conversation
 Shows all direct messages of a conversation
-#### Paraneter
+#### Parameter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 * uri: URI of the conversation
 
 ### direct_messages/new
-#### Paraneter
+#### Parameter
 * replyto: ID of the replied direct message
 * title: Title of the direct message
 
