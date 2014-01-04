@@ -4,6 +4,37 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 
 _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we are working on writing this section.
 
+### account/verify_credentials
+### statuses/mediap
+### statuses/update
+### statuses/update_with_media
+### users/show
+### statuses/home_timeline
+### statuses/friends_timeline
+### statuses/public_timeline
+### statuses/show
+### statuses/retweet
+### statuses/destroy
+### statuses/mentions
+### statuses/replies
+### statuses/user_timeline
+### favorites
+### account/rate_limit_status
+### help/test
+### statuses/friends
+### statuses/followers
+### statusnet/config
+### statusnet/version
+### friends/ids
+### followers/ids
+### direct_messages/new
+### direct_messages/conversation
+### direct_messages/all
+### direct_messages/sent
+### direct_messages
+### oauth/request_token
+### oauth/access_token
+
 ## Differences to the StatusNet and Twitter API
 ### General
 #### Parameter
