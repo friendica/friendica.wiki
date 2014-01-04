@@ -162,6 +162,16 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * contributor_details 
 
 ### favorites
+# Parameters
+* count: Items per page (default: 20)
+* page: page number
+
+#### Unsupported parameters
+* user_id
+* screen_name 
+* since_id 
+* max_id 
+* include_entities
 
 ### account/rate_limit_status
 
