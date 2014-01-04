@@ -44,6 +44,7 @@
 * [Friendica Wiki auf toktan.org](http://wiki.toktan.org/doku.php?id=start) deutschsprachiges Wiki zu friendica
 
 ## From the Blogs (sorted by date)
+### 2014
 ### 2013
 * [Wie füttere ich Friendica (Teil 2 von 3)](https://betamax65.de/display/betamax65/44544) von Kai Schmidt
 * [Wie füttere ich Friendica (Teil 1 von 3)](https://betamax65.de/display/betamax65/43539) von Kai Schmidt
