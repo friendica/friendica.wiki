@@ -5,6 +5,9 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we are working on writing this section.
 
 ### account/verify_credentials
+#### Unsupported parameters
+* include_entities
+* skip_status
 
 ### statuses/update
 #### Parameter
@@ -16,6 +19,12 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * long: longitude
 * media: image data
 
+#### Unsupported parameters
+* place_id
+* display_coordinates
+* trim_user
+* include_entities
+
 ### statuses/update_with_media
 #### Parameter
 * title: Title of the status
@@ -26,10 +35,19 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * long: longitude
 * media: image data
 
+#### Unsupported parameters
+* place_id
+* display_coordinates
+* trim_user
+* include_entities
+
 ### users/show
 #### Parameter
 * user_id: id of the user 
 * screen_name: screen name (for technical reasons, this value is not unique!)
+
+#### Unsupported parameters
+include_entities 
 
 ### statuses/home_timeline
 #### Parameter
