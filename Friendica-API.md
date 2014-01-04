@@ -47,16 +47,22 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * screen_name: screen name (for technical reasons, this value is not unique!)
 
 #### Unsupported parameters
-include_entities 
+* include_entities 
 
 ### statuses/home_timeline
 #### Parameter
 * count: Items per page (default: 20)
-* page: page number
 * since_id: minimal id
 * max_id: maximum id
+* page: page number
 * exclude_replies: don't show replies (default: no)
 * conversation_id: Shows all statuses of a given conversation.
+
+#### Unsupported parameters
+* trim_user 
+* include_rts 
+* include_entities 
+* contributor_details 
 
 ### statuses/friends_timeline
 #### Parameter
