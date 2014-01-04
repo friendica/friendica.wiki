@@ -12,9 +12,9 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * status: Status in text format
 * htmlstatus: Status in HTML format
 * in_reply_to_status_id
-* lat
-* long
-* media
+* lat: latitude
+* long: longitude
+* media: image data
 
 ### statuses/update_with_media
 #### Parameter
@@ -22,15 +22,16 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * status: Status in text format
 * htmlstatus: Status in HTML format
 * in_reply_to_status_id
-* lat
-* long
-* media
+* lat: latitude
+* long: longitude
+* media: image data
 
 ### users/show
 #### Parameter
 
 ### statuses/home_timeline
 #### Parameter
+* conversation_id: Shows all statuses of a given conversation.
 
 ### statuses/friends_timeline
 #### Parameter
@@ -60,10 +61,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Parameter
 
 ### account/rate_limit_status
-#### Parameter
 
 ### help/test
-#### Parameter
 
 ### statuses/friends
 #### Parameter
@@ -85,18 +84,25 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### direct_messages/new
 #### Parameter
+* replyto: ID of the replied direct message
+* title: Title of the direct message
 
 ### direct_messages/conversation
 #### Parameter
+* getText: Defines the format of the status field. Can be "html" or "plain"
+* uri: URI of the conversation
 
 ### direct_messages/all
 #### Parameter
+* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/sent
 #### Parameter
+* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages
 #### Parameter
+* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### oauth/request_token
 #### Parameter
