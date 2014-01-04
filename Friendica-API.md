@@ -272,15 +272,8 @@ Shows all direct messages of a conversation
 * x_auth_username 
 * x_auth_mode 
 
-## Differences to the StatusNet and Twitter API
-### General
-#### Parameter
-* include_entities: isn't working by now.
-
-
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
-* favorites
 * favorites/create
 * favorites/destroy
 * statuses/retweets_of_me
