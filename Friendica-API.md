@@ -15,6 +15,10 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * replyto: ID of the replied direct message
 * title: Title of the direct message
 
+### statuses/update
+#### Parameter
+* title: Title of the status
+
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
 * favorites
