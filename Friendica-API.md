@@ -6,6 +6,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ## Differences to the StatusNet and Twitter API
 
+Parameter "include_entities" isn't working by now.
+
 ### statuses/home_timeline
 #### Paraneter
 * conversation_id: Shows all statuses of a given conversation.
