@@ -118,6 +118,7 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * title: Title of the direct message
 
 ### direct_messages/conversation
+Shows all direct messages of a conversation
 #### Parameter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 * uri: URI of the conversation
@@ -143,37 +144,6 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Parameter
 * include_entities: isn't working by now.
 
-### statuses/home_timeline
-#### Parameter
-* conversation_id: Shows all statuses of a given conversation.
-
-### direct_messages
-#### Parameter
-* getText: Defines the format of the status field. Can be "html" or "plain"
-
-### direct_messages/all
-#### Parameter
-* getText: Defines the format of the status field. Can be "html" or "plain"
-
-### direct_messages/sent
-#### Parameter
-* getText: Defines the format of the status field. Can be "html" or "plain"
-
-### direct_messages/conversation
-Shows all direct messages of a conversation
-#### Parameter
-* getText: Defines the format of the status field. Can be "html" or "plain"
-* uri: URI of the conversation
-
-### direct_messages/new
-#### Parameter
-* replyto: ID of the replied direct message
-* title: Title of the direct message
-
-### statuses/update
-#### Parameter
-* title: Title of the status
-* htmlstatus: Status in HTML format
 
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
