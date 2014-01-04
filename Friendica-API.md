@@ -162,7 +162,7 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * contributor_details 
 
 ### favorites
-# Parameters
+#### Parameters
 * count: Items per page (default: 20)
 * page: page number
 
@@ -211,26 +211,50 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### direct_messages/new
 #### Parameter
+* user_id
+* screen_name
+* text
 * replyto: ID of the replied direct message
 * title: Title of the direct message
 
 ### direct_messages/conversation
 Shows all direct messages of a conversation
 #### Parameter
+* count
+* page 
+* since_id 
 * getText: Defines the format of the status field. Can be "html" or "plain"
 * uri: URI of the conversation
 
 ### direct_messages/all
 #### Parameter
+* count
+* page 
+* since_id 
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/sent
 #### Parameter
+* count
+* page 
+* since_id 
 * getText: Defines the format of the status field. Can be "html" or "plain"
+
+#### Unsupported parameters
+* max_id 
+* include_entities 
 
 ### direct_messages
 #### Parameter
+* count
+* page 
+* since_id 
 * getText: Defines the format of the status field. Can be "html" or "plain"
+
+#### Unsupported parameters
+* max_id 
+* include_entities 
+* skip_status 
 
 ### oauth/request_token
 
