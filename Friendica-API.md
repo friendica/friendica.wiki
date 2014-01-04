@@ -28,6 +28,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### users/show
 #### Parameter
+* user_id: id of the user 
+* screen_name: screen name (for technical reasons, this value is not unique!)
 
 ### statuses/home_timeline
 #### Parameter
