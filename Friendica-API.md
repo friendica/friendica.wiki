@@ -79,27 +79,22 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Parameter
 
 ### favorites
-#### Parameter
 
 ### account/rate_limit_status
 
 ### help/test
 
 ### statuses/friends
-#### Parameter
 
 ### statuses/followers
-#### Parameter
 
 ### statusnet/config
 
 ### statusnet/version
 
 ### friends/ids
-#### Parameter
 
 ### followers/ids
-#### Parameter
 
 ### direct_messages/new
 #### Parameter
