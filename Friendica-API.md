@@ -2,7 +2,7 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 
 ## Implemented API calls
 
-_tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we are working on writing this section.
+Please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) for further information.
 
 ### account/verify_credentials
 #### Unsupported parameters
