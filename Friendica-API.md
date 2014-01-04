@@ -114,12 +114,22 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Parameter
 * id: message number
 
+#### Unsupported parameters
+* trim_user 
+* include_entities 
+
 ### statuses/mentions
 #### Parameter
 * count: Items per page (default: 20)
-* page: page number
 * since_id: minimal id
 * max_id: maximum id
+* page: page number
+
+#### Unsupported parameters
+* trim_user 
+* include_rts 
+* include_entities 
+* contributor_details 
 
 ### statuses/replies
 #### Parameter
@@ -128,14 +138,28 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * since_id: minimal id
 * max_id: maximum id
 
+#### Unsupported parameters
+* trim_user 
+* include_rts 
+* include_entities 
+* contributor_details 
+
 ### statuses/user_timeline
 #### Parameter
-* count: Items per page (default: 20)
-* page: page number
+* user_id
+* screen_name
 * since_id: minimal id
+* count: Items per page (default: 20)
 * max_id: maximum id
+* page: page number
 * exclude_replies: don't show replies (default: no)
 * conversation_id: Shows all statuses of a given conversation.
+
+#### Unsupported parameters
+* trim_user 
+* include_rts 
+* include_entities 
+* contributor_details 
 
 ### favorites
 
