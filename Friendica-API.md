@@ -33,13 +33,30 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### statuses/home_timeline
 #### Parameter
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+* exclude_replies: don't show replies (default: no)
 * conversation_id: Shows all statuses of a given conversation.
 
 ### statuses/friends_timeline
 #### Parameter
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+* exclude_replies: don't show replies (default: no)
+* conversation_id: Shows all statuses of a given conversation.
 
 ### statuses/public_timeline
 #### Parameter
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+* exclude_replies: don't show replies (default: no)
+* conversation_id: Shows all statuses of a given conversation.
 
 ### statuses/show
 #### Parameter
