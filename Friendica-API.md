@@ -71,10 +71,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Parameter
 
 ### statusnet/config
-#### Parameter
 
 ### statusnet/version
-#### Parameter
 
 ### friends/ids
 #### Parameter
@@ -105,10 +103,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### oauth/request_token
-#### Parameter
 
 ### oauth/access_token
-#### Parameter
 
 ## Differences to the StatusNet and Twitter API
 ### General
