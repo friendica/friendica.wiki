@@ -7,9 +7,13 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 ## Differences to the StatusNet and Twitter API
 
 ### statuses/home_timeline
-
 #### Paraneter
 * conversation_id: Shows all statuses of a given conversation.
+
+### direct_messages/new
+#### Paraneter
+* replyto: ID of the replied direct message
+* title: Title of the direct message
 
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
