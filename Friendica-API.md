@@ -2,7 +2,7 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 
 ## Implemented API calls
 
-_tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) while we work on writing this section up.
+_tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we work on writing this section up.
 
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
