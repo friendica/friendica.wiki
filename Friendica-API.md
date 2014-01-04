@@ -5,10 +5,9 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we work on writing this section up.
 
 ## Differences to the StatusNet and Twitter API
-
+### General
 #### Paraneter
 * include_entities: isn't working by now.
-* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### statuses/home_timeline
 #### Paraneter
