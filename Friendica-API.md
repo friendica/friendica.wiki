@@ -5,35 +5,104 @@ The friendica API aims to be compatible to the [StatusNet API](http://status.net
 _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wiki/Twitter-compatible_API) and [Twitter API 1.0](https://dev.twitter.com/docs/api/1) while we are working on writing this section.
 
 ### account/verify_credentials
-### statuses/mediap
+
 ### statuses/update
+#### Parameter
+* title: Title of the status
+* status: Status in text format
+* htmlstatus: Status in HTML format
+* in_reply_to_status_id
+* lat
+* long
+* media
+
 ### statuses/update_with_media
+#### Parameter
+* title: Title of the status
+* status: Status in text format
+* htmlstatus: Status in HTML format
+* in_reply_to_status_id
+* lat
+* long
+* media
+
 ### users/show
+#### Parameter
+
 ### statuses/home_timeline
+#### Parameter
+
 ### statuses/friends_timeline
+#### Parameter
+
 ### statuses/public_timeline
+#### Parameter
+
 ### statuses/show
+#### Parameter
+
 ### statuses/retweet
+#### Parameter
+
 ### statuses/destroy
+#### Parameter
+
 ### statuses/mentions
+#### Parameter
+
 ### statuses/replies
+#### Parameter
+
 ### statuses/user_timeline
+#### Parameter
+
 ### favorites
+#### Parameter
+
 ### account/rate_limit_status
+#### Parameter
+
 ### help/test
+#### Parameter
+
 ### statuses/friends
+#### Parameter
+
 ### statuses/followers
+#### Parameter
+
 ### statusnet/config
+#### Parameter
+
 ### statusnet/version
+#### Parameter
+
 ### friends/ids
+#### Parameter
+
 ### followers/ids
+#### Parameter
+
 ### direct_messages/new
+#### Parameter
+
 ### direct_messages/conversation
+#### Parameter
+
 ### direct_messages/all
+#### Parameter
+
 ### direct_messages/sent
+#### Parameter
+
 ### direct_messages
+#### Parameter
+
 ### oauth/request_token
+#### Parameter
+
 ### oauth/access_token
+#### Parameter
 
 ## Differences to the StatusNet and Twitter API
 ### General
