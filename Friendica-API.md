@@ -67,11 +67,17 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 ### statuses/friends_timeline
 #### Parameter
 * count: Items per page (default: 20)
-* page: page number
 * since_id: minimal id
 * max_id: maximum id
+* page: page number
 * exclude_replies: don't show replies (default: no)
 * conversation_id: Shows all statuses of a given conversation.
+
+#### Unsupported parameters
+* trim_user 
+* include_rts 
+* include_entities 
+* contributor_details 
 
 ### statuses/public_timeline
 #### Parameter
@@ -82,14 +88,27 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 * exclude_replies: don't show replies (default: no)
 * conversation_id: Shows all statuses of a given conversation.
 
+#### Unsupported parameters
+* trim_user 
+* include_entities 
+
 ### statuses/show
 #### Parameter
 * id: message number
 * conversation: if set to "1" show all messages of the conversation with the given id
 
+#### Unsupported parameters
+* trim_user 
+* include_entities 
+* include_my_retweet 
+
 ### statuses/retweet
 #### Parameter
 * id: message number
+
+#### Unsupported parameters
+* trim_user 
+* include_entities 
 
 ### statuses/destroy
 #### Parameter
