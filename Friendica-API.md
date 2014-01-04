@@ -6,11 +6,17 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ## Differences to the StatusNet and Twitter API
 
-Parameter "include_entities" isn't working by now.
+#### Paraneter
+* include_entities: isn't working by now.
+* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### statuses/home_timeline
 #### Paraneter
 * conversation_id: Shows all statuses of a given conversation.
+
+### direct_messages
+#### Paraneter
+* getText: Defines the format of the status field. Can be "html" or "plain"
 
 ### direct_messages/new
 #### Paraneter
