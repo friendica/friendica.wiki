@@ -14,7 +14,7 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 #### Paraneter
 * conversation_id: Shows all statuses of a given conversation.
 
-### direct_messages
+### direct_messages, direct_messages/all, direct_messages/conversation, direct_messages/sent
 #### Paraneter
 * getText: Defines the format of the status field. Can be "html" or "plain"
 
