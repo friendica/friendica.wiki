@@ -60,6 +60,8 @@ _tbd_... please refer to the [StatusNet API documentstion](http://status.net/wik
 
 ### statuses/show
 #### Parameter
+* id: message number
+* conversation: if set to "1" show all messages of the conversation with the given id
 
 ### statuses/retweet
 #### Parameter
