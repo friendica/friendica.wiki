@@ -39,6 +39,7 @@ Shows all direct messages of a conversation
 ### statuses/update
 #### Parameter
 * title: Title of the status
+* htmlstatus: Status in HTML format
 
 ## Not Implemented API calls
 The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
