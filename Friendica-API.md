@@ -1,4 +1,4 @@
-The friendica API aims to be compatible to the [StatusNet API](http://status.net/wiki/Twitter-compatible_API) which aims to be compatible to the [Twitter API 1.0](https://dev.twitter.com/docs). That said, please refer to the linked documents if you need more information than what is listed here.
+The friendica API aims to be compatible to the [StatusNet API](http://status.net/wiki/Twitter-compatible_API) which aims to be compatible to the [Twitter API 1.0](https://dev.twitter.com/docs/api/1). That said, please refer to the linked documents if you need more information than what is listed here.
 
 ## Implemented API calls
 
