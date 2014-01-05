@@ -11,7 +11,7 @@ Please refer to the linked documentation for further information.
 * include_my_retweet: Retweets in friendica are implemented in a different way
 
 ### account/verify_credentials
-#### not yet implemented
+#### Parameters
 * skip_status
 
 #### Unsupported parameters
