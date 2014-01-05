@@ -179,8 +179,6 @@ Please refer to the linked documentation for further information.
 #### Parameters
 * count: Items per page (default: 20)
 * page: page number
-
-#### not yet implemented
 * since_id 
 * max_id 
 
