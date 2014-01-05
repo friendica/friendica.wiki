@@ -10,6 +10,8 @@ Please refer to the linked documentation for further information.
 * trim_user: Not implemented in StatusNet
 * include_entities: Not implemented in StatusNet
 * contributor_details: Not implemented in StatusNet
+* place_id: Not implemented in StatusNet
+* display_coordinates: Not implemented in StatusNet
 * include_rts: Retweets in friendica are implemented in a different way
 * include_my_retweet: Retweets in friendica are implemented in a different way
 
@@ -30,13 +32,11 @@ Please refer to the linked documentation for further information.
 * long: longitude
 * media: image data
 
-#### not yet implemented
-* place_id
-* display_coordinates
-
 #### Unsupported parameters
 * include_entities
 * trim_user
+* place_id
+* display_coordinates
 
 ### statuses/update_with_media
 #### Parameters
@@ -48,13 +48,11 @@ Please refer to the linked documentation for further information.
 * long: longitude
 * media: image data
 
-#### not yet implemented
-* place_id
-* display_coordinates
-
 #### Unsupported parameters
 * include_entities
 * trim_user
+* place_id
+* display_coordinates
 
 ### users/show
 #### Parameters
