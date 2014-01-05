@@ -289,10 +289,10 @@ Shows all direct messages of a conversation
 
 #### not yet implemented
 * max_id 
-* skip_status 
 
 #### Unsupported parameters
 * include_entities 
+* skip_status 
 
 ### oauth/request_token
 #### Parameters
