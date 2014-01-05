@@ -219,8 +219,8 @@ Friendica doesn't allow showing followers of other users.
 ### statusnet/version
 
 ### friends/ids
-#### not yet implemented
-* stringify_ids  
+#### Parameters
+* stringify_ids
 
 #### Unsupported parameters
 * user_id 
@@ -230,7 +230,7 @@ Friendica doesn't allow showing followers of other users.
 Friendica doesn't allow showing friends of other users.
 
 ### followers/ids
-#### not yet implemented
+#### Parameters
 * stringify_ids  
 
 #### Unsupported parameters
