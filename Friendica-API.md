@@ -16,13 +16,7 @@ Please refer to the linked documentation for further information.
 * include_my_retweet: Retweets in friendica are implemented in a different way
 
 #### Different behaviour
-* screen_name: The nick name in friendica is not unique. The contacts are searched by the following priority:
-** Friendica
-** StatusNet/GNU Social
-** Diaspora
-** pump.io
-** Twitter
-** everything else
+* screen_name: The nick name in friendica is not unique. The contacts are searched in the following priority: Friendica, StatusNet/GNU Social, Diaspora, pump.io, Twitter. If no contact was found by this way, then the first contact is taken.
 
 ### account/verify_credentials
 #### Parameters
