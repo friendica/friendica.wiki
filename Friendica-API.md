@@ -20,7 +20,7 @@ Please refer to the linked documentation for further information.
 
 ### account/verify_credentials
 #### Parameters
-* skip_status
+* skip_status: Don't show the "status" field. Default: false
 
 #### Unsupported parameters
 * include_entities
