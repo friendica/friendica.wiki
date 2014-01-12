@@ -46,6 +46,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2014
+* [Friendica in Debian Wheezy installieren](http://got-tty.org/archives/friendica-debian-wheezy-installieren.html)
 ### 2013
 * [Wie füttere ich Friendica (Teil 2 von 3)](https://betamax65.de/display/betamax65/44544) von Kai Schmidt
 * [Wie füttere ich Friendica (Teil 1 von 3)](https://betamax65.de/display/betamax65/43539) von Kai Schmidt
