@@ -43,6 +43,7 @@
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (in development please contribute with reports to the author) you can also get it from the [f-droid](http://f-droid.org/) repositories‏
 * [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
 * [Friendica Wiki auf toktan.org](http://wiki.toktan.org/doku.php?id=start) deutschsprachiges Wiki zu friendica
+* [python 3 API module](https://bitbucket.org/tobiasd/python-friendica)
 
 ## From the Blogs (sorted by date)
 ### 2014
