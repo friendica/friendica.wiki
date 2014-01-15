@@ -3,6 +3,7 @@
 
 ## FAQ
 * [[FAQ]] - Frequently asked questions
+* [[Clients]] - Supported clients
 
 ## Resources
 * Mailing list: friendica at librelist dot com
