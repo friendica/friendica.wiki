@@ -171,6 +171,22 @@ Please refer to the linked documentation for further information.
 * trim_user 
 * contributor_details 
 
+### conversation/show
+Unofficial Twitter command. It shows all direct answers (excluding the original post) to a given id.
+
+#### Parameters
+* id: id of the post
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+
+#### Unsupported parameters
+* include_rts 
+* include_entities 
+* trim_user 
+* contributor_details 
+
 ### favorites
 #### Parameters
 * count: Items per page (default: 20)
@@ -208,16 +224,6 @@ Friendica doesn't allow showing friends of other users.
 * cursor 
 
 Friendica doesn't allow showing followers of other users.
-
-### conversation/show
-Unofficial Twitter command. It shows all answers to a given id.
-
-#### Parameters
-* id: id of the conversation
-* count: Items per page (default: 20)
-* page: page number
-* since_id: minimal id
-* max_id: maximum id
 
 ### statusnet/config
 
