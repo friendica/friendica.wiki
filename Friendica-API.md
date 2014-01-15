@@ -209,6 +209,16 @@ Friendica doesn't allow showing friends of other users.
 
 Friendica doesn't allow showing followers of other users.
 
+### conversation/show
+Unofficial Twitter command. It shows all answers to a given id.
+
+#### Parameters
+* id: id of the conversation
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+
 ### statusnet/config
 
 ### statusnet/version
