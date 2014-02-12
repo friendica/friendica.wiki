@@ -24,7 +24,7 @@ Please refer to the linked documentation for further information.
 
 ### account/verify_credentials
 #### Parameters
-* skip_status: Don't show the "status" field. (Default: no)
+* skip_status: Don't show the "status" field. (Default: false)
 * include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### statuses/update, statuses/update_with_media
@@ -61,7 +61,7 @@ Please refer to the linked documentation for further information.
 * page: page number
 * since_id: minimal id
 * max_id: maximum id
-* exclude_replies: don't show replies (default: no)
+* exclude_replies: don't show replies (default: false)
 * conversation_id: Shows all statuses of a given conversation.
 * include_entities: "true" shows entities for pictures and links (Default: false)
 
@@ -76,7 +76,7 @@ Please refer to the linked documentation for further information.
 * page: page number
 * since_id: minimal id
 * max_id: maximum id
-* exclude_replies: don't show replies (default: no)
+* exclude_replies: don't show replies (default: false)
 * conversation_id: Shows all statuses of a given conversation.
 * include_entities: "true" shows entities for pictures and links (Default: false)
 
@@ -91,7 +91,7 @@ Please refer to the linked documentation for further information.
 * page: page number
 * since_id: minimal id
 * max_id: maximum id
-* exclude_replies: don't show replies (default: no)
+* exclude_replies: don't show replies (default: false)
 * conversation_id: Shows all statuses of a given conversation.
 * include_entities: "true" shows entities for pictures and links (Default: false)
 
@@ -158,7 +158,7 @@ Please refer to the linked documentation for further information.
 * page: page number
 * since_id: minimal id
 * max_id: maximum id
-* exclude_replies: don't show replies (default: no)
+* exclude_replies: don't show replies (default: false)
 * conversation_id: Shows all statuses of a given conversation.
 * include_entities: "true" shows entities for pictures and links (Default: false)
 
@@ -227,7 +227,7 @@ Friendica doesn't allow showing followers of other users.
 
 ### friends/ids
 #### Parameters
-* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: no)
+* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: false)
 
 #### Unsupported parameters
 * user_id
@@ -238,7 +238,7 @@ Friendica doesn't allow showing friends of other users.
 
 ### followers/ids
 #### Parameters
-* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: no)
+* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: false)
 
 #### Unsupported parameters
 * user_id
