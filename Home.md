@@ -30,6 +30,7 @@
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 * [[How to improve performance of your friendica installation|How-To:-improve-performance]]
+* [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
