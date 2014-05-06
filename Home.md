@@ -49,9 +49,10 @@
 
 ## From the Blogs (sorted by date)
 ### 2014
+* [nrrrdz000023: experimentell verschlüsselt](http://www.iheartdigitallife.de/nrrrdz000023-experimentell-verschlusselt/) comments on #Lauffeuer (from 1:35)
 * [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/) by Hauke Altmann
 * [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/) by Hauke Altmann
-* [Ein Feldversuch zum bandenweisen Wechsel in freie, dezentrale soziale Netzwerke](http://silkemeyer.net/lauffeuer) by Silke Meyer
+* [Ein Feldversuch zum bandenweisen Wechsel in freie, dezentrale soziale Netzwerke](http://silkemeyer.net/lauffeuer) by Silke Meyer (#Lauffeuer)
 * [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/) by Hauke Altmann
 * [Friendica in Debian Wheezy installieren](http://got-tty.org/archives/friendica-debian-wheezy-installieren.html) at got-tty.org
 
