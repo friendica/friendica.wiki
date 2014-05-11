@@ -49,6 +49,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2014
+* [How to use Friendica with Pidgin](http://www.haukepauke.de/2014/05/use-friendica-pidgin-ubuntu-debian-linux/) by Hauke Altmann
 * [nrrrdz000023: experimentell verschlüsselt](http://www.iheartdigitallife.de/nrrrdz000023-experimentell-verschlusselt/) comments on #Lauffeuer (from 1:35)
 * [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/) by Hauke Altmann
 * [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/) by Hauke Altmann
