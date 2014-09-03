@@ -30,7 +30,6 @@
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 * [[How to improve performance of your friendica installation|How-To:-improve-performance]]
-* [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
@@ -46,6 +45,8 @@
 * [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
 * [Friendica Wiki auf toktan.org](http://wiki.toktan.org/doku.php?id=start) deutschsprachiges Wiki zu friendica
 * [python 3 API module](https://bitbucket.org/tobiasd/python-friendica)
+* [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
+* [Video introduction to friendica](https://www.youtube.com/watch?v=fbBMLtmJKz0)
 
 ## From the Blogs (sorted by date)
 ### 2014
