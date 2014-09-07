@@ -49,13 +49,7 @@ Please refer to the linked documentation for further information.
 * place_id
 * display_coordinates
 
-### users/show
-#### Parameters
-* user_id: id of the user 
-* screen_name: screen name (for technical reasons, this value is not unique!)
-* include_entities: "true" shows entities for pictures and links (Default: false)
-
-### users/show
+### users/search
 #### Parameters
 * q: name of the user 
 
@@ -63,6 +57,12 @@ Please refer to the linked documentation for further information.
 * page
 * count
 * include_entities
+
+### users/show
+#### Parameters
+* user_id: id of the user 
+* screen_name: screen name (for technical reasons, this value is not unique!)
+* include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### statuses/home_timeline
 #### Parameters
