@@ -87,5 +87,4 @@ For forum accounts, you may wish to switch off most email notifications.
 
 If your forum is set to publish its profile in the global directory, you are already visible in the forums/community pages section there.
 
-You can also join _Let’s Talk_ (either as a person or using the forum identity) to advertise your forum’s existence to the Friendica world. It usually makes sense to do this using the forum identity – as people can then simply click on the nice avatar you have chosen to trigger the connection process.
 
