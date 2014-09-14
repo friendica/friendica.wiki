@@ -50,6 +50,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2014
+* [Dezentralisierungsexperiment: Friendica](https://dentaku.wazong.de/2014/09/13/dezentralisierungsexperiment-friendica/) by Thomas Renger (#lauffeuer)
 * [Drei Monate #lauffeuer: Glimmt es noch?](https://silkemeyer.net/drei-monate-lauffeuer-glimmt-es-noch) by Silke Meyer (#lauffeuer)
 * [How to use Friendica with Pidgin](http://www.haukepauke.de/2014/05/use-friendica-pidgin-ubuntu-debian-linux/) by Hauke Altmann
 * [nrrrdz000023: experimentell verschlüsselt](http://www.iheartdigitallife.de/nrrrdz000023-experimentell-verschlusselt/) comments on #Lauffeuer (from 1:35)
