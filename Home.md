@@ -50,6 +50,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2014
+* [Send the same short message on Twitter, Pump.io, Diaspora*… and a lot more](http://carlchenet.com/2014/11/05/send-the-same-short-message-on-twitter-pump-io-diaspora-and-a-lot-more/) by Carl Chenet
 * [Dezentralisierungsexperiment: Friendica](https://dentaku.wazong.de/2014/09/13/dezentralisierungsexperiment-friendica/) by Thomas Renger (#lauffeuer)
 * [Drei Monate #lauffeuer: Glimmt es noch?](https://silkemeyer.net/drei-monate-lauffeuer-glimmt-es-noch) by Silke Meyer (#lauffeuer)
 * [How to use Friendica with Pidgin](http://www.haukepauke.de/2014/05/use-friendica-pidgin-ubuntu-debian-linux/) by Hauke Altmann
