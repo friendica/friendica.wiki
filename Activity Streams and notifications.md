@@ -4,11 +4,11 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 ## Activities 
 ### ACTIVITY_LIKE
 * http://activitystrea.ms/schema/1.0/like
-* Description: 
+* Description: likes a message ("I like the post")
 
 ### ACTIVITY_DISLIKE
 * http://purl.org/macgirvin/dfrn/1.0/dislike
-* Description: 
+* Description: dislike a message ("I don't like the post")
 
 ### ACTIVITY_FRIEND
 * http://activitystrea.ms/schema/1.0/make-friend
@@ -36,15 +36,15 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 
 ### ACTIVITY_POST
 * http://activitystrea.ms/schema/1.0/post
-* Description: 
+* Description: Creates a new message.
 
 ### ACTIVITY_UPDATE
 * http://activitystrea.ms/schema/1.0/update
-* Description: 
+* Description: Updates an existing message.
 
 ### ACTIVITY_TAG
 * http://activitystrea.ms/schema/1.0/tag
-* Description: 
+* Description: Adds a tag to a message of another user.
 
 ### ACTIVITY_FAVORITE
 * http://activitystrea.ms/schema/1.0/favorite
@@ -52,11 +52,11 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 
 ### ACTIVITY_POKE
 * http://purl.org/zot/activity/poke
-* Description: 
+* Description: Pokes an user.
 
 ### ACTIVITY_MOOD
 * http://purl.org/zot/activity/mood
-* Description: 
+* Description: The sender's mood.
 
 ## Object Types
 ### ACTIVITY_OBJ_BOOKMARK
