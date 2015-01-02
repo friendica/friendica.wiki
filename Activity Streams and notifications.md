@@ -77,3 +77,16 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 
 ### ACTIVITY_OBJ_PROFILE
 * http://purl.org/macgirvin/dfrn/1.0/profile
+
+# Notifications
+## dfrn:relocate
+* Template: atom_relocate.tpl
+
+## dfrn:suggest
+* Template: atom_suggest.tpl
+
+## dfrn:mail
+* Template: atom_mail.tpl
+
+## dfrn:owner
+* Template: atom_feed.tpl
