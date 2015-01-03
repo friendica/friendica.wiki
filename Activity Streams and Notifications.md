@@ -109,11 +109,11 @@ See http://activitystrea.ms/head/activity-schema.html
 # Notifications
 ## dfrn:relocate
 * Template: atom_relocate.tpl
-* Description: Sends a message about a profile that moved to another server
+* Description: Sends a message to the followers that a user moved to another server
 
 ## dfrn:suggest
 * Template: atom_suggest.tpl
-* Description: Suggest Friends
+* Description: User suggests a contact to his followers
 
 ## dfrn:mail
 * Template: atom_mail.tpl
