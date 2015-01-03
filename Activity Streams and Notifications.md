@@ -1,4 +1,4 @@
-Friendica is using ActivityStreams in version 1.0 for its actions. Additional types are using for non standard actions.
+Friendica is using ActivityStreams in version 1.0 for its activities and item types. Additional types are using for non standard activities.
 
 # ActivityStreams
 ## Activities 
@@ -12,27 +12,27 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 
 ### ACTIVITY_FRIEND
 * http://activitystrea.ms/schema/1.0/make-friend
-* Description: 
+* Description: someone started to share with user (mostly OStatus)
 
 ### ACTIVITY_REQ_FRIEND
 * http://activitystrea.ms/schema/1.0/request-friend
-* Description: 
+* Description: New friend request
 
 ### ACTIVITY_UNFRIEND
 * http://activitystrea.ms/schema/1.0/remove-friend
-* Description: 
+* Description: lose friend
 
 ### ACTIVITY_FOLLOW
 * http://activitystrea.ms/schema/1.0/follow
-* Description: 
+* Description: someone started to follow the user (mostly OStatus)
 
 ### ACTIVITY_UNFOLLOW
 * http://activitystrea.ms/schema/1.0/stop-following
-* Description: 
+* Description: lose follower
 
 ### ACTIVITY_JOIN
 * http://activitystrea.ms/schema/1.0/join
-* Description: 
+* Description: Join a group
 
 ### ACTIVITY_POST
 * http://activitystrea.ms/schema/1.0/post
@@ -48,7 +48,7 @@ Friendica is using ActivityStreams in version 1.0 for its actions. Additional ty
 
 ### ACTIVITY_FAVORITE
 * http://activitystrea.ms/schema/1.0/favorite
-* Description: 
+* Description: mark a post as favourite
 
 ### ACTIVITY_POKE
 * http://purl.org/zot/activity/poke
