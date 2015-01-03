@@ -7,6 +7,6 @@
 * [pubsubhubbub](https://code.google.com/p/pubsubhubbub/) is used for OStatus.
 
 # Ressources
-* List of used [ActivityStreams](ActivityStreams)
+* List of used [ActivityStreams](ActivityStreams) verbs and object types.
 * List of [Notifications](Notifications)
 * Description of the [message flow](https://github.com/friendica/friendica/blob/master/doc/Message-Flow.md)
