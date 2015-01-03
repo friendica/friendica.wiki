@@ -1,7 +1,10 @@
-Friendica is using ActivityStreams in version 1.0 for its activities and item types. Additional types are using for non standard activities.
+Friendica is using ActivityStreams in version 1.0 for its activities and object types. Additional types are using for non standard activities.
 
 # ActivityStreams
-## Activities 
+
+See http://activitystrea.ms/head/activity-schema.html
+
+## Verbs 
 ### ACTIVITY_LIKE
 * http://activitystrea.ms/schema/1.0/like
 * Description: likes a message ("I like the post")
@@ -61,15 +64,15 @@ Friendica is using ActivityStreams in version 1.0 for its activities and item ty
 ## Object Types
 ### ACTIVITY_OBJ_BOOKMARK
 * http://activitystrea.ms/schema/1.0/bookmark
-* Description: 
+* Description: Item is a bookmark
 
 ### ACTIVITY_OBJ_COMMENT
 * http://activitystrea.ms/schema/1.0/comment
-* Description: 
+* Description: A comment to an item
 
 ### ACTIVITY_OBJ_NOTE
 * http://activitystrea.ms/schema/1.0/note
-* Description: 
+* Description: Default type for items
 
 ### ACTIVITY_OBJ_PERSON
 * http://activitystrea.ms/schema/1.0/person
@@ -77,15 +80,15 @@ Friendica is using ActivityStreams in version 1.0 for its activities and item ty
 
 ### ACTIVITY_OBJ_IMAGE
 * http://activitystrea.ms/schema/1.0/image
-* Description: 
+* Description: Item contains an image
 
 ### ACTIVITY_OBJ_PHOTO
 * http://activitystrea.ms/schema/1.0/photo
-* Description: 
+* Description: Item contains a photo
 
 ### ACTIVITY_OBJ_VIDEO
 * http://activitystrea.ms/schema/1.0/video
-* Description: 
+* Description: Item contains a video link
 
 ### ACTIVITY_OBJ_EVENT
 * http://activitystrea.ms/schema/1.0/event
