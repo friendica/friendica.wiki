@@ -1,75 +1,74 @@
-# Notifications
-## relocate
+# relocate
 * Template: atom_relocate.tpl
 * Origin: uimport.php
 * Description: Sends a message to the followers that a user relocated to another server
 
-## suggest
+# suggest
 * Template: atom_suggest.tpl
 * Origin: fsuggest.php
 * Description: User suggests a contact to his followers
 
-## activity
+# activity
 * Template: atom_feed.tpl
 * Origin: diaspora.php, dfrn_confirm.php, profiles.php
 * Description: 
 
-## comment-import
+# comment-import
 * Template: atom_feed.tpl
 * Origin: diaspora.php, items.php
 * Description: 
 
-## comment-new
+# comment-new
 * Template: atom_feed.tpl
 * Origin: item.php
 * Description: 
 
-## drop
+# drop
 * Template: atom_feed.tpl
 * Origin: diaspora.php, items.php, photos.php
 * Description: 
 
-## edit_post
+# edit_post
 * Template: atom_feed.tpl
 * Origin: item.php
 * Description: 
 
-## event
+# event
 * Template: atom_feed.tpl
 * Origin: events.php
 * Description: 
 
-## expire
+# expire
 * Template: atom_feed.tpl
 * Origin: items.php
 * Description: 
 
-## like
+# like
 * Template: atom_feed.tpl
 * Origin: like.php, poke.php
 * Description: 
 
-## mail
+# mail
 * Template: atom_mail.tpl
 * Origin: message.php
 * Description: 
 
-## tag
+# tag
 * Template: atom_feed.tpl
 * Origin: photos.php, poke.php, tagger.php
 * Description: 
 
-## tgroup
+# tgroup
 * Template: atom_feed.tpl
 * Origin: items.php
 * Description: 
 
-## wall-new
+# wall-new
 * Template: atom_feed.tpl
 * Origin: photos.php, item.php
 * Description: 
 
-## removeme
+# removeme
 * Template: atom_feed.tpl
 * Origin: Contact.php
 * Description: 
