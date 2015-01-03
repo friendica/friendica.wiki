@@ -113,7 +113,7 @@ See http://activitystrea.ms/head/activity-schema.html
 
 ## dfrn:suggest
 * Template: atom_suggest.tpl
-* Description: 
+* Description: Suggest Friends
 
 ## dfrn:mail
 * Template: atom_mail.tpl
