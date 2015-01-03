@@ -8,3 +8,4 @@
 # Ressources
 * List of used [ActivityStreams](ActivityStreams)
 * List of [Notifications](Notifications)
+* Description of the [message flow](https://github.com/friendica/friendica/blob/master/doc/Message-Flow.md)
