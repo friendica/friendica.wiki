@@ -76,7 +76,7 @@ See http://activitystrea.ms/head/activity-schema.html
 
 ### ACTIVITY_OBJ_PERSON
 * http://activitystrea.ms/schema/1.0/person
-* Description: 
+* Description: Defines a person (used with verbs like ACTIVITY_FRIEND)
 
 ### ACTIVITY_OBJ_IMAGE
 * http://activitystrea.ms/schema/1.0/image
@@ -92,19 +92,19 @@ See http://activitystrea.ms/head/activity-schema.html
 
 ### ACTIVITY_OBJ_EVENT
 * http://activitystrea.ms/schema/1.0/event
-* Description: 
+* Description: Item is an event
 
 ### ACTIVITY_OBJ_GROUP
 * http://activitystrea.ms/schema/1.0/group
-* Description: 
+* Description: Describes a group (used with ACTIVITY_JOIN)
 
 ### ACTIVITY_OBJ_TAGTERM
 * http://purl.org/macgirvin/dfrn/1.0/tagterm
-* Description: 
+* Description: Used in conjunction with ACTIVITY_TAG to tag items.
 
 ### ACTIVITY_OBJ_PROFILE
 * http://purl.org/macgirvin/dfrn/1.0/profile
-* Description: 
+* Description: Describes a profile. Used with ACTIVITY_UPDATE to send profile updates to the followers.
 
 # Notifications
 ## dfrn:relocate
