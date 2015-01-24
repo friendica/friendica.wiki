@@ -5,6 +5,10 @@
 * [FAQ](https://github.com/friendica/friendica/blob/master/doc/FAQ.md) - Frequently asked questions
 * [[Clients]] - Supported clients
 
+## Current projects
+
+* [[UX-Watchdogs-project]]
+
 ## Resources
 * Mailing list: friendica at librelist dot com
 * IRC channel #friendica at irc.freenode.net
