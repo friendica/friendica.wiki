@@ -52,6 +52,7 @@
 * [python 3 API module](https://bitbucket.org/tobiasd/python-friendica)
 * [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
 * [Video introduction to friendica](https://www.youtube.com/watch?v=fbBMLtmJKz0)
+* [Advanced Sharer for diaspora*](http://sharetodiaspora.github.io/about/) (Is working with current versions of Friendica as well)
 
 ## From the Blogs (sorted by date)
 ### 2014
