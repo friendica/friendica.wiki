@@ -1,5 +1,5 @@
 This project is about improving the User Experience (UX) and User Interface (UI) of Friendica.
-Disucssions about this are held on the [@UX-Watchdogs](https://fc.oscp.info/profile/ux-watchdogs) forum.
+Discussions about this are held on the [@UX-Watchdogs](https://fc.oscp.info/profile/ux-watchdogs) forum.
 
 ## Contents
 
@@ -37,7 +37,7 @@ Didn't find what you were looking for? Perhaps you can find it in the [Developer
 
 ## Main focus
 
-**Use Friendica's essentials to strutcure it better.**
+**Use Friendica's essentials to structure it better.**
 
 Let's focus on the top problems Friendica solves for us and others. Their importance should reflect in the interface / user experience. The essentials should work well and be easy to configure. A collection of our top problems Friendica solves:
 * combine multiple networks smoothly
