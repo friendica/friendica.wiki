@@ -71,6 +71,7 @@
 * [FRIENDICA IST WAS DIASPORA SEIN SOLLTE](http://saschas-blog.net/feed/2013/09/friendica-ist-was-diaspora-sein-sollte/)
 * [Wie füttere ich Friendica (Teil 2 von 3)](https://betamax65.de/display/betamax65/44544) von Kai Schmidt
 * [Wie füttere ich Friendica (Teil 1 von 3)](https://betamax65.de/display/betamax65/43539) von Kai Schmidt
+* [Ist da jemand? - Auf der Suche nach Facebook-Alternativen](http://www.lvz-online.de/ratgeber/multimedia_ratgeber/multimedia-inhalte/multimedia_berichte/ist-da-jemand--auf-der-suche-nach-facebook-alternativen/r-multimedia_berichte-b-388827.html) LVZ online
 * [Alternativen zu Facebook Die Konkurrenz sucht noch Nutzer](http://www.n24.de/n24/Nachrichten/Netzwelt/d/3721330/die-konkurrenz-sucht-noch-nutzer.html) on N24 (German News portal)
 * [Friendica, le meta-réseau social](http://www.nitche.org/blog/2013/05/23/friendica-le-meta-reseau-social/) by nitche
 * [Digitales Leben: Facebook-Flucht - aber wie?](http://www.dw.de/facebook-flucht-aber-wie/a-16962659) von Nika Bertram (Deutsche Welle)
