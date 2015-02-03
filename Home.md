@@ -64,6 +64,7 @@
 * [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/) by Hauke Altmann
 * [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/) by Hauke Altmann
 * [Ein Feldversuch zum bandenweisen Wechsel in freie, dezentrale soziale Netzwerke](http://silkemeyer.net/lauffeuer) by Silke Meyer (#Lauffeuer)
+* [Stolperstein bei der Friendica Installation](http://blog.sengotta.net/stolperstein-bei-der-friendica-installation/) von Björn Sengotta
 * [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/) by Hauke Altmann
 * [Friendica in Debian Wheezy installieren](http://got-tty.org/archives/friendica-debian-wheezy-installieren.html) at got-tty.org
 
