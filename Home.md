@@ -69,6 +69,7 @@
 * [Friendica in Debian Wheezy installieren](http://got-tty.org/archives/friendica-debian-wheezy-installieren.html) at got-tty.org
 
 ### 2013
+* [WARUM ICH WIEDER BEI FACEBOOK UND CO. BIN](https://blog.kbojens.de/tag/friendica/) von kbojens
 * [FRIENDICA IST WAS DIASPORA SEIN SOLLTE](http://saschas-blog.net/feed/2013/09/friendica-ist-was-diaspora-sein-sollte/)
 * [Wie füttere ich Friendica (Teil 2 von 3)](https://betamax65.de/display/betamax65/44544) von Kai Schmidt
 * [Wie füttere ich Friendica (Teil 1 von 3)](https://betamax65.de/display/betamax65/43539) von Kai Schmidt
@@ -78,7 +79,7 @@
 * [Friendica, le meta-réseau social](http://www.nitche.org/blog/2013/05/23/friendica-le-meta-reseau-social/) by nitche
 * [Digitales Leben: Facebook-Flucht - aber wie?](http://www.dw.de/facebook-flucht-aber-wie/a-16962659) von Nika Bertram (Deutsche Welle)
 * [Diaspora und Friendica - dezentrale Facebook-Alternativen](http://pagewizz.com/diaspora-und-friendica-dezentrale-facebook-alternativen/) von Donnaya
-* [Openshift and  Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
+* [Openshift and Friendica](http://blog-cmauch.rhcloud.com/openshift-and-friendica/) by Charles Mauch
 * [moving with ~friendica](http://diekershoff.de/tobias/2013-06-17/moving-with-friendica) by Tobias Diekershoff
 * [How to Block the NSA From Your Friends List](http://www.slate.com/blogs/future_tense/2013/06/17/identi_ca_diaspora_and_friendica_are_more_secure_alternatives_to_facebook.html) by  April Glaser and Libby Reinish
 * [Friendica on Debian](http://blog.windfluechter.net/content/blog/2013/03/15/1604-friendica-debian) by Ingo Jürgensmann
