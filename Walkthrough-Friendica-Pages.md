@@ -6,20 +6,25 @@ As discussed on the first UX Meeting, a walk through all friendica pages with no
 * [[Notes]]
 * [[Community]]
 * [[Calendar]]
+
 **Contact Management**
 * [[Contact Requests]]
 * [[Contact List]]
 * [[Diretory]]
+
 **Messages**
 * [[Messages]]
 * [[New Message]]
+
 **Profiles**
 * [[Personal]]
 * [[Profile]]
 * [[Profile Edit]]
+
 **Media**
 * [[Images]]
 * [[Videos]]
+
 **Settings**
 * [[Settings]]
 * [[Settings Additional Features]]
@@ -31,6 +36,7 @@ As discussed on the first UX Meeting, a walk through all friendica pages with no
 * [[Settings Plugins]]
 * [[Settings Select]]
 * [[Settings Social Networks]]
+
 **Misc**
 * [[Help]]
 * [[Information]]
