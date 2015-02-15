@@ -10,7 +10,7 @@ As discussed on the first UX Meeting, a walk through all friendica pages with no
 **Contact Management**
 * [[Contact Requests]]
 * [[Contact List]]
-* [[Diretory]]
+* [[Directory]]
 
 **Messages**
 * [[Messages]]
