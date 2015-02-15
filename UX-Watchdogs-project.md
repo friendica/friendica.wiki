@@ -61,6 +61,7 @@ Additionally, we want to learn more about user experience by watching newcomers 
 * [Meeting minutes: Friendica UI/UX meeting (Feb 05, 2015)](https://fc.oscp.info/display/588792858559570357954d3ebd8014bc)
 * [Meeting minutes: Friendica UI/UX meeting (Jan 22, 2015)](https://fc.oscp.info/display/685083621164165066754c3c11417def)
 * [What if... (one interface?)](https://fc.oscp.info/display/693356191175156108854b6332f58802)
+* [[Walkthrough Friendica Pages]]
 
 **Older**
 
