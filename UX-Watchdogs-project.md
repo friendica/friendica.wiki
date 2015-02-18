@@ -51,7 +51,7 @@ _Such as friendica.com and friendi.ca._
 * Searching
     * Rethink how search works for the user.
 * Settings
-    * Proposal for better structure / groups of settings.
+    * [Proposal for better structure / groups of settings](https://github.com/friendica/friendica/issues/1340).
     * Plugins need better locations for their settings.
 * Contact management.
     * Adding friends needs better process (maybe protocol changes?).
@@ -62,7 +62,7 @@ _Such as friendica.com and friendi.ca._
 ### Friendica Directory
 
 * Integration with Friendica nodes
-    * Provide search API.
+    * [Provide search API](https://github.com/friendica/dir/issues/10).
     * How should Friendica offer this search?
     * The scrape/noscrape fields need a review.
 * Finding users with the directory
