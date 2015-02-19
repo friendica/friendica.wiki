@@ -1,3 +1,12 @@
+![](https://raw.githubusercontent.com/wiki/friendica/friendica/images/ux/page-walkthrough/vier/contact_requests_with_notes.png)
+
+2. I don't think this Menu makes sense here. Proposal: Remove it.
+
+2. "Show Ignored Requests" looks ugly there. Proposal: Display it like the menu that id proposed to be removed instead. Only show this link when there are ignored requests.
+
+2. Useless whitespace. Proposal remove or put text "No requests, if lonely how about going to the directory page?"
+
+
 ![](https://raw.githubusercontent.com/wiki/friendica/friendica/images/ux/page-walkthrough/vier/contact_requests_ignored_with_notes.png)
 
 1. "Benachrichtigungstyp" (Message Type) is obsolete here as "Kontakt/Freundschaftsanfrage" (Contact request) says it all. Proposal: Remove it.
