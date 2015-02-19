@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/friendica/friendica/images/ux/page-walkthrough/vier/community_logged_in_with_notes.png)
