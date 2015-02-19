@@ -55,6 +55,9 @@
 * [Advanced Sharer for diaspora*](http://sharetodiaspora.github.io/about/) (Is working with current versions of Friendica as well)
 
 ## From the Blogs (sorted by date)
+### 2015
+* [Friendica - ein soziales Netzwerk](http://blog.novatrend.ch/node/23) von Hagen Graf 
+
 ### 2014
 * [Send the same short message on Twitter, Pump.io, Diaspora*… and a lot more](http://carlchenet.com/2014/11/05/send-the-same-short-message-on-twitter-pump-io-diaspora-and-a-lot-more/) by Carl Chenet
 * [Dezentralisierungsexperiment: Friendica](https://dentaku.wazong.de/2014/09/13/dezentralisierungsexperiment-friendica/) by Thomas Renger (#lauffeuer)
