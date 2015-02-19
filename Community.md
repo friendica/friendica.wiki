@@ -4,4 +4,4 @@
 
 2. On the community page no interaction with the post is possible if user is logged in. Proposal: Add share button, to share the post in your own timeline. Add favorite button, to save the entry to the favorites. Add folder icon (if that functionality is activated) to save entry in an folder. 
 
-There is a "visit profile" button when clicking on the icon of the user. Proposal: Remove that button. Make visiting the profile page of the user the default behaviour.
+3. (no marker on the screenshot) There is a "visit profile" button when clicking on the icon of the user. Proposal: Remove that button. Make visiting the profile page of the user the default behaviour.
