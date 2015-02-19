@@ -21,11 +21,13 @@ Discussions about this are held on the [@UX-Watchdogs](https://fc.oscp.info/prof
 **Use Friendica's essentials to structure it better.**
 
 Let's focus on the top problems Friendica solves for us and others. Their importance should reflect in the interface / user experience. The essentials should work well and be easy to configure. A collection of our top problems Friendica solves:
+
 * combine multiple networks smoothly
 * have a decentralized, federal social networking platform
 * control our data
 * share information / photos with friends (but not on FB et al.)
 * read, write, comment stuff
+
 Additionally, we want to learn more about user experience by watching newcomers use Friendica.
 
 ## Roadmap
