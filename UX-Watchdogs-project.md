@@ -68,6 +68,7 @@ _Such as friendica.com and friendi.ca._
 * Finding users with the directory
     * Show a recently active field?
 * Finding open servers with the directory
+    * [Beanow](https://fc.oscp.info/profile/beanow) working on this at [http://dir-fc.oscp.info/servers](http://dir-fc.oscp.info/servers).
     * More user friendly version of http://dir-fc.oscp.info/health
     * Add some helpful information to know which one to choose.
         * Privacy policy
