@@ -345,29 +345,88 @@ Friendica doesn't allow showing followers of other users.
 Friendica doesn't allow showing friends of other users.
 
 ## Not Implemented API calls
-The following list is extracted from the [API source file](https://github.com/friendica/friendica/blob/master/include/api.php) (at the very bottom):
+The following API calls are implemented in GNU Social but not in Friendica:
 * statuses/retweets_of_me
 * friendships/create
 * friendships/destroy
 * friendships/exists
 * friendships/show
-* account/update_location
 * account/update_profile_background_image
 * account/update_profile_image
 * blocks/create
 * blocks/destroy
 
-The following are things from the Twitter API also not implemented in StatusNet:
-* statuses/retweeted_to_me
-* statuses/retweeted_by_me
+The following API calls from the Twitter API aren't implemented neither in Friendica nor in GNU Social:
+* statuses/mentions_timeline
+* statuses/retweets/:id
+* statuses/oembed
+* statuses/retweeters/ids
+* statuses/lookup
+* direct_messages/show
+* search/tweets
 * direct_messages/destroy
-* account/end_session
+* friendships/no_retweets/ids
+* friendships/incoming
+* friendships/outgoing
+* friendships/update
+* friends/list
+* friendships/lookup
+* account/settings
 * account/update_delivery_device
-* notifications/follow
-* notifications/leave
-* blocks/exists
-* blocks/blocking
-* lists
+* account/update_profile
+* account/update_profile_background_image
+* account/update_profile_image
+* blocks/list
+* blocks/ids
+* users/lookup
+* users/show
+* users/search
+* account/remove_profile_banner
+* account/update_profile_banner
+* users/profile_banner
+* mutes/users/create
+* mutes/users/destroy
+* mutes/users/ids
+* mutes/users/list
+* users/suggestions/:slug
+* users/suggestions
+* users/suggestions/:slug/members
+* favorites/list
+* lists/list
+* lists/statuses
+* lists/members/destroy
+* lists/memberships
+* lists/subscribers
+* lists/subscribers/create
+* lists/subscribers/show
+* lists/subscribers/destroy
+* lists/members/create_all
+* lists/members/show
+* lists/members
+* lists/members/create
+* lists/destroy
+* lists/update
+* lists/create
+* lists/show
+* lists/subscriptions
+* lists/members/destroy_all
+* lists/ownerships
+* saved_searches/list
+* saved_searches/show/:id
+* saved_searches/create
+* saved_searches/destroy/:id
+* geo/id/:place_id
+* geo/reverse_geocode
+* geo/search
+* geo/place
+* trends/place
+* trends/available
+* help/configuration
+* help/languages
+* help/privacy
+* help/tos
+* trends/closest
+* users/report_spam
 
 ## Usage Examples
 ### BASH / cURL
