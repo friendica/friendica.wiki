@@ -106,17 +106,6 @@ Shows all direct messages of a conversation
 
 Favorites aren't displayed to other users, so "user_id" and "screen_name". So setting this value will result in an empty array.
 
-### friends/ids
-#### Parameters
-* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: false)
-
-#### Unsupported parameters
-* user_id
-* screen_name
-* cursor 
-
-Friendica doesn't allow showing friends of other users.
-
 ### followers/ids
 #### Parameters
 * stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: false)
@@ -127,6 +116,17 @@ Friendica doesn't allow showing friends of other users.
 * cursor 
 
 Friendica doesn't allow showing followers of other users.
+
+### friends/ids
+#### Parameters
+* stringify_ids: Should the id numbers be sent as text (true) or number (false)? (default: false)
+
+#### Unsupported parameters
+* user_id
+* screen_name
+* cursor 
+
+Friendica doesn't allow showing friends of other users.
 
 ### help/test
 
@@ -157,6 +157,9 @@ Friendica doesn't allow showing followers of other users.
 
 #### Unsupported parameters
 * trim_user 
+
+### statuses/followers
+* include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### statuses/friends
 * include_entities: "true" shows entities for pictures and links (Default: false)
@@ -191,6 +194,19 @@ Friendica doesn't allow showing followers of other users.
 * trim_user 
 * contributor_details 
 
+### statuses/mentions
+#### Parameters
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+* include_entities: "true" shows entities for pictures and links (Default: false)
+
+#### Unsupported parameters
+* include_rts 
+* trim_user 
+* contributor_details 
+
 ### statuses/public_timeline
 #### Parameters
 * count: Items per page (default: 20)
@@ -204,6 +220,27 @@ Friendica doesn't allow showing followers of other users.
 #### Unsupported parameters
 * trim_user 
 
+### statuses/replies
+#### Parameters
+* count: Items per page (default: 20)
+* page: page number
+* since_id: minimal id
+* max_id: maximum id
+* include_entities: "true" shows entities for pictures and links (Default: false)
+
+#### Unsupported parameters
+* include_rts 
+* trim_user 
+* contributor_details 
+
+### statuses/retweet
+#### Parameters
+* id: message number
+* include_entities: "true" shows entities for pictures and links (Default: false)
+
+#### Unsupported parameters
+* trim_user 
+
 ### statuses/show
 #### Parameters
 * id: message number
@@ -212,14 +249,6 @@ Friendica doesn't allow showing followers of other users.
 
 #### Unsupported parameters
 * include_my_retweet 
-* trim_user 
-
-### statuses/retweet
-#### Parameters
-* id: message number
-* include_entities: "true" shows entities for pictures and links (Default: false)
-
-#### Unsupported parameters
 * trim_user 
 
 ### statuses/update, statuses/update_with_media
@@ -245,32 +274,6 @@ Friendica doesn't allow showing followers of other users.
 * place_id
 * display_coordinates
 
-### statuses/mentions
-#### Parameters
-* count: Items per page (default: 20)
-* page: page number
-* since_id: minimal id
-* max_id: maximum id
-* include_entities: "true" shows entities for pictures and links (Default: false)
-
-#### Unsupported parameters
-* include_rts 
-* trim_user 
-* contributor_details 
-
-### statuses/replies
-#### Parameters
-* count: Items per page (default: 20)
-* page: page number
-* since_id: minimal id
-* max_id: maximum id
-* include_entities: "true" shows entities for pictures and links (Default: false)
-
-#### Unsupported parameters
-* include_rts 
-* trim_user 
-* contributor_details 
-
 ### statuses/user_timeline
 #### Parameters
 * user_id: id of the user 
@@ -287,9 +290,6 @@ Friendica doesn't allow showing followers of other users.
 * include_rts 
 * trim_user 
 * contributor_details 
-
-### statuses/followers
-* include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### statusnet/config
 
