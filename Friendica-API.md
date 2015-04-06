@@ -109,12 +109,12 @@ Favorites aren't displayed to other users, so "user_id" and "screen_name". So se
 ### favorites/create
 #### Parameters
 * id
-* include_entities 
+* include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### favorites/destroy
 #### Parameters
 * id
-* include_entities 
+* include_entities: "true" shows entities for pictures and links (Default: false)
 
 ### followers/ids
 #### Parameters
