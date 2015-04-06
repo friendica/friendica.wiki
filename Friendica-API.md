@@ -43,11 +43,16 @@ Please refer to the linked documentation for further information.
 * contact_deny
 * network
 * include_entities: "true" shows entities for pictures and links (Default: false)
+* media_ids: (By now only a single value, no array) 
 
 #### Unsupported parameters
 * trim_user
 * place_id
 * display_coordinates
+
+### media/upload
+#### Parameters
+* media: image data
 
 ### users/search
 #### Parameters
