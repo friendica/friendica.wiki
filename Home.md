@@ -58,6 +58,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2015
+* [hak5 about friendica](https://www.youtube.com/watch?v=PwxCpRuoR2U) youtube video
 * [Friendica - ein soziales Netzwerk](http://blog.novatrend.ch/node/23) von Hagen Graf 
 
 ### 2014
