@@ -38,12 +38,10 @@
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
-* [Friendica resources](http://blog.farrent.de/?page_id=186) by Martin Farrent
 * [Fren.Tcl and Friendi.Sh](https://github.com/tonybaldwin/Fren.Tcl) by Tony Baldwin
 * [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 * [Friendica Desktop Notification](http://diekershoff.de/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
-* [Theme Gallery](http://frndk.de/gallery/)
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (in development please contribute with reports to the author) you can also get it from the [f-droid](http://f-droid.org/) repositories‏
 * [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
