@@ -48,6 +48,9 @@
 * [Friendica Wiki auf toktan.org](http://wiki.toktan.org/doku.php?id=start) deutschsprachiges Wiki zu friendica
 * [python 3 API module](https://bitbucket.org/tobiasd/python-friendica)
 * [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
+* [How to use Friendica with Pidgin](http://www.haukepauke.de/2014/05/use-friendica-pidgin-ubuntu-debian-linux/)
+* [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/)
+* [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/)
 * [Video introduction to friendica](https://www.youtube.com/watch?v=fbBMLtmJKz0)
 
 ### Share Buttons
