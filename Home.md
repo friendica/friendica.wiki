@@ -62,6 +62,7 @@
 * [hak5 about friendica](https://www.youtube.com/watch?v=PwxCpRuoR2U) youtube video by hak5.org
 * [Building a Friendica Server](https://www.youtube.com/watch?v=OACu7zCagi8) youtube video by hak5.org
 * [hak5 on addons](https://www.youtube.com/watch?v=noynCUJAud4) youtube video by hak5.org
+* [Friendica – Facebook Alternative mit Privatsphäre](https://www.ionas-server.com/blog/friendica-facebook-alternative-mit-privatsphaere/) von Thilo Volz
 * [Friendica - ein soziales Netzwerk](http://blog.novatrend.ch/node/23) von Hagen Graf 
 
 ### 2014
