@@ -59,6 +59,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2015
+* [Friendica Meetup in Zwenkau](http://diekershoff.net/2015/08/friendica_meetup_in_zwenkau/) by Tobias Diekershoff
 * [Facebook - eine Grundsatzentscheidung](https://digitalcourage.de/themen/facebook/facebook-eine-grundsatzentscheidung) von digitalcurage (DE)
 * [hak5 about friendica](https://www.youtube.com/watch?v=PwxCpRuoR2U) youtube video by hak5.org
 * [Building a Friendica Server](https://www.youtube.com/watch?v=OACu7zCagi8) youtube video by hak5.org
