@@ -59,7 +59,10 @@
 
 ## From the Blogs (sorted by date)
 ### 2015
+* [﻿Alle schimpfen… und bleiben doch… määääääh…](https://pepe.ankaa.uberspace.de/%EF%BB%BFalle-schimpfen-und-bleiben-doch-maeaeaeaeaeaeh/) von PepeCyB (DE)
+* [﻿Friends will be friends – Friendica ](http://dampfdruck-presse.de/%EF%BB%BFfriends-will-be-friends-friendica/) von PepeCyB	 (DE)
 * [Friendica Meetup in Zwenkau](http://diekershoff.net/2015/08/friendica_meetup_in_zwenkau/) by Tobias Diekershoff
+* [Slow Computing](http://americamagazine.org/content/all-things/slow-computing) by Nathan Schneider
 * [Facebook - eine Grundsatzentscheidung](https://digitalcourage.de/themen/facebook/facebook-eine-grundsatzentscheidung) von digitalcurage (DE)
 * [hak5 about friendica](https://www.youtube.com/watch?v=PwxCpRuoR2U) youtube video by hak5.org
 * [Building a Friendica Server](https://www.youtube.com/watch?v=OACu7zCagi8) youtube video by hak5.org
