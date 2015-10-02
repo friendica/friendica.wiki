@@ -56,6 +56,7 @@
 ### Share Buttons
 * [(node-agnostic) Friendika Bookmarklet](http://blog.duthied.com/2011/09/13/node-agnostic-friendika-bookmarklet/) by Devlon Duthied
 * [Advanced Sharer for diaspora*](http://sharetodiaspora.github.io/about/) (works with Friendica since version 3.3.3)
+* [Firefox share button support for Diaspora](https://activations.cdn.mozilla.net/de/diaspora.html) (Works with Friendica since 3.3.3)
 
 ## From the Blogs (sorted by date)
 ### 2015
