@@ -72,6 +72,7 @@
 * [Friendica - ein soziales Netzwerk](http://blog.novatrend.ch/node/23) von Hagen Graf 
 
 ### 2014
+* [Providing awareness, explanation and control of personalized stream filtering in a P2P social network](http://ecommons.usask.ca/handle/10388/ETD-2014-04-1513) thesis is Computational Science by Sayooran Nagulendra
 * [Send the same short message on Twitter, Pump.io, Diaspora*… and a lot more](http://carlchenet.com/2014/11/05/send-the-same-short-message-on-twitter-pump-io-diaspora-and-a-lot-more/) by Carl Chenet
 * [Dezentralisierungsexperiment: Friendica](https://dentaku.wazong.de/2014/09/13/dezentralisierungsexperiment-friendica/) by Thomas Renger (#lauffeuer)
 * [Drei Monate #lauffeuer: Glimmt es noch?](https://silkemeyer.net/drei-monate-lauffeuer-glimmt-es-noch) by Silke Meyer (#lauffeuer)
