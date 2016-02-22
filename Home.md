@@ -59,6 +59,11 @@
 * [Firefox share button support for Diaspora](https://activations.cdn.mozilla.net/de/diaspora.html) (Works with Friendica since 3.3.3)
 
 ## From the Blogs (sorted by date)
+### 2016
+* [Friendica](https://sonatagreen.com/friendica) by Sonata Green
+* [Distributed Social Networks and Public History](http://publichistory.media/2016/02/21/distributed-social-networks-and-public-history/) by Joshua Wachuta
+* [A Worldwide Survey of Encryption Products](https://www.schneier.com/cryptography/archives/2016/02/a_worldwide_survey_o.html) by B. Schneier, K. Seidel, S. Vijayakumar
+
 ### 2015
 * [﻿Alle schimpfen… und bleiben doch… määääääh…](https://pepe.ankaa.uberspace.de/%EF%BB%BFalle-schimpfen-und-bleiben-doch-maeaeaeaeaeaeh/) von PepeCyB (DE)
 * [﻿Friends will be friends – Friendica ](http://dampfdruck-presse.de/%EF%BB%BFfriends-will-be-friends-friendica/) von PepeCyB	 (DE)
