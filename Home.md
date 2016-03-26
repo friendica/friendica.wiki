@@ -60,6 +60,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2016
+* [The Facebook alternatives you didn’t know about](http://timesofindia.indiatimes.com/tech/tech-news/The-Facebook-alternatives-you-didnt-know-about/articleshow/51274413.cms) by The Times of India Tech
 * [Friendica](https://sonatagreen.com/friendica) by Sonata Green
 * [Distributed Social Networks and Public History](http://publichistory.media/2016/02/21/distributed-social-networks-and-public-history/) by Joshua Wachuta
 * [A Worldwide Survey of Encryption Products](https://www.schneier.com/cryptography/archives/2016/02/a_worldwide_survey_o.html) by B. Schneier, K. Seidel, S. Vijayakumar
