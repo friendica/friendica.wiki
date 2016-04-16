@@ -17,7 +17,3 @@ You should add the needed configuration variables for the addons according to th
 If you log into the admin account and select the [admin panel](Admin-panel) from the menu you will find a submenu `plugins` with a list of the available addons. From there you can enable or disable any of the listed addons.
 
 If an activated addon offers a configuration interface through the admin panel a link in the side menu for that addon will appear so you can reach the interface.
-
-#### Facebook Connector ####
-
-The Facebook connector does not provide a configuration interface from the admin panel yet, please see the [setup guide](https://github.com/friendica/friendica-addons/tree/master/facebook) for installation instructions.
