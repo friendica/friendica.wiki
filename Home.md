@@ -29,7 +29,6 @@
 * [[Running Friendica with SSL]]
 * [[Using Friendica's email-connector]]
 * [[Friendica-forums-and-community-pages]]
-* [[How-to:-Friendica’s-Facebook-connector]]
 * [Quick installation guide for beginners] (http://friendica.com/node/27)
 * [[How-to:-Hosting-a-Friendica-site-at-home]]
 * [[Running-a-public-or-community-server]]
