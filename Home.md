@@ -59,6 +59,8 @@
 
 ## From the Blogs (sorted by date)
 ### 2016
+* [
+Friendica installiert](https://hyperblog.de/hoergen/2016/08/28/friendica-installiert) von hoergen (DE)
 * [The blockchain is a threat to the distributed future of the Internet](https://lasindias.com/blockchain-is-a-threat-to-the-distributed-future-of-the-internet) by Manuel Ortega 
 * [The Facebook alternatives you didn’t know about](http://timesofindia.indiatimes.com/tech/tech-news/The-Facebook-alternatives-you-didnt-know-about/articleshow/51274413.cms) by The Times of India Tech
 * [Friendica](https://sonatagreen.com/friendica) by Sonata Green
