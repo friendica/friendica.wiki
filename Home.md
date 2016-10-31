@@ -40,7 +40,6 @@
 * [Fren.Tcl and Friendi.Sh](https://github.com/tonybaldwin/Fren.Tcl) by Tony Baldwin
 * [WordPress Plugin: CrossPost to Friendika](https://wordpress.org/extend/plugins/cross-post-to-friendika/changelog/) by Devlon Duthied
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
-* [Friendica Desktop Notification](http://diekershoff.de/tobias/2012-01-31/friendica-desktop-notification) by Tobias Diekershoff
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (in development please contribute with reports to the author) you can also get it from the [f-droid](http://f-droid.org/) repositories‏
 * [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
@@ -59,6 +58,7 @@
 
 ## From the Blogs (sorted by date)
 ### 2016
+* [Guía de Instalación de Friendica red social basada en software libre y de código abierto.](https://elmundodeubuntu.blogspot.de/2016/10/guia-de-instalacion-de-friendica-red.html) by Hugo Luis Alberto Repetto
 * [
 Friendica installiert](https://hyperblog.de/hoergen/2016/08/28/friendica-installiert) von hoergen (DE)
 * [The blockchain is a threat to the distributed future of the Internet](https://lasindias.com/blockchain-is-a-threat-to-the-distributed-future-of-the-internet) by Manuel Ortega 
