@@ -57,6 +57,12 @@
 * [Firefox share button support for Diaspora](https://activations.cdn.mozilla.net/de/diaspora.html) (Works with Friendica since 3.3.3)
 
 ## From the Blogs (sorted by date)
+
+### 2017
+
+* [Redes sociales de código abierto para su implementación en la educación en línea](https://www.researchgate.net/publication/313707111_Redes_sociales_de_codigo_abierto_para_su_implementacion_en_la_educacion_en_linea) by José Manuel Meza Cano, Germán Alejandro Miranda Díaz and Zaira Yael Delgado Celis
+* [Friendica and indieweb: development of the free web](https://dowe.io/friendica-indieweb-development-free-web/) by doweio
+
 ### 2016
 * [Guía de Instalación de Friendica red social basada en software libre y de código abierto.](https://elmundodeubuntu.blogspot.de/2016/10/guia-de-instalacion-de-friendica-red.html) by Hugo Luis Alberto Repetto
 * [
