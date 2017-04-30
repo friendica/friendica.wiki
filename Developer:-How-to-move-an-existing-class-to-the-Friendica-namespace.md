@@ -1,4 +1,4 @@
-Since April 2017, Friendica uses Composer to manage autoloading. This means that all the PHP class files moved to the `src` folder will be automatically included when the class it defined is first used in the flow. This is an improvement over the current `require` usage since files will be included on an actual usage basis instead of the presence of a `require` call.
+Since April 2017, Friendica uses Composer to manage autoloading. This means that all the PHP class files moved to the `src` folder will be automatically included when the class it defines is first used in the flow. This is an improvement over the current `require` usage since files will be included on an actual usage basis instead of the presence of a `require` call.
 
 However, there are a significant number of items to check when moving a class file from the `include` folder to the `src` folder, and this page is there to list them.
 
