@@ -1,5 +1,7 @@
 ## Help
-* [Friendica Documentation and Resources](https://github.com/friendica/friendica/blob/master/doc/) from source tree, you can find these documents in your installation under "Help" (example.com/help)
+* [Friendica Documentation and Resources](https://github.com/friendica/friendica/blob/master/doc/) from source tree, you can find these documents in your installation under "Help" (example.com/help). 
+
+**Note**: The links in these documents are supposed to be working when installed, not here in the repository.
 
 ## FAQ
 * [FAQ](https://github.com/friendica/friendica/blob/master/doc/FAQ.md) - Frequently asked questions
