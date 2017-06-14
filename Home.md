@@ -62,7 +62,7 @@
 
 ### 2017
 
-* [Mastodon, Friendi.ca, Hubzilla, WeChat, Akasha](https://www.heise.de/tp/features/Mastodon-Friendi-ca-Hubzilla-WeChat-Akasha-3742877.html) von Peter Mühlbaue (Teleposil, DE)
+* [Mastodon, Friendi.ca, Hubzilla, WeChat, Akasha](https://www.heise.de/tp/features/Mastodon-Friendi-ca-Hubzilla-WeChat-Akasha-3742877.html) von Peter Mühlbaue (Telepolis, DE)
 * [Redes sociales de código abierto para su implementación en la educación en línea](https://www.researchgate.net/publication/313707111_Redes_sociales_de_codigo_abierto_para_su_implementacion_en_la_educacion_en_linea) by José Manuel Meza Cano, Germán Alejandro Miranda Díaz and Zaira Yael Delgado Celis
 * [Friendica and indieweb: development of the free web](https://dowe.io/friendica-indieweb-development-free-web/) by doweio
 
