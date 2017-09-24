@@ -65,6 +65,7 @@
 * [Mastodon, Friendi.ca, Hubzilla, WeChat, Akasha](https://www.heise.de/tp/features/Mastodon-Friendi-ca-Hubzilla-WeChat-Akasha-3742877.html) von Peter Mühlbaue (Telepolis, DE)
 * [Redes sociales de código abierto para su implementación en la educación en línea](https://www.researchgate.net/publication/313707111_Redes_sociales_de_codigo_abierto_para_su_implementacion_en_la_educacion_en_linea) by José Manuel Meza Cano, Germán Alejandro Miranda Díaz and Zaira Yael Delgado Celis
 * [Friendica and indieweb: development of the free web](https://dowe.io/friendica-indieweb-development-free-web/) by doweio
+* [A quick guide to The Free Network](https://medium.com/we-distribute/a-quick-guide-to-the-free-network-c069309f334) by Sean Tilley
 
 ### 2016
 * [Guía de Instalación de Friendica red social basada en software libre y de código abierto.](https://elmundodeubuntu.blogspot.de/2016/10/guia-de-instalacion-de-friendica-red.html) by Hugo Luis Alberto Repetto
