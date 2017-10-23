@@ -7,6 +7,10 @@ Most Statusnet compabtible clients should work. It is tested with the following 
 * Mustard
 * Mustard-Mod
 
+## Sailfish
+
+* [friendly](https://openrepos.net/content/fabrixxm/friendly#comment-form)
+
 ## Linux
 * Hotot
 
