@@ -31,7 +31,7 @@
 * [[Running Friendica with SSL]]
 * [[Using Friendica's email-connector]]
 * [[Friendica-forums-and-community-pages]]
-* [Quick installation guide for beginners] (http://friendica.com/node/27)
+* [Quick installation guide for beginners](https://friendi.ca/installation/)
 * [[How-to:-Hosting-a-Friendica-site-at-home]]
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
