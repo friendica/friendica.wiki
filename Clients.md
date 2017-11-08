@@ -1,6 +1,6 @@
 Most Statusnet compabtible clients should work. It is tested with the following clients:
 ## Android
-* Friendica Client for Android
+* [Friendiqa](https://github.com/lubuwest/friendiqa) (you can download the APK from the listed files)
 * AndStatus
 * Twidere
 * Seesmic (older versions)
