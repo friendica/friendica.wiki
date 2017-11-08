@@ -14,5 +14,8 @@ Most Statusnet compabtible clients should work. It is tested with the following 
 ## Linux
 * Hotot
 
+## Windows
+* [Friendica Mobile](https://www.microsoft.com/de-DE/store/p/friendica-mobile/9nblggh0fhmn?rtc=1) for Windows 10
+
 ## Chrome App
 * Hotot
