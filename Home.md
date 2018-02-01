@@ -59,6 +59,10 @@
 
 ## From the Blogs (sorted by date)
 
+### 2018
+
+* [My .git/hooks for Friendica development](http://diekershoff.net/2018/02/my_.git_hooks_for_friendica_development/) by Tobias Diekershoff
+
 ### 2017
 
 * [Distributed social networking in 2017: a review](https://iwrotethislive.blogspot.de/2017/11/distributed-social-networking-in-2017.html) by David A.
