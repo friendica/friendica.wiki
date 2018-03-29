@@ -61,6 +61,8 @@
 
 ### 2018
 
+* [Cooking With Linux: Build Your Own Social Network With Friendica: The Tuesday Linux Journal Show
+](https://www.linuxjournal.com/content/cooking-linux-build-your-own-social-network-friendica-tuesday-linux-journal-show) by Marcel Gagné
 * [Das dezentrale soziale Netzwerk Friendica ist in der Version 3.6 "The Tazmans Flax-​lily." erschienen](https://www.hyperblog.de/hoergen/2018/03/25/das-dezentrale-soziale-netzwerk-friendica) by hoergen (DE)
 * [Friendica – das sichere soziale Netzwerk mit Datenhoheit](https://greennetproject.org/2018/03/19/friendica-das-sichere-soziale-netzwerk-mit-datenhoheit/) by Markus Kollotzek (DE)
 * [My .git/hooks for Friendica development](http://diekershoff.net/2018/02/my_.git_hooks_for_friendica_development/) by Tobias Diekershoff
