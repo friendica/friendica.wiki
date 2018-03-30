@@ -69,6 +69,7 @@
 
 ### 2017
 
+* [Besser als Diaspora* gibt es schon länger als Diaspora*](https://www.heise.de/forum/Telepolis/Kommentare/Nach-dem-NetzDG/Besseres-als-Diaspora-gibt-s-schon-laenger-als-Diaspora/posting-30501212/show/) by MG 0815 (DE)
 * [Distributed social networking in 2017: a review](https://iwrotethislive.blogspot.de/2017/11/distributed-social-networking-in-2017.html) by David A.
 * [Hackathon Berlin 2017](http://friendi.ca/2017/11/28/hackathon-berlin-2017/) by Tobias
 * [Friendica als Feedreader für RSS, Twitter, Youtube etc. nutzen](http://www.produnis.de/blog/?p=2366) von produnis (DE)
