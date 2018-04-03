@@ -61,6 +61,7 @@
 
 ### 2018
 
+* [Das Ende von Facebook?](https://chaosradio.ccc.de/cr244.html) Chaosradio von Radio Fritz und dem CCC mit Marcus Richter (Moderation), Katharina Nocun, Ingo Dachwitz (DE)
 * [Cooking With Linux: Build Your Own Social Network With Friendica: The Tuesday Linux Journal Show
 ](https://www.linuxjournal.com/content/cooking-linux-build-your-own-social-network-friendica-tuesday-linux-journal-show) by Marcel Gagné
 * [Das dezentrale soziale Netzwerk Friendica ist in der Version 3.6 "The Tazmans Flax-​lily." erschienen](https://www.hyperblog.de/hoergen/2018/03/25/das-dezentrale-soziale-netzwerk-friendica) by hoergen (DE)
