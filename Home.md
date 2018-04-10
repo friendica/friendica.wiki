@@ -61,6 +61,7 @@
 
 ### 2018
 
+* [Changing networking behaviour, two weeks later](https://dm.zimmer428.net/2018/04/changing-networking-behaviour-two-weeks-later/) by kr
 * [Das Ende von Facebook?](https://chaosradio.ccc.de/cr244.html) Chaosradio von Radio Fritz und dem CCC mit Marcus Richter (Moderation), Katharina Nocun, Ingo Dachwitz (DE)
 * [Cooking With Linux: Build Your Own Social Network With Friendica: The Tuesday Linux Journal Show
 ](https://www.linuxjournal.com/content/cooking-linux-build-your-own-social-network-friendica-tuesday-linux-journal-show) by Marcel Gagné
