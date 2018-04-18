@@ -74,6 +74,7 @@
 * [Besser als Diaspora* gibt es schon länger als Diaspora*](https://www.heise.de/forum/Telepolis/Kommentare/Nach-dem-NetzDG/Besseres-als-Diaspora-gibt-s-schon-laenger-als-Diaspora/posting-30501212/show/) by MG 0815 (DE)
 * [Distributed social networking in 2017: a review](https://iwrotethislive.blogspot.de/2017/11/distributed-social-networking-in-2017.html) by David A.
 * [Hackathon Berlin 2017](http://friendi.ca/2017/11/28/hackathon-berlin-2017/) by Tobias
+* [A quick guide to The Free Network](https://medium.com/we-distribute/a-quick-guide-to-the-free-network-c069309f334) by Sean Tilley
 * [Friendica als Feedreader für RSS, Twitter, Youtube etc. nutzen](http://www.produnis.de/blog/?p=2366) von produnis (DE)
 * [Got Zot — Mike Macgirvin on building your own apps and protocols](https://medium.com/we-distribute/got-zot-mike-macgirvin-45287601ff19) by Sean Tilley
 * [Mastodon, Friendi.ca, Hubzilla, WeChat, Akasha](https://www.heise.de/tp/features/Mastodon-Friendi-ca-Hubzilla-WeChat-Akasha-3742877.html) von Peter Mühlbauer (Telepolis, DE)
