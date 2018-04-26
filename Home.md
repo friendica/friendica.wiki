@@ -61,6 +61,7 @@
 
 ### 2018
 
+* [Create Your Own Friendica Server on Ubuntu 16.04 – Part 1](https://friendicainstall.wordpress.com/2018/04/25/friendica-server-ubuntu-xenial-part-1/) by Hill Explorer
 * [Vous voulez quitter Facebook? Testez quelques alternatives ](https://www.rtbf.be/info/medias/detail_vous-voulez-quitter-facebook-testez-quelques-alternatives?id=9874833) by Jean-Claude Verset
 * [Changing networking behaviour, two weeks later](https://dm.zimmer428.net/2018/04/changing-networking-behaviour-two-weeks-later/) by kr
 * [Das Ende von Facebook?](https://chaosradio.ccc.de/cr244.html) Chaosradio von Radio Fritz und dem CCC mit Marcus Richter (Moderation), Katharina Nocun, Ingo Dachwitz (DE)
