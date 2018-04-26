@@ -12,7 +12,7 @@
 * [[UX-Watchdogs-project]]
 
 ## Resources
-* Mailing list: friendica at librelist dot com
+* Mailing list: [support (at) friendi (dot) ca](http://mailman.friendi.ca/mailman/listinfo/support-friendi.ca)
 * IRC channel #friendica at irc.freenode.net
 * [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons) and even more [unofficial Addons](https://snarl.de/wiki/doku.php?id=friendica_addons)
 * [[Friendica API]]
