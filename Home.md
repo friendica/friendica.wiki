@@ -64,7 +64,7 @@
 * [Review: Friendica Social Network](http://bradfordenslen.com/2018/04/29/review-friendica-social.html) by Brad Enslen
 * [Bes­ser — der Pod­cast mit der Folge über Fri­en­dica](https://besser.demkontinuum.de/2018/04/friendica-s01e02) mit Lorenz, Tobias und Micha (DE)
 * [Create Your Own Friendica Server on Ubuntu 16.04 – Part 1](https://friendicainstall.wordpress.com/2018/04/25/friendica-server-ubuntu-xenial-part-1/) by Hill Explorer
-* [Vous voulez quitter Facebook? Testez quelques alternatives ](https://www.rtbf.be/info/medias/detail_vous-voulez-quitter-facebook-testez-quelques-alternatives?id=9874833) by Jean-Claude Verset
+* [Vous voulez quitter Facebook? Testez quelques alternatives ](https://www.rtbf.be/info/medias/detail_vous-voulez-quitter-facebook-testez-quelques-alternatives?id=9874833) by Jean-Claude Verset (FR)
 * [Changing networking behaviour, two weeks later](https://dm.zimmer428.net/2018/04/changing-networking-behaviour-two-weeks-later/) by kr
 * [Das Ende von Facebook?](https://chaosradio.ccc.de/cr244.html) Chaosradio von Radio Fritz und dem CCC mit Marcus Richter (Moderation), Katharina Nocun, Ingo Dachwitz (DE)
 * [Cooking With Linux: Build Your Own Social Network With Friendica: The Tuesday Linux Journal Show
