@@ -36,6 +36,7 @@
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 * [[How to improve performance of your friendica installation|How-To:-improve-performance]]
+* Video Tutorials (DE) Portale [YT](https://www.youtube.com/channel/UCgDpyTThktxYwGOqy7im6JQ/featured] by hoergen
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
