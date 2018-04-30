@@ -36,7 +36,6 @@
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 * [[How to improve performance of your friendica installation|How-To:-improve-performance]]
-* Video Tutorials (DE) Portale [YT](https://www.youtube.com/channel/UCgDpyTThktxYwGOqy7im6JQ/featured] by hoergen
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
@@ -53,6 +52,7 @@
 * [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/)
 * [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/)
 * [Video introduction to friendica](https://www.youtube.com/watch?v=fbBMLtmJKz0)
+* Mini-Video Tutorials (DE) Portale [YT](https://www.youtube.com/channel/UCgDpyTThktxYwGOqy7im6JQ/featured) by hoergen
 
 ### Share Buttons
 * [Advanced Sharer for diaspora*](http://sharetodiaspora.github.io/about/) (works with Friendica since version 3.3.3)
