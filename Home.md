@@ -62,6 +62,7 @@
 
 ### 2018
 
+* [#DeleteFacebook and alternative Social Networks](https://blog.windfluechter.net/content/blog/2018/05/01/1746-deletefacebook-and-alternative-social-networks) by ij
 * [Review: Friendica Social Network](http://bradfordenslen.com/2018/04/29/review-friendica-social.html) by Brad Enslen
 * [Bes­ser — der Pod­cast mit der Folge über Fri­en­dica](https://besser.demkontinuum.de/2018/04/friendica-s01e02) mit Lorenz, Tobias und Micha (DE)
 * [Create Your Own Friendica Server on Ubuntu 16.04 – Part 1](https://friendicainstall.wordpress.com/2018/04/25/friendica-server-ubuntu-xenial-part-1/) by Hill Explorer
