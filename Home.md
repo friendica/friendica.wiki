@@ -62,6 +62,7 @@
 
 ### 2018
 
+* [Acht alternatieven voor Facebook](https://www.consumentenbond.nl/internet-privacy/acht-facebook-alternatieven#no4) by consumentenbond (NL)
 * [#DeleteFacebook and alternative Social Networks](https://blog.windfluechter.net/content/blog/2018/05/01/1746-deletefacebook-and-alternative-social-networks) by ij
 * [Review: Friendica Social Network](http://bradfordenslen.com/2018/04/29/review-friendica-social.html) by Brad Enslen
 * [Bes­ser — der Pod­cast mit der Folge über Fri­en­dica](https://besser.demkontinuum.de/2018/04/friendica-s01e02) mit Lorenz, Tobias und Micha (DE)
