@@ -14,7 +14,8 @@
 ## Resources
 * Mailing list: [support (at) friendi (dot) ca](http://mailman.friendi.ca/mailman/listinfo/support-friendi.ca)
 * IRC channel #friendica at irc.freenode.net
-* [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons) and even more [unofficial Addons](https://snarl.de/wiki/doku.php?id=friendica_addons)
+* [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons)
+* [Docker Image](https://github.com/friendica/docker)
 * [[Friendica API]]
 * [[Protocol]]
 * [Friendica Theme Collection](http://friendica-themes.com)
