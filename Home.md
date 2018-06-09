@@ -16,6 +16,7 @@
 * IRC channel #friendica at irc.freenode.net
 * [Addons](https://github.com/friendica/friendica-addons) extend your base installation. [How to install them](https://github.com/friendica/friendica/wiki/How-to-install-addons)
 * [Docker Image](https://github.com/friendica/docker)
+* [Install Friendica on YunoHost](https://github.com/YunoHost-Apps/friendica_ynh)
 * [[Friendica API]]
 * [[Protocol]]
 * [Friendica Theme Collection](http://friendica-themes.com)
