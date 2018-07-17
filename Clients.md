@@ -1,4 +1,4 @@
-Most Statusnet compabtible clients should work. It is tested with the following clients:
+Friendica has implemented an API compatible to GNU Social (StatusNet). This means that most GNU Social (Statusnet) compatible clients should work with Friendica as well. It is tested with the following clients:
 
 ## Android
 * [Friendiqa](https://github.com/lubuwest/friendiqa) (you can find it in the Playstore or add a binary repository for F-Droid you can add see [here](https://freunde.ma-nic.de/display/3e98eba8185a13c5bdbf3d1539646854).)
