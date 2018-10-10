@@ -11,7 +11,7 @@ Pictures are nice and I'm fine to watch them only _on click_ to safe space in my
 
 `author_link matches "/<name>/" && body matches "/\\[share author=/"`
 
-This rule combines two matche rules with the logical "_or_" - this means that the second part will only be checked, after the first one became true. With author_link ( for example `author_link matches "/cat_alina/"` ) the rule checks for users with cat_alina string in 
+This rule combines two rules with the logical "_or_" - this means that the second part will only be checked, after the first one became true. With author_link ( for example `author_link matches "/cat_alina/"` ) the rule checks for users with cat_alina string in 
 profile-URL and if it happens, then the second part will check if the item body contains the tag  
 `[share author]`  which appears only in reshared items.
 
