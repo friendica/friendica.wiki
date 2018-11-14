@@ -54,7 +54,7 @@
 * [How to use Friendica with Mustard](http://www.haukepauke.de/2014/05/how-to-use-friendica-with-mustard/)
 * [How to use Friendica with Hotot](http://www.haukepauke.de/2014/05/use-hotot-friendica/)
 * [Video introduction to friendica](https://www.youtube.com/watch?v=fbBMLtmJKz0)
-* Mini-Video Tutorials (DE) Portale [YT](https://www.youtube.com/channel/UCgDpyTThktxYwGOqy7im6JQ/featured), [Peertube](https://peertube.xyz/videos/search?search=kurz-Tutorial%20-%20Friendica) by hoergen
+* Mini-Video Tutorials (DE) Portale [YT](https://www.youtube.com/channel/UCgDpyTThktxYwGOqy7im6JQ/featured) by hoergen
 * Wordpress addon [podlove](https://github.com/podlove/podlove-publisher) supports Friendica.
 
 ### Share Buttons
