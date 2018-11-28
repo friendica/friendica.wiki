@@ -65,6 +65,7 @@
 
 ### 2018
 
+* [13 Réseaux sociaux alternatifs en 2018](http://chris.autre.net/article450/reseaux-sociaux-alternatifs-en-2018)  by chris (FR)
 * [FLOSS Weekly 490 Friendica](https://twit.tv/shows/floss-weekly/episodes/490) by Aaron Newcomb, Dan Lynch and Hypo️lite Petovan
 * [Acht alternatieven voor Facebook](https://www.consumentenbond.nl/internet-privacy/acht-facebook-alternatieven#no4) by Consumentenbond (NL)
 * [#DeleteFacebook and alternative Social Networks](https://blog.windfluechter.net/content/blog/2018/05/01/1746-deletefacebook-and-alternative-social-networks) by ij
