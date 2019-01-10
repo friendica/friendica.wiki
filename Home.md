@@ -65,6 +65,10 @@
 
 ### 2018
 
+* [ActivityPub? Well, it’s not that bad](https://feneas.org/activitypub-well-its-not-that-bad/) by Micheal Vogel
+
+### 2018
+
 * [13 Réseaux sociaux alternatifs en 2018](http://chris.autre.net/article450/reseaux-sociaux-alternatifs-en-2018)  by chris (FR)
 * [FLOSS Weekly 490 Friendica](https://twit.tv/shows/floss-weekly/episodes/490) by Aaron Newcomb, Dan Lynch and Hypo️lite Petovan
 * [Acht alternatieven voor Facebook](https://www.consumentenbond.nl/internet-privacy/acht-facebook-alternatieven#no4) by Consumentenbond (NL)
