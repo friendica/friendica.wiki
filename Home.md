@@ -63,8 +63,9 @@
 
 ## From the Blogs (sorted by date)
 
-### 2018
+### 2019
 
+* [Fediverse - Was ist das?](https://anoxinon.media/blog/fediversewasistdas/) von Anoxinon.media (DE)
 * [ActivityPub? Well, it’s not that bad](https://feneas.org/activitypub-well-its-not-that-bad/) by Micheal Vogel
 
 ### 2018
