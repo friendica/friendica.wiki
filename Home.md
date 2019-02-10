@@ -65,6 +65,7 @@
 
 ### 2019
 
+* [Friendica and the Free Network](https://beat.10ztalk.com/2019/02/09/friendica-and-the-free-network/) by CovFeFe
 * [Fediverse - Was ist das?](https://anoxinon.media/blog/fediversewasistdas/) von Anoxinon.media (DE)
 * [ActivityPub? Well, it’s not that bad](https://feneas.org/activitypub-well-its-not-that-bad/) by Micheal Vogel
 
