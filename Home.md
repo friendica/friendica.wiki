@@ -65,6 +65,7 @@
 
 ### 2019
 
+* [My part of the Fediverse](https://softmetz.de/post/2019-02-21__my-part-of-the-fediverse/) by softmetz (DE)
 * [Google Plus Alternatives 2019: Where to Go After the Shut Down?](https://www.technadu.com/google-plus-alternatives/54082/) by David Axton on TechNadu
 * [Friendica and the Free Network](https://beat.10ztalk.com/2019/02/09/friendica-and-the-free-network/) by CovFeFe
 * [Fediverse - Was ist das?](https://anoxinon.media/blog/fediversewasistdas/) von Anoxinon.media (DE)
