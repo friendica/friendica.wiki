@@ -65,6 +65,8 @@
 
 ### 2019
 
+* [La Fée diverse déploie ses ailes](https://framablog.org/2019/03/07/la-fee-diverse-deploie-ses-ailes/) (FR) by Framalang 
+* [Mastodon, il Fediverso ed il futuro decentrato delle reti sociali](https://cagizero.wordpress.com/2018/12/18/mastodon-il-fediverso-ed-il-futuro-decentrato-delle-reti-sociali/) (IT) by Cagizero
 * [My part of the Fediverse](https://softmetz.de/post/2019-02-21__my-part-of-the-fediverse/) von softmetz (DE)
 * [Google Plus Alternatives 2019: Where to Go After the Shut Down?](https://www.technadu.com/google-plus-alternatives/54082/) by David Axton on TechNadu
 * [Auf der Suche nach einem besseren Facebook](https://www.fluter.de/besseres-facebook-alternative-app) (DE) von Eike Kühl
