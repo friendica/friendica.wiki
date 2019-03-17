@@ -65,6 +65,7 @@
 
 ### 2019
 
+* [A help for the wave of newcomers to come](https://forum.friendi.ca/display/0b6b25a8-185c-8e2b-08c0-132751537133) by Vladimir 
 * [La Fée diverse déploie ses ailes](https://framablog.org/2019/03/07/la-fee-diverse-deploie-ses-ailes/) (FR) by Framalang 
 * [Mastodon, il Fediverso ed il futuro decentrato delle reti sociali](https://cagizero.wordpress.com/2018/12/18/mastodon-il-fediverso-ed-il-futuro-decentrato-delle-reti-sociali/) (IT) by Cagizero
 * [My part of the Fediverse](https://softmetz.de/post/2019-02-21__my-part-of-the-fediverse/) von softmetz (DE)
