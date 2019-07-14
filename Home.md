@@ -78,6 +78,7 @@
 
 ### 2018
 
+* [Wege aus der Abhängigkeit](https://einspruch.faz.net/einspruch-magazin/2018-09-05/8bd39503bee64dca8896e7c10e5a7327/?GEPC=s5) by Patrick Breyer (DE)
 * [13 Réseaux sociaux alternatifs en 2018](http://chris.autre.net/article450/reseaux-sociaux-alternatifs-en-2018)  by chris (FR)
 * [FLOSS Weekly 490 Friendica](https://twit.tv/shows/floss-weekly/episodes/490) by Aaron Newcomb, Dan Lynch and Hypo️lite Petovan
 * [Acht alternatieven voor Facebook](https://www.consumentenbond.nl/internet-privacy/acht-facebook-alternatieven#no4) by Consumentenbond (NL)
