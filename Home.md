@@ -65,6 +65,7 @@
 
 ### 2019
 
+* [Open Source Socual Media](https://youtu.be/_uGUsktrO2c) by John Weeks keynote talk at OpenDevCam (recording hosted at yourube)
 * [What is the Fediverse](https://blog.diogo.site/posts/what-is-the-fediverse) by Diogo Cordeiro
 * [Ein Neuanfang als GooglePlus-Vertriebener](https://publicemails.com/blog/display/3379/Ein-Neuanfang-als-GooglePlus-Vertriebener) by Stefan Münz (DE)
 * [A help for the wave of newcomers to come](https://forum.friendi.ca/display/0b6b25a8-185c-8e2b-08c0-132751537133) by Vladimir 
