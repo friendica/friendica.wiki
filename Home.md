@@ -65,6 +65,9 @@
 
 ### 2019
 
+* [Salonabend im Schätzchen: Vortrag über das Fediverse](http://blogs.fsfe.org/tobiasd/2019/08/23/salonabend-im-schatzchen-vortrag-uber-das-fediverse/) (DE) by Tobias Diekershoff
+* [Fediverse connectivity](https://gidikroon.eu/2019/08/27/fediverse-connectivity/) by Gidi Kroon
+* [Friendica - Mein soziales Netzwerk](https://blog.waldstepper.de/post/friendica-mein-soziales-netzwerk/) (DE) by Waldstepper
 * [Open Source Socual Media](https://youtu.be/_uGUsktrO2c) by John Weeks keynote talk at OpenDevCam (recording hosted at yourube)
 * [What is the Fediverse](https://blog.diogo.site/posts/what-is-the-fediverse) by Diogo Cordeiro
 * [Ein Neuanfang als GooglePlus-Vertriebener](https://publicemails.com/blog/display/3379/Ein-Neuanfang-als-GooglePlus-Vertriebener) by Stefan Münz (DE)
