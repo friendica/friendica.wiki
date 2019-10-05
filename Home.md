@@ -46,7 +46,6 @@
 * [RSStoFriendika](https://github.com/pafcu/RSStoFriendika) by Stefan Parviainen
 * [BB Code Guide](http://amigos.tl1n.com/display/abinoam/20365) by [Abinoam P. Marques Jr.](http://amigos.tl1n.com/profile/abinoam)
 * [Android application](http://andfrnd.wiki-lab.net/) by Max Weller  (in development please contribute with reports to the author) you can also get it from the [f-droid](http://f-droid.org/) repositories‏
-* [T-Shirts and other stuff](http://goodsforthefreeweb.spreadshirt.de/) see (german) mission statement [here](http://toktan.org/display/oha/160428)
 * [Friendica Wiki(dt.)](https://friendica-wiki.de) deutschsprachiges Wiki zu friendica
 * [python 3 API module](https://bitbucket.org/tobiasd/python-friendica)
 * [How to use Friendica with Twidere](http://www.haukepauke.de/2014/04/use-friendica-twidere/)
