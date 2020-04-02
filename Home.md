@@ -38,6 +38,7 @@
 * [[Running-a-public-or-community-server]]
 * [[Posterous-Plugin]] - user's how to configure posterous plugin
 * [[How to improve performance of your friendica installation|How-To:-improve-performance]]
+* For admins of public nodes, a [shell script to clean-up](https://github.com/ingoj/cleanup-friendica) unused accounts. (requires Friendica 2020.03 or later)
 
 ## External Resources
 * [Friendica](http://encyclomundi.org/wiki/Friendica) by Encyclomundi
