@@ -63,6 +63,10 @@
 
 ## From the Blogs (sorted by date)
 
+### 2020
+
+* [Alternative a Facebook](https://www.lealternative.net/2020/04/08/alternative-a-facebook/) by lealternative.net (IT)
+
 ### 2019
 
 * [Salonabend im Schätzchen: Vortrag über das Fediverse](http://blogs.fsfe.org/tobiasd/2019/08/23/salonabend-im-schatzchen-vortrag-uber-das-fediverse/) (DE) by Tobias Diekershoff
