@@ -66,6 +66,7 @@
 ### 2020
 
 * [Alternative a Facebook](https://www.lealternative.net/2020/04/08/alternative-a-facebook/) by lealternative.net (IT)
+* [Finding your friends on the Fediverse](http://www.phillipjreese.com/front-page/finding-your-friends-on-the-fediverse/) by Phillip J Reese (EN)
 
 ### 2019
 
@@ -84,6 +85,7 @@
 * [Friendica and the Free Network](https://beat.10ztalk.com/2019/02/09/friendica-and-the-free-network/) by CovFeFe
 * [Fediverse - Was ist das?](https://anoxinon.media/blog/fediversewasistdas/) von Anoxinon.media (DE)
 * [ActivityPub? Well, it’s not that bad](https://feneas.org/activitypub-well-its-not-that-bad/) by Micheal Vogel
+* [Get out of the prison: How to join Mastodon and Friendica — starting your journey on the fediverse](http://www.phillipjreese.com/front-page/get-out-of-the-prison-how-to-join-mastodon-and-friendica-starting-your-journey-on-the-fediverse/) by Phillip J Reese (EN)
 
 ### 2018
 
