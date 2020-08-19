@@ -65,6 +65,7 @@
 
 ### 2020
 
+* [Friendica: Update-Daemon und systemd](https://blog.tausys.de/2020/08/19/friendica-update-daemon-und-systemd/) by Jens Tautenhahn [DE]
 * [Nachhaltige PR-Strategie](https://www.projekte.hu-berlin.de/de/gnuHU/anleitungen/nachhaltige-pr-strategie/nachhaltige-pr-strategie/) von der studentischen Initiative #gnuHU - einer Initiative für digital-nachhaltige, freiheitsbewahrende Bildungsräume an der Humboldt-Univerität zu Berlin. (DE)
 * [Alternative a Facebook](https://www.lealternative.net/2020/04/08/alternative-a-facebook/) by lealternative.net (IT)
 * [Finding your friends on the Fediverse](http://www.phillipjreese.com/front-page/finding-your-friends-on-the-fediverse/) by Phillip J Reese (EN)
