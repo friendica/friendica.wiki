@@ -86,12 +86,15 @@
 * [Google Plus Alternatives 2019: Where to Go After the Shut Down?](https://www.technadu.com/google-plus-alternatives/54082/) by David Axton on TechNadu
 * [Auf der Suche nach einem besseren Facebook](https://www.fluter.de/besseres-facebook-alternative-app) (DE) von Eike Kühl
 * [Friendica and the Free Network](https://beat.10ztalk.com/2019/02/09/friendica-and-the-free-network/) by CovFeFe
+* [When to use Friendica over Diaspora*](https://homehack.nl/when-to-use-friendica-over-diaspora/) by eribuijs
+* [FLOSS tools to create a forum or community](https://homehack.nl/floss-tools-to-create-a-forum-or-community/) by eribuijs
 * [Fediverse - Was ist das?](https://anoxinon.media/blog/fediversewasistdas/) von Anoxinon.media (DE)
 * [ActivityPub? Well, it’s not that bad](https://feneas.org/activitypub-well-its-not-that-bad/) by Micheal Vogel
 * [Get out of the prison: How to join Mastodon and Friendica — starting your journey on the fediverse](http://www.phillipjreese.com/front-page/get-out-of-the-prison-how-to-join-mastodon-and-friendica-starting-your-journey-on-the-fediverse/) by Phillip J Reese (EN)
 
 ### 2018
 
+* [Filtering options in the Friendica social network](https://homehack.nl/filtering-options-in-the-friendica-social-network/) by eribuijs
 * [Wege aus der Abhängigkeit](https://einspruch.faz.net/einspruch-magazin/2018-09-05/8bd39503bee64dca8896e7c10e5a7327/?GEPC=s5) by Patrick Breyer (DE)
 * [13 Réseaux sociaux alternatifs en 2018](http://chris.autre.net/article450/reseaux-sociaux-alternatifs-en-2018)  by chris (FR)
 * [FLOSS Weekly 490 Friendica](https://twit.tv/shows/floss-weekly/episodes/490) by Aaron Newcomb, Dan Lynch and Hypo️lite Petovan
