@@ -68,6 +68,7 @@
 * [Forwards to a Federated Future](https://gensho.ftp.acc.umu.se/pub/debian-meetings/2020/DebConf20/51-forwards-to-a-federated-future.lq.webm) by Elena ``of Valhalla'' Grandi and Rhonda (EN, talk at DebConf2020)
 * [Friendica: Update-Daemon und systemd](https://blog.tausys.de/2020/08/19/friendica-update-daemon-und-systemd/) by Jens Tautenhahn [DE]
 * [Nachhaltige PR-Strategie](https://www.projekte.hu-berlin.de/de/gnuHU/anleitungen/nachhaltige-pr-strategie/nachhaltige-pr-strategie/) von der studentischen Initiative #gnuHU - einer Initiative für digital-nachhaltige, freiheitsbewahrende Bildungsräume an der Humboldt-Univerität zu Berlin. (DE)
+* [Install Friendica Social Network Platform on Ubuntu 18.04 | 16.04 with Apache2](https://websiteforstudents.com/install-friendica-social-network-platform-on-ubuntu-18-04-16-04-with-apache2/) by Student
 * [Alternative a Facebook](https://www.lealternative.net/2020/04/08/alternative-a-facebook/) by lealternative.net (IT)
 * [Finding your friends on the Fediverse](http://www.phillipjreese.com/front-page/finding-your-friends-on-the-fediverse/) by Phillip J Reese (EN)
 
