@@ -65,10 +65,12 @@
 
 ### 2020
 
+* [Friendica 2020.09 Red Hot Poker ist fertig](https://hyperblog.de/hoergen/2020/09/21/friendica-2020-09-red-hot) [DE] by hoergen
 * [Forwards to a Federated Future](https://gensho.ftp.acc.umu.se/pub/debian-meetings/2020/DebConf20/51-forwards-to-a-federated-future.lq.webm) by Elena ``of Valhalla'' Grandi and Rhonda (EN, talk at DebConf2020)
 * [Friendica: Update-Daemon und systemd](https://blog.tausys.de/2020/08/19/friendica-update-daemon-und-systemd/) by Jens Tautenhahn [DE]
 * [Nachhaltige PR-Strategie](https://www.projekte.hu-berlin.de/de/gnuHU/anleitungen/nachhaltige-pr-strategie/nachhaltige-pr-strategie/) von der studentischen Initiative #gnuHU - einer Initiative für digital-nachhaltige, freiheitsbewahrende Bildungsräume an der Humboldt-Univerität zu Berlin. (DE)
 * [Install Friendica Social Network Platform on Ubuntu 18.04 | 16.04 with Apache2](https://websiteforstudents.com/install-friendica-social-network-platform-on-ubuntu-18-04-16-04-with-apache2/) by Student
+* [Friendica - MariaDB auf das korrekte Barracuda File Format überprüfen](https://hyperblog.de/hoergen/2020/04/18/friendica-mariadb-auf-das-korrekte) [DE] by hoergen
 * [Alternative a Facebook](https://www.lealternative.net/2020/04/08/alternative-a-facebook/) by lealternative.net (IT)
 * [Finding your friends on the Fediverse](http://www.phillipjreese.com/front-page/finding-your-friends-on-the-fediverse/) by Phillip J Reese (EN)
 
@@ -84,6 +86,7 @@
 * [La Fée diverse déploie ses ailes](https://framablog.org/2019/03/07/la-fee-diverse-deploie-ses-ailes/) (FR) by Framalang 
 * [Mastodon, il Fediverso ed il futuro decentrato delle reti sociali](https://cagizero.wordpress.com/2018/12/18/mastodon-il-fediverso-ed-il-futuro-decentrato-delle-reti-sociali/) (IT) by Cagizero
 * [My part of the Fediverse](https://softmetz.de/post/2019-02-21__my-part-of-the-fediverse/) von softmetz (DE)
+* [Warum ich Friendica benutze – Freie Soziale Netzwerke](https://hyperblog.de/hoergen/2019/06/08/warum-ich-friendica-benutze-freie) [DE] by hoergen
 * [Google Plus Alternatives 2019: Where to Go After the Shut Down?](https://www.technadu.com/google-plus-alternatives/54082/) by David Axton on TechNadu
 * [Auf der Suche nach einem besseren Facebook](https://www.fluter.de/besseres-facebook-alternative-app) (DE) von Eike Kühl
 * [Friendica and the Free Network](https://beat.10ztalk.com/2019/02/09/friendica-and-the-free-network/) by CovFeFe
