@@ -19,7 +19,6 @@
 * [Install Friendica on YunoHost](https://github.com/YunoHost-Apps/friendica_ynh)
 * [[Friendica API]]
 * [[Protocol]]
-* [Friendica Theme Collection](http://friendica-themes.com)
 * [Public Site Directory](https://dir.friendica.social/servers)
 * [Group/Forum Directory](https://dir.friendica.social/home)
 * [Bug Tracker](https://github.com/friendica/friendica/issues)
