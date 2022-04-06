@@ -28,7 +28,6 @@
 * [[Quick-Template-Guide]] for addons developers
 * [[Nginx Install Guide]]
 * [Using MariaDB With Friendica](https://github.com/friendica/friendica/wiki/Using-MariaDB-With-Friendica)
-* [Theme Gallery](http://kirgroup.com/gallery.php) - nice, easy to see, theme gallery
 * [[Running Friendica with SSL]]
 * [[Using Friendica's email-connector]]
 * [[Friendica-forums-and-community-pages]]
